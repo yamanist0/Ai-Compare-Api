@@ -465,20 +465,6 @@
         "games_played": 11
       },
       {
-        "model_id": "hy4-preview",
-        "model_name": "Hy4 preview",
-        "organization_id": "tencent",
-        "organization_name": "Tencent",
-        "conservative": 47.78,
-        "mu": 50.45,
-        "sigma": 0.89,
-        "ci_lower": 48.67,
-        "ci_upper": 52.23,
-        "rank": 34,
-        "rank_delta_14d": -6,
-        "games_played": 32
-      },
-      {
         "model_id": "gpt-5.6-terra",
         "model_name": "GPT-5.6 Terra",
         "organization_id": "openai",
@@ -488,9 +474,23 @@
         "sigma": 0.81,
         "ci_lower": 48.59,
         "ci_upper": 51.84,
-        "rank": 35,
+        "rank": 34,
         "rank_delta_14d": -4,
         "games_played": 45
+      },
+      {
+        "model_id": "hy4-preview",
+        "model_name": "Hy4 preview",
+        "organization_id": "tencent",
+        "organization_name": "Tencent",
+        "conservative": 47.78,
+        "mu": 50.45,
+        "sigma": 0.89,
+        "ci_lower": 48.67,
+        "ci_upper": 52.23,
+        "rank": 35,
+        "rank_delta_14d": -6,
+        "games_played": 32
       },
       {
         "model_id": "glm-5.3-flash",
@@ -1319,20 +1319,6 @@
         "games_played": 6
       },
       {
-        "model_id": "glm-5.1",
-        "model_name": "GLM-5.1",
-        "organization_id": "zai-org",
-        "organization_name": "Zhipu AI",
-        "conservative": 38.17,
-        "mu": 41.33,
-        "sigma": 1.05,
-        "ci_lower": 39.23,
-        "ci_upper": 43.43,
-        "rank": 95,
-        "rank_delta_14d": -7,
-        "games_played": 18
-      },
-      {
         "model_id": "qwen3.6-plus",
         "model_name": "Qwen3.6 Plus",
         "organization_id": "qwen",
@@ -1342,9 +1328,23 @@
         "sigma": 0.7,
         "ci_lower": 38.87,
         "ci_upper": 41.67,
-        "rank": 96,
+        "rank": 95,
         "rank_delta_14d": -7,
         "games_played": 64
+      },
+      {
+        "model_id": "glm-5.1",
+        "model_name": "GLM-5.1",
+        "organization_id": "zai-org",
+        "organization_name": "Zhipu AI",
+        "conservative": 38.17,
+        "mu": 41.33,
+        "sigma": 1.05,
+        "ci_lower": 39.23,
+        "ci_upper": 43.43,
+        "rank": 96,
+        "rank_delta_14d": -7,
+        "games_played": 18
       },
       {
         "model_id": "deepseek-v4-flash-max",
@@ -1627,20 +1627,6 @@
         "games_played": 9
       },
       {
-        "model_id": "gpt-5.3-codex",
-        "model_name": "GPT-5.3 Codex",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 35.6,
-        "mu": 41.42,
-        "sigma": 1.94,
-        "ci_lower": 37.54,
-        "ci_upper": 45.31,
-        "rank": 117,
-        "rank_delta_14d": -10,
-        "games_played": 6
-      },
-      {
         "model_id": "gpt-5.1-2025-11-13",
         "model_name": "GPT-5.1",
         "organization_id": "openai",
@@ -1650,9 +1636,23 @@
         "sigma": 1.45,
         "ci_lower": 37.05,
         "ci_upper": 42.87,
-        "rank": 118,
+        "rank": 117,
         "rank_delta_14d": -8,
         "games_played": 9
+      },
+      {
+        "model_id": "gpt-5.3-codex",
+        "model_name": "GPT-5.3 Codex",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 35.6,
+        "mu": 41.42,
+        "sigma": 1.94,
+        "ci_lower": 37.54,
+        "ci_upper": 45.31,
+        "rank": 118,
+        "rank_delta_14d": -10,
+        "games_played": 6
       },
       {
         "model_id": "nemotron-3-ultra-550b-a55b",
@@ -3349,20 +3349,6 @@
         "games_played": 27
       },
       {
-        "model_id": "minimax-m1-80k",
-        "model_name": "MiniMax M1 80K",
-        "organization_id": "minimax",
-        "organization_name": "MiniMax",
-        "conservative": 20.49,
-        "mu": 23.83,
-        "sigma": 1.11,
-        "ci_lower": 21.6,
-        "ci_upper": 26.06,
-        "rank": 240,
-        "rank_delta_14d": -9,
-        "games_played": 16
-      },
-      {
         "model_id": "o3-mini",
         "model_name": "o3-mini",
         "organization_id": "openai",
@@ -3372,9 +3358,23 @@
         "sigma": 0.98,
         "ci_lower": 21.47,
         "ci_upper": 25.4,
-        "rank": 241,
+        "rank": 240,
         "rank_delta_14d": -9,
         "games_played": 25
+      },
+      {
+        "model_id": "minimax-m1-80k",
+        "model_name": "MiniMax M1 80K",
+        "organization_id": "minimax",
+        "organization_name": "MiniMax",
+        "conservative": 20.49,
+        "mu": 23.83,
+        "sigma": 1.11,
+        "ci_lower": 21.6,
+        "ci_upper": 26.06,
+        "rank": 241,
+        "rank_delta_14d": -9,
+        "games_played": 16
       },
       {
         "model_id": "qwen3-coder-480b-a35b-instruct",
