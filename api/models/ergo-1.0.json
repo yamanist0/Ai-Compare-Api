@@ -1,0 +1,28 @@
+{
+  "model_id": "ergo-1.0",
+  "name": "Ergo 1.0",
+  "model_type": "llm",
+  "organization": "Amazon",
+  "organization_id": "amazon",
+  "announcement_date": "2026-12-01",
+  "release_date": "2026-12-01",
+  "multimodal": false,
+  "license": "amazon_ergo_open_weights",
+  "is_open": true,
+  "input_modalities": [
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 30000.0,
+  "output_price": null,
+  "rank": 47,
+  "conservative": 46.26,
+  "mu": 51.93,
+  "sigma": 1.89,
+  "ci_lower": 48.15,
+  "ci_upper": 55.71,
+  "games_played": 6,
+  "rank_delta_14d": null
+}
