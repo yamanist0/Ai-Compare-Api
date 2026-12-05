@@ -1,0 +1,30 @@
+{
+  "model_id": "minimax-m4",
+  "name": "MiniMax M4",
+  "model_type": "llm",
+  "organization": "MiniMax",
+  "organization_id": "minimax",
+  "announcement_date": "2026-12-03",
+  "release_date": "2026-12-03",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "image",
+    "text",
+    "video"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 50000.0,
+  "output_price": null,
+  "rank": 77,
+  "conservative": 41.67,
+  "mu": 47.95,
+  "sigma": 2.09,
+  "ci_lower": 43.77,
+  "ci_upper": 52.13,
+  "games_played": 6,
+  "rank_delta_14d": null
+}

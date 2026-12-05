@@ -1,0 +1,30 @@
+{
+  "model_id": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "model_type": "llm",
+  "organization": "Alibaba Cloud / Qwen Team",
+  "organization_id": "qwen",
+  "announcement_date": "2026-12-04",
+  "release_date": "2026-12-04",
+  "multimodal": true,
+  "license": "apache_2_0",
+  "is_open": true,
+  "input_modalities": [
+    "image",
+    "text",
+    "video"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 3000.0,
+  "output_price": null,
+  "rank": 83,
+  "conservative": 41.27,
+  "mu": 46.15,
+  "sigma": 1.63,
+  "ci_lower": 42.9,
+  "ci_upper": 49.41,
+  "games_played": 8,
+  "rank_delta_14d": null
+}
