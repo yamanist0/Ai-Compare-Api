@@ -67,12 +67,12 @@ def main():
     print("merging specs and benchmarks...")
     all_models, leaderboard = merge_data(models_data, general_data)
 
-    all_json_str = json.dumps(all_models, ensure_ascii=False, indent=2)
+    json_str = json.dumps(all_models, ensure_ascii=False, indent=2)
     leaderboard_json_str = json.dumps(leaderboard, ensure_ascii=False, indent=2)
     models_json_str = json.dumps(models_data, ensure_ascii=False, indent=2)
     general_json_str = json.dumps(general_data, ensure_ascii=False, indent=2)
 
-    save_file("api/all.json", all_json_str, "update api/all.json")
+    save_file("api/all.json", json_str, "update api/all.json")
     save_file("api/leaderboard.json", leaderboard_json_str, "update api/leaderboard.json")
     save_file("models.json", models_json_str, "update models.json")
     save_file("general.json", general_json_str, "update general.json")
