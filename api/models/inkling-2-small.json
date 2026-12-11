@@ -7,8 +7,8 @@
   "announcement_date": "2026-11-05",
   "release_date": "2026-11-05",
   "multimodal": true,
-  "license": "proprietary",
-  "is_open": false,
+  "license": "apache_2_0",
+  "is_open": true,
   "input_modalities": [
     "image",
     "text"
@@ -18,12 +18,12 @@
   ],
   "input_price": 30000.0,
   "output_price": null,
-  "rank": 44,
-  "conservative": 46.73,
-  "mu": 50.77,
+  "rank": 43,
+  "conservative": 46.57,
+  "mu": 50.6,
   "sigma": 1.34,
-  "ci_lower": 48.08,
-  "ci_upper": 53.45,
+  "ci_lower": 47.92,
+  "ci_upper": 53.29,
   "games_played": 11,
-  "rank_delta_14d": -1
+  "rank_delta_14d": 1
 }

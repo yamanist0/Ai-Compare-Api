@@ -1,0 +1,32 @@
+{
+  "model_id": "happywan-prime",
+  "name": "HappyWan Prime",
+  "model_type": "video",
+  "organization": "Alibaba",
+  "organization_id": "alibaba",
+  "announcement_date": "2026-12-08",
+  "release_date": "2026-12-08",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "audio",
+    "image",
+    "text",
+    "video"
+  ],
+  "output_modalities": [
+    "audio",
+    "video"
+  ],
+  "input_price": null,
+  "output_price": null,
+  "rank": null,
+  "conservative": null,
+  "mu": null,
+  "sigma": null,
+  "ci_lower": null,
+  "ci_upper": null,
+  "games_played": null,
+  "rank_delta_14d": null
+}

@@ -1,0 +1,29 @@
+{
+  "model_id": "daisyrose-27b",
+  "name": "DaisyRose-27B",
+  "model_type": "llm",
+  "organization": "RadixArk",
+  "organization_id": "radixark",
+  "announcement_date": "2026-11-18",
+  "release_date": "2026-11-18",
+  "multimodal": true,
+  "license": "apache_2_0",
+  "is_open": true,
+  "input_modalities": [
+    "image",
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 50000.0,
+  "output_price": null,
+  "rank": 101,
+  "conservative": 38.1,
+  "mu": 43.92,
+  "sigma": 1.94,
+  "ci_lower": 40.04,
+  "ci_upper": 47.8,
+  "games_played": 5,
+  "rank_delta_14d": null
+}

@@ -1,0 +1,30 @@
+{
+  "model_id": "step-5",
+  "name": "Step 5",
+  "model_type": "llm",
+  "organization": "StepFun",
+  "organization_id": "stepfun",
+  "announcement_date": "2026-11-30",
+  "release_date": "2026-11-30",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "image",
+    "text",
+    "video"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 100000.0,
+  "output_price": null,
+  "rank": 100,
+  "conservative": 38.48,
+  "mu": 43.21,
+  "sigma": 1.58,
+  "ci_lower": 40.05,
+  "ci_upper": 46.37,
+  "games_played": 9,
+  "rank_delta_14d": null
+}

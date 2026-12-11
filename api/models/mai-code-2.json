@@ -1,0 +1,28 @@
+{
+  "model_id": "mai-code-2",
+  "name": "MAI Code 2",
+  "model_type": "llm",
+  "organization": "Microsoft",
+  "organization_id": "microsoft",
+  "announcement_date": "2026-11-17",
+  "release_date": "2026-11-17",
+  "multimodal": false,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 25000.0,
+  "output_price": null,
+  "rank": 91,
+  "conservative": 40.56,
+  "mu": 47.93,
+  "sigma": 2.46,
+  "ci_lower": 43.01,
+  "ci_upper": 52.84,
+  "games_played": 3,
+  "rank_delta_14d": null
+}

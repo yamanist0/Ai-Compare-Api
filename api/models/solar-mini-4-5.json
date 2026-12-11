@@ -1,0 +1,28 @@
+{
+  "model_id": "solar-mini-4-5",
+  "name": "Solar Mini 4.5",
+  "model_type": "llm",
+  "organization": "Upstage",
+  "organization_id": "upstage",
+  "announcement_date": "2026-12-03",
+  "release_date": "2026-12-03",
+  "multimodal": false,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 10000.0,
+  "output_price": null,
+  "rank": 78,
+  "conservative": 41.57,
+  "mu": 47.04,
+  "sigma": 1.82,
+  "ci_lower": 43.39,
+  "ci_upper": 50.69,
+  "games_played": 6,
+  "rank_delta_14d": null
+}
