@@ -17,12 +17,12 @@
   ],
   "input_price": 35000.0,
   "output_price": null,
-  "rank": 83,
-  "conservative": 41.16,
-  "mu": 43.98,
+  "rank": 84,
+  "conservative": 41.03,
+  "mu": 43.85,
   "sigma": 0.94,
-  "ci_lower": 42.1,
-  "ci_upper": 45.86,
+  "ci_lower": 41.97,
+  "ci_upper": 45.73,
   "games_played": 29,
-  "rank_delta_14d": -6
+  "rank_delta_14d": -7
 }
