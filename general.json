@@ -255,20 +255,6 @@
         "games_played": 19
       },
       {
-        "model_id": "gpt-5.6-sol",
-        "model_name": "GPT-5.6 Sol",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 50.88,
-        "mu": 53.34,
-        "sigma": 0.82,
-        "ci_lower": 51.7,
-        "ci_upper": 54.99,
-        "rank": 19,
-        "rank_delta_14d": -1,
-        "games_played": 45
-      },
-      {
         "model_id": "muse-wonder-full",
         "model_name": "Muse Wonder Full",
         "organization_id": "meta",
@@ -278,9 +264,23 @@
         "sigma": 1.19,
         "ci_lower": 52.07,
         "ci_upper": 56.82,
-        "rank": 20,
+        "rank": 19,
         "rank_delta_14d": -3,
         "games_played": 16
+      },
+      {
+        "model_id": "gpt-5.6-sol",
+        "model_name": "GPT-5.6 Sol",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 50.88,
+        "mu": 53.34,
+        "sigma": 0.82,
+        "ci_lower": 51.7,
+        "ci_upper": 54.99,
+        "rank": 20,
+        "rank_delta_14d": -1,
+        "games_played": 45
       },
       {
         "model_id": "ernie-5.5-flash-preview",
@@ -479,20 +479,6 @@
         "games_played": 16
       },
       {
-        "model_id": "gpt-5.6-terra",
-        "model_name": "GPT-5.6 Terra",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 47.24,
-        "mu": 49.66,
-        "sigma": 0.81,
-        "ci_lower": 48.04,
-        "ci_upper": 51.27,
-        "rank": 35,
-        "rank_delta_14d": -2,
-        "games_played": 45
-      },
-      {
         "model_id": "hy4-preview",
         "model_name": "Hy4 preview",
         "organization_id": "tencent",
@@ -502,9 +488,23 @@
         "sigma": 0.89,
         "ci_lower": 48.13,
         "ci_upper": 51.67,
-        "rank": 36,
+        "rank": 35,
         "rank_delta_14d": -2,
         "games_played": 32
+      },
+      {
+        "model_id": "gpt-5.6-terra",
+        "model_name": "GPT-5.6 Terra",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 47.24,
+        "mu": 49.66,
+        "sigma": 0.81,
+        "ci_lower": 48.04,
+        "ci_upper": 51.27,
+        "rank": 36,
+        "rank_delta_14d": -2,
+        "games_played": 45
       },
       {
         "model_id": "glm-5.3-flash",
@@ -857,20 +857,6 @@
         "games_played": 37
       },
       {
-        "model_id": "mimo-v2.6-flash",
-        "model_name": "MiMo-V2.6-Flash",
-        "organization_id": "xiaomi",
-        "organization_name": "Xiaomi",
-        "conservative": 43.29,
-        "mu": 47.07,
-        "sigma": 1.26,
-        "ci_lower": 44.55,
-        "ci_upper": 49.59,
-        "rank": 62,
-        "rank_delta_14d": -4,
-        "games_played": 14
-      },
-      {
         "model_id": "claude-opus-4-6",
         "model_name": "Claude Opus 4.6",
         "organization_id": "anthropic",
@@ -880,9 +866,23 @@
         "sigma": 0.94,
         "ci_lower": 44.22,
         "ci_upper": 47.96,
-        "rank": 63,
+        "rank": 62,
         "rank_delta_14d": -4,
         "games_played": 26
+      },
+      {
+        "model_id": "mimo-v2.6-flash",
+        "model_name": "MiMo-V2.6-Flash",
+        "organization_id": "xiaomi",
+        "organization_name": "Xiaomi",
+        "conservative": 43.29,
+        "mu": 47.07,
+        "sigma": 1.26,
+        "ci_lower": 44.55,
+        "ci_upper": 49.59,
+        "rank": 63,
+        "rank_delta_14d": -4,
+        "games_played": 14
       },
       {
         "model_id": "glm-5.2",
@@ -1809,20 +1809,6 @@
         "games_played": 10
       },
       {
-        "model_id": "gpt-5.3-codex",
-        "model_name": "GPT-5.3 Codex",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 35.14,
-        "mu": 40.96,
-        "sigma": 1.94,
-        "ci_lower": 37.08,
-        "ci_upper": 44.85,
-        "rank": 130,
-        "rank_delta_14d": -14,
-        "games_played": 6
-      },
-      {
         "model_id": "nemotron-3-ultra-550b-a55b",
         "model_name": "Nemotron 3 Ultra (550B A55B)",
         "organization_id": "nvidia",
@@ -1832,9 +1818,23 @@
         "sigma": 0.97,
         "ci_lower": 36.11,
         "ci_upper": 39.98,
-        "rank": 131,
+        "rank": 130,
         "rank_delta_14d": -14,
         "games_played": 26
+      },
+      {
+        "model_id": "gpt-5.3-codex",
+        "model_name": "GPT-5.3 Codex",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 35.14,
+        "mu": 40.96,
+        "sigma": 1.94,
+        "ci_lower": 37.08,
+        "ci_upper": 44.85,
+        "rank": 131,
+        "rank_delta_14d": -14,
+        "games_played": 6
       },
       {
         "model_id": "muse-spark-1.2",
@@ -2355,20 +2355,6 @@
         "games_played": 1
       },
       {
-        "model_id": "gpt-rosalind-research",
-        "model_name": "GPT-Rosalind",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 30.09,
-        "mu": 40.69,
-        "sigma": 3.53,
-        "ci_lower": 33.62,
-        "ci_upper": 47.75,
-        "rank": 169,
-        "rank_delta_14d": -15,
-        "games_played": 3
-      },
-      {
         "model_id": "grok-3-mini",
         "model_name": "Grok-3 Mini",
         "organization_id": "xai",
@@ -2378,9 +2364,23 @@
         "sigma": 2.16,
         "ci_lower": 32.26,
         "ci_upper": 40.91,
-        "rank": 170,
+        "rank": 169,
         "rank_delta_14d": -14,
         "games_played": 4
+      },
+      {
+        "model_id": "gpt-rosalind-research",
+        "model_name": "GPT-Rosalind",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 30.09,
+        "mu": 40.69,
+        "sigma": 3.53,
+        "ci_lower": 33.62,
+        "ci_upper": 47.75,
+        "rank": 170,
+        "rank_delta_14d": -15,
+        "games_played": 3
       },
       {
         "model_id": "o3-2025-04-16",
@@ -3461,20 +3461,6 @@
         "games_played": 30
       },
       {
-        "model_id": "k2-horizon-3.7b",
-        "model_name": "K2 Horizon 3.7B",
-        "organization_id": "ifm",
-        "organization_name": "Institute of Foundation Models",
-        "conservative": 20.61,
-        "mu": 25.26,
-        "sigma": 1.55,
-        "ci_lower": 22.16,
-        "ci_upper": 28.36,
-        "rank": 248,
-        "rank_delta_14d": -16,
-        "games_played": 8
-      },
-      {
         "model_id": "gemini-2.5-flash",
         "model_name": "Gemini 2.5 Flash",
         "organization_id": "google",
@@ -3484,9 +3470,23 @@
         "sigma": 1.18,
         "ci_lower": 21.8,
         "ci_upper": 26.52,
-        "rank": 249,
+        "rank": 248,
         "rank_delta_14d": -13,
         "games_played": 15
+      },
+      {
+        "model_id": "k2-horizon-3.7b",
+        "model_name": "K2 Horizon 3.7B",
+        "organization_id": "ifm",
+        "organization_name": "Institute of Foundation Models",
+        "conservative": 20.61,
+        "mu": 25.26,
+        "sigma": 1.55,
+        "ci_lower": 22.16,
+        "ci_upper": 28.36,
+        "rank": 249,
+        "rank_delta_14d": -16,
+        "games_played": 8
       },
       {
         "model_id": "qwen3-max",
