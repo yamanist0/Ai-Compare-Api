@@ -19,7 +19,7 @@
   "input_price": 500000.0,
   "output_price": null,
   "rank": 71,
-  "conservative": 42.44,
+  "conservative": 42.43,
   "mu": 47.42,
   "sigma": 1.66,
   "ci_lower": 44.1,

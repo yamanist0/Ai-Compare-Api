@@ -21,7 +21,7 @@
   "conservative": 34.85,
   "mu": 39.57,
   "sigma": 1.57,
-  "ci_lower": 36.43,
+  "ci_lower": 36.42,
   "ci_upper": 42.72,
   "games_played": 8,
   "rank_delta_14d": -12

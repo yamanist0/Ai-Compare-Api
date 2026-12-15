@@ -21,7 +21,7 @@
   "output_price": null,
   "rank": 26,
   "conservative": 48.86,
-  "mu": 51.57,
+  "mu": 51.56,
   "sigma": 0.9,
   "ci_lower": 49.76,
   "ci_upper": 53.37,
