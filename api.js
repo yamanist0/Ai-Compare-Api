@@ -284,6 +284,7 @@
   };
 
   if (typeof module !== "undefined" && module.exports) {
+    console.log("Exporting AICompareApi as module");
     module.exports = AICompareApi;
   } else {
     global.AICompareApi = AICompareApi;
