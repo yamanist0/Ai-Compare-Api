@@ -521,20 +521,6 @@
         "games_played": 15
       },
       {
-        "model_id": "mimo-v2.6-pro",
-        "model_name": "MiMo-V2.6-Pro",
-        "organization_id": "xiaomi",
-        "organization_name": "Xiaomi",
-        "conservative": 46.49,
-        "mu": 50.03,
-        "sigma": 1.18,
-        "ci_lower": 47.67,
-        "ci_upper": 52.38,
-        "rank": 38,
-        "rank_delta_14d": -2,
-        "games_played": 16
-      },
-      {
         "model_id": "gemini-3.8-flash",
         "model_name": "Gemini 3.8 Flash",
         "organization_id": "google",
@@ -544,7 +530,7 @@
         "sigma": 1.32,
         "ci_lower": 47.82,
         "ci_upper": 53.12,
-        "rank": 39,
+        "rank": 38,
         "rank_delta_14d": -2,
         "games_played": 13
       },
@@ -558,9 +544,23 @@
         "sigma": 2.08,
         "ci_lower": 48.57,
         "ci_upper": 56.88,
-        "rank": 40,
+        "rank": 39,
         "rank_delta_14d": -2,
         "games_played": 5
+      },
+      {
+        "model_id": "mimo-v2.6-pro",
+        "model_name": "MiMo-V2.6-Pro",
+        "organization_id": "xiaomi",
+        "organization_name": "Xiaomi",
+        "conservative": 46.49,
+        "mu": 50.03,
+        "sigma": 1.18,
+        "ci_lower": 47.67,
+        "ci_upper": 52.38,
+        "rank": 40,
+        "rank_delta_14d": -2,
+        "games_played": 16
       },
       {
         "model_id": "minimax-m3.1-flash",
@@ -689,20 +689,6 @@
         "games_played": 22
       },
       {
-        "model_id": "gpt-5.5-pro",
-        "model_name": "GPT-5.5 Pro",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 44.8,
-        "mu": 51.28,
-        "sigma": 2.16,
-        "ci_lower": 46.96,
-        "ci_upper": 55.59,
-        "rank": 50,
-        "rank_delta_14d": 2,
-        "games_played": 5
-      },
-      {
         "model_id": "gpt-6.1-terra",
         "model_name": "GPT-6.1 Terra",
         "organization_id": "openai",
@@ -712,9 +698,23 @@
         "sigma": 1.65,
         "ci_lower": 46.45,
         "ci_upper": 53.03,
-        "rank": 51,
+        "rank": 50,
         "rank_delta_14d": -4,
         "games_played": 8
+      },
+      {
+        "model_id": "gpt-5.5-pro",
+        "model_name": "GPT-5.5 Pro",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 44.8,
+        "mu": 51.28,
+        "sigma": 2.16,
+        "ci_lower": 46.96,
+        "ci_upper": 55.59,
+        "rank": 51,
+        "rank_delta_14d": 2,
+        "games_played": 5
       },
       {
         "model_id": "mistral-large-4",
@@ -1697,20 +1697,6 @@
         "games_played": 3
       },
       {
-        "model_id": "inkling",
-        "model_name": "Inkling",
-        "organization_id": "thinking-machines",
-        "organization_name": "Thinking Machines Lab",
-        "conservative": 35.5,
-        "mu": 39.08,
-        "sigma": 1.19,
-        "ci_lower": 36.69,
-        "ci_upper": 41.47,
-        "rank": 122,
-        "rank_delta_14d": -18,
-        "games_played": 16
-      },
-      {
         "model_id": "gemini-3-flash-preview",
         "model_name": "Gemini 3 Flash",
         "organization_id": "google",
@@ -1720,7 +1706,7 @@
         "sigma": 0.92,
         "ci_lower": 36.42,
         "ci_upper": 40.1,
-        "rank": 123,
+        "rank": 122,
         "rank_delta_14d": -11,
         "games_played": 25
       },
@@ -1734,9 +1720,23 @@
         "sigma": 1.45,
         "ci_lower": 36.96,
         "ci_upper": 42.77,
-        "rank": 124,
+        "rank": 123,
         "rank_delta_14d": -10,
         "games_played": 9
+      },
+      {
+        "model_id": "inkling",
+        "model_name": "Inkling",
+        "organization_id": "thinking-machines",
+        "organization_name": "Thinking Machines Lab",
+        "conservative": 35.5,
+        "mu": 39.08,
+        "sigma": 1.19,
+        "ci_lower": 36.69,
+        "ci_upper": 41.47,
+        "rank": 124,
+        "rank_delta_14d": -18,
+        "games_played": 16
       },
       {
         "model_id": "claude-sonnet-4-6",
@@ -1935,20 +1935,6 @@
         "games_played": 19
       },
       {
-        "model_id": "muse-spark-1.2",
-        "model_name": "Muse Spark 1.2",
-        "organization_id": "meta",
-        "organization_name": "Meta",
-        "conservative": 34.05,
-        "mu": 42.53,
-        "sigma": 2.83,
-        "ci_lower": 36.88,
-        "ci_upper": 48.19,
-        "rank": 139,
-        "rank_delta_14d": -28,
-        "games_played": 2
-      },
-      {
         "model_id": "longcat-flash-thinking-2601",
         "model_name": "LongCat-Flash-Thinking-2601",
         "organization_id": "meituan",
@@ -1958,9 +1944,23 @@
         "sigma": 1.31,
         "ci_lower": 35.36,
         "ci_upper": 40.6,
-        "rank": 140,
+        "rank": 139,
         "rank_delta_14d": -10,
         "games_played": 11
+      },
+      {
+        "model_id": "muse-spark-1.2",
+        "model_name": "Muse Spark 1.2",
+        "organization_id": "meta",
+        "organization_name": "Meta",
+        "conservative": 34.05,
+        "mu": 42.53,
+        "sigma": 2.83,
+        "ci_lower": 36.88,
+        "ci_upper": 48.19,
+        "rank": 140,
+        "rank_delta_14d": -28,
+        "games_played": 2
       },
       {
         "model_id": "qwen3.6-27b",
@@ -2607,20 +2607,6 @@
         "games_played": 12
       },
       {
-        "model_id": "gpt-5.1-codex-high",
-        "model_name": "GPT-5.1 Codex High",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 28.42,
-        "mu": 39.72,
-        "sigma": 3.77,
-        "ci_lower": 32.18,
-        "ci_upper": 47.25,
-        "rank": 187,
-        "rank_delta_14d": -12,
-        "games_played": 1
-      },
-      {
         "model_id": "gpt-5-medium-2025-08-07",
         "model_name": "GPT-5 Medium",
         "organization_id": "openai",
@@ -2630,9 +2616,23 @@
         "sigma": 2.8,
         "ci_lower": 31.23,
         "ci_upper": 42.44,
-        "rank": 188,
+        "rank": 187,
         "rank_delta_14d": -14,
         "games_played": 2
+      },
+      {
+        "model_id": "gpt-5.1-codex-high",
+        "model_name": "GPT-5.1 Codex High",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 28.42,
+        "mu": 39.72,
+        "sigma": 3.77,
+        "ci_lower": 32.18,
+        "ci_upper": 47.25,
+        "rank": 188,
+        "rank_delta_14d": -12,
+        "games_played": 1
       },
       {
         "model_id": "gpt-5.3-chat-latest",
@@ -2817,20 +2817,6 @@
         "games_played": 15
       },
       {
-        "model_id": "gpt-oss-20b-high",
-        "model_name": "GPT OSS 20B High",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 26.69,
-        "mu": 35.12,
-        "sigma": 2.81,
-        "ci_lower": 29.5,
-        "ci_upper": 40.75,
-        "rank": 202,
-        "rank_delta_14d": -14,
-        "games_played": 2
-      },
-      {
         "model_id": "glm-4.5",
         "model_name": "GLM-4.5",
         "organization_id": "zai-org",
@@ -2840,9 +2826,23 @@
         "sigma": 1.19,
         "ci_lower": 27.88,
         "ci_upper": 32.63,
-        "rank": 203,
+        "rank": 202,
         "rank_delta_14d": -14,
         "games_played": 14
+      },
+      {
+        "model_id": "gpt-oss-20b-high",
+        "model_name": "GPT OSS 20B High",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 26.69,
+        "mu": 35.12,
+        "sigma": 2.81,
+        "ci_lower": 29.5,
+        "ci_upper": 40.75,
+        "rank": 203,
+        "rank_delta_14d": -14,
+        "games_played": 2
       },
       {
         "model_id": "o4-mini",
@@ -3503,20 +3503,6 @@
         "games_played": 15
       },
       {
-        "model_id": "qwen3-max",
-        "model_name": "Qwen3 Max",
-        "organization_id": "qwen",
-        "organization_name": "Alibaba Cloud / Qwen Team",
-        "conservative": 20.64,
-        "mu": 25.79,
-        "sigma": 1.72,
-        "ci_lower": 22.35,
-        "ci_upper": 29.22,
-        "rank": 251,
-        "rank_delta_14d": -15,
-        "games_played": 6
-      },
-      {
         "model_id": "k2-horizon-3.7b",
         "model_name": "K2 Horizon 3.7B",
         "organization_id": "ifm",
@@ -3526,9 +3512,23 @@
         "sigma": 1.55,
         "ci_lower": 22.19,
         "ci_upper": 28.39,
-        "rank": 252,
+        "rank": 251,
         "rank_delta_14d": -17,
         "games_played": 8
+      },
+      {
+        "model_id": "qwen3-max",
+        "model_name": "Qwen3 Max",
+        "organization_id": "qwen",
+        "organization_name": "Alibaba Cloud / Qwen Team",
+        "conservative": 20.64,
+        "mu": 25.79,
+        "sigma": 1.72,
+        "ci_lower": 22.35,
+        "ci_upper": 29.22,
+        "rank": 252,
+        "rank_delta_14d": -15,
+        "games_played": 6
       },
       {
         "model_id": "kimi-k2-instruct-0905",
@@ -5225,20 +5225,6 @@
         "games_played": 9
       },
       {
-        "model_id": "mistral-small-24b-instruct-2501",
-        "model_name": "Mistral Small 3 24B Instruct",
-        "organization_id": "mistral",
-        "organization_name": "Mistral AI",
-        "conservative": 3.29,
-        "mu": 7.88,
-        "sigma": 1.53,
-        "ci_lower": 4.82,
-        "ci_upper": 10.95,
-        "rank": 374,
-        "rank_delta_14d": -18,
-        "games_played": 8
-      },
-      {
         "model_id": "hermes-3-70b",
         "model_name": "Hermes 3 70B",
         "organization_id": "nous-research",
@@ -5248,9 +5234,23 @@
         "sigma": 1.14,
         "ci_lower": 4.43,
         "ci_upper": 8.97,
-        "rank": 375,
+        "rank": 374,
         "rank_delta_14d": -18,
         "games_played": 17
+      },
+      {
+        "model_id": "mistral-small-24b-instruct-2501",
+        "model_name": "Mistral Small 3 24B Instruct",
+        "organization_id": "mistral",
+        "organization_name": "Mistral AI",
+        "conservative": 3.29,
+        "mu": 7.88,
+        "sigma": 1.53,
+        "ci_lower": 4.82,
+        "ci_upper": 10.95,
+        "rank": 375,
+        "rank_delta_14d": -18,
+        "games_played": 8
       },
       {
         "model_id": "gpt-4o-mini-2024-07-18",
@@ -5939,20 +5939,6 @@
         "games_played": 17
       },
       {
-        "model_id": "gemma-2-9b-it",
-        "model_name": "Gemma 2 9B",
-        "organization_id": "google",
-        "organization_name": "Google",
-        "conservative": -5.66,
-        "mu": -2.17,
-        "sigma": 1.16,
-        "ci_lower": -4.5,
-        "ci_upper": 0.15,
-        "rank": 425,
-        "rank_delta_14d": -19,
-        "games_played": 16
-      },
-      {
         "model_id": "deepseek-vl2-tiny",
         "model_name": "DeepSeek VL2 Tiny",
         "organization_id": "deepseek",
@@ -5962,9 +5948,23 @@
         "sigma": 1.37,
         "ci_lower": -4.29,
         "ci_upper": 1.19,
-        "rank": 426,
+        "rank": 425,
         "rank_delta_14d": -17,
         "games_played": 14
+      },
+      {
+        "model_id": "gemma-2-9b-it",
+        "model_name": "Gemma 2 9B",
+        "organization_id": "google",
+        "organization_name": "Google",
+        "conservative": -5.66,
+        "mu": -2.17,
+        "sigma": 1.16,
+        "ci_lower": -4.5,
+        "ci_upper": 0.15,
+        "rank": 426,
+        "rank_delta_14d": -19,
+        "games_played": 16
       },
       {
         "model_id": "gemma-3n-e4b-it-litert-preview",
