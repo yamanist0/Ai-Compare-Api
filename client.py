@@ -170,6 +170,7 @@ print(f"Normalizing: {name}")
         # sort by conservative score descending
         def sort_key(item):
             val = item.get("conservative")
+            # Use a very small number if val is None so it sorts first
             return val if val is not None else -999999
 
         resolved_models.sort(key=sort_key, reverse=True)
