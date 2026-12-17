@@ -13,12 +13,12 @@
   "output_modalities": [],
   "input_price": null,
   "output_price": null,
-  "rank": 346,
-  "conservative": 7.71,
-  "mu": 13.42,
+  "rank": 348,
+  "conservative": 7.68,
+  "mu": 13.4,
   "sigma": 1.91,
-  "ci_lower": 9.61,
-  "ci_upper": 17.24,
+  "ci_lower": 9.59,
+  "ci_upper": 17.21,
   "games_played": 5,
-  "rank_delta_14d": -17
+  "rank_delta_14d": -18
 }

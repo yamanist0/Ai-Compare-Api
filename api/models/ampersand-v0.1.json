@@ -1,0 +1,28 @@
+{
+  "model_id": "ampersand-v0.1",
+  "name": "Ampersand v0.1",
+  "model_type": "llm",
+  "organization": "humans&",
+  "organization_id": "humansand",
+  "announcement_date": "2026-10-20",
+  "release_date": "2026-10-20",
+  "multimodal": false,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 200000.0,
+  "output_price": null,
+  "rank": 129,
+  "conservative": 35.11,
+  "mu": 46.5,
+  "sigma": 3.8,
+  "ci_lower": 38.9,
+  "ci_upper": 54.09,
+  "games_played": 1,
+  "rank_delta_14d": null
+}
