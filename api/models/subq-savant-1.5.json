@@ -1,0 +1,28 @@
+{
+  "model_id": "subq-savant-1.5",
+  "name": "SubQ Savant 1.5",
+  "model_type": "llm",
+  "organization": "Subquadratic",
+  "organization_id": "subquadratic",
+  "announcement_date": "2026-12-21",
+  "release_date": "2026-12-21",
+  "multimodal": false,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 10000.0,
+  "output_price": null,
+  "rank": 99,
+  "conservative": 39.37,
+  "mu": 47.36,
+  "sigma": 2.66,
+  "ci_lower": 42.03,
+  "ci_upper": 52.68,
+  "games_played": 4,
+  "rank_delta_14d": null
+}

@@ -1,0 +1,28 @@
+{
+  "model_id": "intellect-4",
+  "name": "INTELLECT-4",
+  "model_type": "llm",
+  "organization": "Prime Intellect",
+  "organization_id": "prime-intellect",
+  "announcement_date": "2026-12-18",
+  "release_date": "2026-12-18",
+  "multimodal": false,
+  "license": "mit",
+  "is_open": true,
+  "input_modalities": [
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 10000.0,
+  "output_price": null,
+  "rank": 100,
+  "conservative": 39.3,
+  "mu": 44.89,
+  "sigma": 1.87,
+  "ci_lower": 41.16,
+  "ci_upper": 48.62,
+  "games_played": 6,
+  "rank_delta_14d": null
+}

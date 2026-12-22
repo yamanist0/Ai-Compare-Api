@@ -1,0 +1,31 @@
+{
+  "model_id": "gemini-helium",
+  "name": "Gemini Helium",
+  "model_type": "llm",
+  "organization": "Google",
+  "organization_id": "google",
+  "announcement_date": "2026-12-18",
+  "release_date": "2026-12-18",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "audio",
+    "image",
+    "text",
+    "video"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 75000.0,
+  "output_price": null,
+  "rank": 21,
+  "conservative": 50.08,
+  "mu": 55.35,
+  "sigma": 1.76,
+  "ci_lower": 51.83,
+  "ci_upper": 58.86,
+  "games_played": 7,
+  "rank_delta_14d": null
+}

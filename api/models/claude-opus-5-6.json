@@ -1,0 +1,29 @@
+{
+  "model_id": "claude-opus-5-6",
+  "name": "Claude Opus 5.6",
+  "model_type": "llm",
+  "organization": "Anthropic",
+  "organization_id": "anthropic",
+  "announcement_date": "2026-12-21",
+  "release_date": "2026-12-21",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "image",
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 200000.0,
+  "output_price": null,
+  "rank": 1,
+  "conservative": 59.97,
+  "mu": 63.07,
+  "sigma": 1.03,
+  "ci_lower": 61.01,
+  "ci_upper": 65.13,
+  "games_played": 29,
+  "rank_delta_14d": null
+}
