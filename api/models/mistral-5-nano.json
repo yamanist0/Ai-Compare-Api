@@ -1,0 +1,29 @@
+{
+  "model_id": "mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "model_type": "llm",
+  "organization": "Mistral AI",
+  "organization_id": "mistral",
+  "announcement_date": "2026-12-17",
+  "release_date": "2026-12-17",
+  "multimodal": true,
+  "license": "mistral_5_ecosystem_open_weight_license",
+  "is_open": true,
+  "input_modalities": [
+    "image",
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 12500.0,
+  "output_price": null,
+  "rank": 75,
+  "conservative": 41.85,
+  "mu": 45.04,
+  "sigma": 1.06,
+  "ci_lower": 42.91,
+  "ci_upper": 47.17,
+  "games_played": 21,
+  "rank_delta_14d": null
+}
