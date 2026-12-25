@@ -128,7 +128,7 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 99,
+    "rank": 98,
     "conservative": 39.56,
     "mu": 47.1,
     "sigma": 2.51,
@@ -667,7 +667,7 @@
     "ci_lower": 44.18,
     "ci_upper": 50.7,
     "games_played": 8,
-    "rank_delta_14d": null
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen4-35b-a3b",
@@ -697,7 +697,7 @@
     "ci_lower": 40.24,
     "ci_upper": 46.6,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -22
   },
   {
     "model_id": "flux-3.1-image",
@@ -750,7 +750,7 @@
     "ci_lower": 14.44,
     "ci_upper": 32.74,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "medgemma-2-e4b-it",
@@ -774,7 +774,7 @@
     "ci_lower": 2.4,
     "ci_upper": 19.18,
     "games_played": 4,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "minimax-m4",
@@ -797,14 +797,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 45,
+    "rank": 44,
     "conservative": 45.62,
     "mu": 49.22,
     "sigma": 1.2,
     "ci_lower": 46.82,
     "ci_upper": 51.62,
     "games_played": 16,
-    "rank_delta_14d": 31
+    "rank_delta_14d": 34
   },
   {
     "model_id": "solar-mini-4-5",
@@ -832,7 +832,7 @@
     "ci_lower": 41.77,
     "ci_upper": 49.07,
     "games_played": 6,
-    "rank_delta_14d": null
+    "rank_delta_14d": -17
   },
   {
     "model_id": "flint-1.1",
@@ -856,7 +856,7 @@
     "ci_lower": 38.96,
     "ci_upper": 46.62,
     "games_played": 5,
-    "rank_delta_14d": null
+    "rank_delta_14d": -16
   },
   {
     "model_id": "ergo-1.0",
@@ -884,7 +884,7 @@
     "ci_lower": 45.18,
     "ci_upper": 52.43,
     "games_played": 6,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -15
   },
   {
     "model_id": "step-5",
@@ -914,7 +914,7 @@
     "ci_lower": 40.14,
     "ci_upper": 46.12,
     "games_played": 9,
-    "rank_delta_14d": null
+    "rank_delta_14d": -11
   },
   {
     "model_id": "magi-2",
@@ -1005,7 +1005,7 @@
     "ci_lower": 38.94,
     "ci_upper": 42.7,
     "games_played": 29,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -15
   },
   {
     "model_id": "aion-1.0-instruct",
@@ -1029,7 +1029,7 @@
     "ci_lower": -5.55,
     "ci_upper": 0.76,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "daisyrose-27b",
@@ -1058,7 +1058,7 @@
     "ci_lower": 38.61,
     "ci_upper": 46.31,
     "games_played": 5,
-    "rank_delta_14d": null
+    "rank_delta_14d": -22
   },
   {
     "model_id": "gemini-4-neon",
@@ -1118,7 +1118,7 @@
     "ci_lower": 55.89,
     "ci_upper": 61.32,
     "games_played": 13,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "gpt-6.2-astra-law",
@@ -1147,7 +1147,7 @@
     "ci_lower": 46.6,
     "ci_upper": 59.21,
     "games_played": 2,
-    "rank_delta_14d": null
+    "rank_delta_14d": 1
   },
   {
     "model_id": "gpt-6.2-sol",
@@ -1233,7 +1233,7 @@
     "ci_lower": 41.56,
     "ci_upper": 51.38,
     "games_played": 3,
-    "rank_delta_14d": null
+    "rank_delta_14d": -14
   },
   {
     "model_id": "mai-code-2-flash",
@@ -1261,7 +1261,7 @@
     "ci_lower": 37.31,
     "ci_upper": 47.14,
     "games_played": 3,
-    "rank_delta_14d": null
+    "rank_delta_14d": -24
   },
   {
     "model_id": "mai-image-2.7",
@@ -1348,7 +1348,7 @@
     "ci_lower": 40.17,
     "ci_upper": 46.35,
     "games_played": 9,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen4-max",
@@ -1409,7 +1409,7 @@
     "ci_lower": 47.66,
     "ci_upper": 55.84,
     "games_played": 5,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -5
   },
   {
     "model_id": "ernie-5.5-flash-preview",
@@ -1550,7 +1550,7 @@
     "ci_lower": 44.13,
     "ci_upper": 52.07,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -14
   },
   {
     "model_id": "seedream-5.5",
@@ -1658,7 +1658,7 @@
     "ci_lower": 42.36,
     "ci_upper": 58.61,
     "games_played": 1,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -17
   },
   {
     "model_id": "inkling-2-small",
@@ -1687,7 +1687,7 @@
     "ci_lower": 46.78,
     "ci_upper": 52.1,
     "games_played": 11,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -6
   },
   {
     "model_id": "gpt-image-2.6-flare",
@@ -1790,7 +1790,7 @@
     "ci_lower": 43.35,
     "ci_upper": 50.05,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -14
   },
   {
     "model_id": "longcat-2.5",
@@ -1909,7 +1909,7 @@
     "ci_lower": 32.76,
     "ci_upper": 42.26,
     "games_played": 3,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "lfm3-1.7b",
@@ -1933,7 +1933,7 @@
     "ci_lower": 25.7,
     "ci_upper": 30.01,
     "games_played": 19,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "lfm3-vl-2b",
@@ -1957,7 +1957,7 @@
     "ci_lower": 15.48,
     "ci_upper": 19.11,
     "games_played": 37,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-6.1-terra",
@@ -2102,7 +2102,7 @@
     "ci_lower": 36.42,
     "ci_upper": 42.35,
     "games_played": 10,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -11
   },
   {
     "model_id": "minimax-m3.1-flash",
@@ -2185,7 +2185,7 @@
     "ci_lower": 22.07,
     "ci_upper": 27.92,
     "games_played": 10,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "kling-v4",
@@ -2299,7 +2299,7 @@
     "ci_lower": 28.97,
     "ci_upper": 34.53,
     "games_played": 10,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "nemotron-3.5-super-vl-120b-a12b",
@@ -2329,7 +2329,7 @@
     "ci_lower": 34.25,
     "ci_upper": 38.37,
     "games_played": 19,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "grok-voice-3.0",
@@ -2413,7 +2413,7 @@
     "ci_lower": 43.45,
     "ci_upper": 61.4,
     "games_played": 1,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -10
   },
   {
     "model_id": "muse-wonder",
@@ -2444,7 +2444,7 @@
     "ci_lower": 47.16,
     "ci_upper": 51.87,
     "games_played": 16,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -10
   },
   {
     "model_id": "muse-wonder-1.0",
@@ -2552,7 +2552,7 @@
     "ci_lower": 47.53,
     "ci_upper": 51.35,
     "games_played": 35,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -6
   },
   {
     "model_id": "gemini-nano-banana-2.1",
@@ -2640,7 +2640,7 @@
     "ci_lower": 42.76,
     "ci_upper": 46.68,
     "games_played": 22,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -9
   },
   {
     "model_id": "embed-v5.0-fast",
@@ -2844,7 +2844,7 @@
     "ci_lower": 56.73,
     "ci_upper": 60.42,
     "games_played": 31,
-    "rank_delta_14d": -2
+    "rank_delta_14d": -1
   },
   {
     "model_id": "gpt-6-luna",
@@ -2873,7 +2873,7 @@
     "ci_lower": 41.62,
     "ci_upper": 49.45,
     "games_played": 5,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-6-sol",
@@ -2933,7 +2933,7 @@
     "ci_lower": 43.17,
     "ci_upper": 48.19,
     "games_played": 14,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "mimo-v2.6-pro",
@@ -2957,14 +2957,14 @@
     ],
     "input_price": 3600.0,
     "output_price": null,
-    "rank": 44,
+    "rank": 45,
     "conservative": 45.62,
     "mu": 49.14,
     "sigma": 1.17,
     "ci_lower": 46.79,
     "ci_upper": 51.48,
     "games_played": 16,
-    "rank_delta_14d": -6
+    "rank_delta_14d": -7
   },
   {
     "model_id": "solar-mini4",
@@ -2992,7 +2992,7 @@
     "ci_lower": 33.06,
     "ci_upper": 41.96,
     "games_played": 6,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -10
   },
   {
     "model_id": "grok-4.7",
@@ -3021,7 +3021,7 @@
     "ci_lower": 44.62,
     "ci_upper": 50.93,
     "games_played": 9,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -12
   },
   {
     "model_id": "qwen3.8-omni-flash",
@@ -3045,7 +3045,7 @@
     "ci_lower": 40.15,
     "ci_upper": 55.22,
     "games_played": 3,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -12
   },
   {
     "model_id": "gpt-6-astra-law",
@@ -3181,7 +3181,7 @@
     "ci_lower": 47.84,
     "ci_upper": 52.02,
     "games_played": 20,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -7
   },
   {
     "model_id": "gpt-live-1",
@@ -3235,7 +3235,7 @@
     "ci_lower": 47.41,
     "ci_upper": 55.95,
     "games_played": 4,
-    "rank_delta_14d": -6
+    "rank_delta_14d": -8
   },
   {
     "model_id": "gpt-image-2.5-flare",
@@ -3346,7 +3346,7 @@
     "ci_lower": 1.73,
     "ci_upper": 9.01,
     "games_played": 8,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "k2-horizon-32b",
@@ -3370,7 +3370,7 @@
     "ci_lower": 30.77,
     "ci_upper": 36.65,
     "games_played": 9,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -15
   },
   {
     "model_id": "k2-horizon-375b-a23b",
@@ -3394,7 +3394,7 @@
     "ci_lower": 37.73,
     "ci_upper": 42.13,
     "games_played": 18,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -12
   },
   {
     "model_id": "k2-horizon-3.7b",
@@ -3418,7 +3418,7 @@
     "ci_lower": 21.69,
     "ci_upper": 27.88,
     "games_played": 8,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -19
   },
   {
     "model_id": "k2-horizon-7b",
@@ -3442,7 +3442,7 @@
     "ci_lower": 26.14,
     "ci_upper": 32.32,
     "games_played": 8,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "k2-horizon-mova-36b-a4b",
@@ -3466,7 +3466,7 @@
     "ci_lower": 30.49,
     "ci_upper": 36.43,
     "games_played": 9,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -13
   },
   {
     "model_id": "ling-3.0-flash-fin",
@@ -3494,7 +3494,7 @@
     "ci_lower": 41.77,
     "ci_upper": 50.18,
     "games_played": 6,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -12
   },
   {
     "model_id": "gemini-3.8-flash",
@@ -3525,7 +3525,7 @@
     "ci_lower": 46.88,
     "ci_upper": 52.15,
     "games_played": 13,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "gemini-3.8-flash-cyber",
@@ -3549,7 +3549,7 @@
     "ci_lower": 38.81,
     "ci_upper": 52.1,
     "games_played": 2,
-    "rank_delta_14d": -31
+    "rank_delta_14d": -25
   },
   {
     "model_id": "muse-spark-1.3",
@@ -3662,7 +3662,7 @@
     "ci_lower": 45.82,
     "ci_upper": 61.21,
     "games_played": 1,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -8
   },
   {
     "model_id": "genjutsu",
@@ -3974,7 +3974,7 @@
     "ci_lower": 46.12,
     "ci_upper": 50.08,
     "games_played": 22,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -8
   },
   {
     "model_id": "qwen3.8-flash-next",
@@ -3998,7 +3998,7 @@
     "ci_lower": 46.19,
     "ci_upper": 50.14,
     "games_played": 22,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -8
   },
   {
     "model_id": "granite-4.2-30b",
@@ -4026,7 +4026,7 @@
     "ci_lower": 23.2,
     "ci_upper": 27.52,
     "games_played": 18,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -20
   },
   {
     "model_id": "granite-4.2-3b",
@@ -4054,7 +4054,7 @@
     "ci_lower": 15.1,
     "ci_upper": 20.42,
     "games_played": 13,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "granite-4.2-8b",
@@ -4082,7 +4082,7 @@
     "ci_lower": 19.59,
     "ci_upper": 23.99,
     "games_played": 18,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "wan-v3.0",
@@ -4175,7 +4175,7 @@
     "ci_lower": 42.1,
     "ci_upper": 48.79,
     "games_played": 7,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -13
   },
   {
     "model_id": "glm-5.3",
@@ -4233,7 +4233,7 @@
     "ci_lower": 42.39,
     "ci_upper": 46.33,
     "games_played": 23,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -15
   },
   {
     "model_id": "deepseek-v4-pro-0813",
@@ -4261,7 +4261,7 @@
     "ci_lower": 48.24,
     "ci_upper": 53.68,
     "games_played": 11,
-    "rank_delta_14d": -3
+    "rank_delta_14d": -5
   },
   {
     "model_id": "gemini-3.7-flash",
@@ -4285,14 +4285,14 @@
     ],
     "input_price": 750000.0,
     "output_price": null,
-    "rank": 57,
+    "rank": 56,
     "conservative": 44.13,
     "mu": 47.54,
     "sigma": 1.14,
     "ci_lower": 45.27,
     "ci_upper": 49.82,
     "games_played": 18,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -10
   },
   {
     "model_id": "grok-4.6",
@@ -4321,7 +4321,7 @@
     "ci_lower": 42.81,
     "ci_upper": 49.3,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -14
   },
   {
     "model_id": "lfm-2.5-vl-3b",
@@ -4345,7 +4345,7 @@
     "ci_lower": 3.09,
     "ci_upper": 7.55,
     "games_played": 23,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "north-micro-vision-instruct",
@@ -4369,7 +4369,7 @@
     "ci_lower": -5.24,
     "ci_upper": -0.09,
     "games_played": 19,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ltx-2.5-fast",
@@ -4456,7 +4456,7 @@
     "ci_lower": 28.33,
     "ci_upper": 39.6,
     "games_played": 2,
-    "rank_delta_14d": -31
+    "rank_delta_14d": -19
   },
   {
     "model_id": "nemotron-3.5-lightning-30b-a3b",
@@ -4484,7 +4484,7 @@
     "ci_lower": 21.6,
     "ci_upper": 26.55,
     "games_played": 13,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.6-cyber",
@@ -4542,7 +4542,7 @@
     "ci_lower": 34.32,
     "ci_upper": 37.99,
     "games_played": 26,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -16
   },
   {
     "model_id": "grok-imagine-image-2.0",
@@ -4599,7 +4599,7 @@
     "ci_lower": 33.91,
     "ci_upper": 39.59,
     "games_played": 9,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "muse-spark-1.2",
@@ -4629,7 +4629,7 @@
     "ci_lower": 36.36,
     "ci_upper": 47.66,
     "games_played": 2,
-    "rank_delta_14d": -34
+    "rank_delta_14d": -22
   },
   {
     "model_id": "flux-3-video",
@@ -4684,7 +4684,7 @@
     "ci_lower": 18.41,
     "ci_upper": 25.08,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "ling-3.0-flash",
@@ -4712,7 +4712,7 @@
     "ci_lower": 34.62,
     "ci_upper": 38.86,
     "games_played": 19,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "qwen-image-3.0",
@@ -4784,7 +4784,7 @@
     "ci_lower": 1.58,
     "ci_upper": 20.41,
     "games_played": 1,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.8-2.4t-a95b",
@@ -4830,14 +4830,14 @@
     ],
     "input_price": 150000.0,
     "output_price": null,
-    "rank": 88,
+    "rank": 87,
     "conservative": 40.47,
     "mu": 48.21,
     "sigma": 2.58,
     "ci_lower": 43.05,
     "ci_upper": 53.36,
     "games_played": 3,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -1
   },
   {
     "model_id": "qwen3.8-max",
@@ -4895,7 +4895,7 @@
     "ci_lower": 40.98,
     "ci_upper": 47.28,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -13
   },
   {
     "model_id": "minimax-h3",
@@ -4989,7 +4989,7 @@
     "ci_lower": 37.36,
     "ci_upper": 41.2,
     "games_played": 24,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -12
   },
   {
     "model_id": "claude-opus-5",
@@ -5042,7 +5042,7 @@
     "ci_lower": 38.28,
     "ci_upper": 53.67,
     "games_played": 1,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -20
   },
   {
     "model_id": "gemini-3.5-flash-lite",
@@ -5073,7 +5073,7 @@
     "ci_lower": 29.36,
     "ci_upper": 36.92,
     "games_played": 5,
-    "rank_delta_14d": -29
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-3.6-flash",
@@ -5097,14 +5097,14 @@
     ],
     "input_price": 1500000.0,
     "output_price": null,
-    "rank": 98,
+    "rank": 99,
     "conservative": 39.56,
     "mu": 44.73,
     "sigma": 1.72,
     "ci_lower": 41.28,
     "ci_upper": 48.18,
     "games_played": 6,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -17
   },
   {
     "model_id": "inkling",
@@ -5134,7 +5134,7 @@
     "ci_lower": 36.89,
     "ci_upper": 41.58,
     "games_played": 16,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -10
   },
   {
     "model_id": "laguna-s-2.1",
@@ -5162,7 +5162,7 @@
     "ci_lower": 37.78,
     "ci_upper": 44.72,
     "games_played": 6,
-    "rank_delta_14d": -32
+    "rank_delta_14d": -20
   },
   {
     "model_id": "grok-4.5",
@@ -5191,7 +5191,7 @@
     "ci_lower": 42.89,
     "ci_upper": 47.69,
     "games_played": 14,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -7
   },
   {
     "model_id": "kimi-k3",
@@ -5250,7 +5250,7 @@
     "ci_lower": 42.38,
     "ci_upper": 45.76,
     "games_played": 45,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -11
   },
   {
     "model_id": "gpt-5.6-sol",
@@ -5424,7 +5424,7 @@
     "ci_lower": 41.31,
     "ci_upper": 45.03,
     "games_played": 29,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -8
   },
   {
     "model_id": "bria-background-removal",
@@ -5594,7 +5594,7 @@
     "ci_lower": 25.03,
     "ci_upper": 33.39,
     "games_played": 4,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -19
   },
   {
     "model_id": "claude-sonnet-5",
@@ -5701,7 +5701,7 @@
     "ci_lower": 40.82,
     "ci_upper": 43.85,
     "games_played": 69,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -10
   },
   {
     "model_id": "glm-5.2",
@@ -5729,7 +5729,7 @@
     "ci_lower": 43.14,
     "ci_upper": 47.28,
     "games_played": 19,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -11
   },
   {
     "model_id": "grok-imagine-video-1.5",
@@ -5790,7 +5790,7 @@
     "ci_lower": 37.58,
     "ci_upper": 44.49,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -16
   },
   {
     "model_id": "diffusiongemma-26b-a4b-it",
@@ -5814,7 +5814,7 @@
     "ci_lower": 19.07,
     "ci_upper": 24.19,
     "games_played": 14,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "step-3.7-flash",
@@ -5844,7 +5844,7 @@
     "ci_lower": 29.84,
     "ci_upper": 39.1,
     "games_played": 4,
-    "rank_delta_14d": -32
+    "rank_delta_14d": -20
   },
   {
     "model_id": "claude-fable-5",
@@ -5897,7 +5897,7 @@
     "ci_lower": 22.38,
     "ci_upper": 30.0,
     "games_played": 5,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -20
   },
   {
     "model_id": "u2",
@@ -5926,7 +5926,7 @@
     "ci_lower": 21.77,
     "ci_upper": 27.1,
     "games_played": 11,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nemotron-3-ultra-550b-a55b",
@@ -5955,7 +5955,7 @@
     "ci_lower": 35.63,
     "ci_upper": 39.48,
     "games_played": 26,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "mai-code-1-flash",
@@ -5979,7 +5979,7 @@
     "ci_lower": 28.61,
     "ci_upper": 33.99,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mai-image-2.5",
@@ -6032,7 +6032,7 @@
     "ci_lower": 32.64,
     "ci_upper": 37.06,
     "games_played": 18,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "minimax-m3",
@@ -6062,7 +6062,7 @@
     "ci_lower": 39.94,
     "ci_upper": 43.87,
     "games_played": 25,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -12
   },
   {
     "model_id": "nemotron-content-safety-3.5",
@@ -6120,7 +6120,7 @@
     "ci_lower": 40.86,
     "ci_upper": 43.76,
     "games_played": 60,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -7
   },
   {
     "model_id": "claude-opus-4-8",
@@ -6173,7 +6173,7 @@
     "ci_lower": 21.55,
     "ci_upper": 26.28,
     "games_played": 15,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "command-a-plus-05-2026",
@@ -6197,7 +6197,7 @@
     "ci_lower": 23.92,
     "ci_upper": 29.4,
     "games_played": 10,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-3.5-flash",
@@ -6221,14 +6221,14 @@
     ],
     "input_price": 1500000.0,
     "output_price": null,
-    "rank": 87,
+    "rank": 88,
     "conservative": 40.47,
     "mu": 43.65,
     "sigma": 1.06,
     "ci_lower": 41.53,
     "ci_upper": 45.77,
     "games_played": 18,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -9
   },
   {
     "model_id": "qwen3.7-max",
@@ -6256,7 +6256,7 @@
     "ci_lower": 43.7,
     "ci_upper": 47.05,
     "games_played": 37,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -9
   },
   {
     "model_id": "grok-4.3",
@@ -6284,7 +6284,7 @@
     "ci_lower": 24.44,
     "ci_upper": 39.9,
     "games_played": 1,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gpt-5.5-instant",
@@ -6313,7 +6313,7 @@
     "ci_lower": 31.92,
     "ci_upper": 38.19,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-medium-3-5",
@@ -6342,7 +6342,7 @@
     "ci_lower": 26.23,
     "ci_upper": 32.47,
     "games_played": 8,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "seed-2.0-code",
@@ -6401,7 +6401,7 @@
     "ci_lower": 24.8,
     "ci_upper": 28.68,
     "games_played": 28,
-    "rank_delta_14d": -30
+    "rank_delta_14d": -22
   },
   {
     "model_id": "happyhorse-1.0",
@@ -6459,7 +6459,7 @@
     "ci_lower": 35.34,
     "ci_upper": 39.53,
     "games_played": 19,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "deepseek-v4-flash-max",
@@ -6487,7 +6487,7 @@
     "ci_lower": 38.32,
     "ci_upper": 42.5,
     "games_played": 19,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -12
   },
   {
     "model_id": "deepseek-v4-pro-max",
@@ -6515,7 +6515,7 @@
     "ci_lower": 42.08,
     "ci_upper": 46.13,
     "games_played": 22,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -10
   },
   {
     "model_id": "gpt-5.5",
@@ -6566,7 +6566,7 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 56,
+    "rank": 57,
     "conservative": 44.13,
     "mu": 50.58,
     "sigma": 2.15,
@@ -6604,7 +6604,7 @@
     "ci_lower": 35.5,
     "ci_upper": 41.27,
     "games_played": 11,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-image-2",
@@ -6663,7 +6663,7 @@
     "ci_lower": 34.27,
     "ci_upper": 37.32,
     "games_played": 43,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "kimi-k2.6",
@@ -6693,7 +6693,7 @@
     "ci_lower": 42.36,
     "ci_upper": 45.88,
     "games_played": 28,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -9
   },
   {
     "model_id": "claude-opus-4-7",
@@ -6722,7 +6722,7 @@
     "ci_lower": 43.27,
     "ci_upper": 47.25,
     "games_played": 20,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -7
   },
   {
     "model_id": "gpt-rosalind-research",
@@ -6751,7 +6751,7 @@
     "ci_lower": 32.81,
     "ci_upper": 46.76,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.6-35b-a3b",
@@ -6781,7 +6781,7 @@
     "ci_lower": 31.2,
     "ci_upper": 34.15,
     "games_played": 49,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -16
   },
   {
     "model_id": "wan-v2.7",
@@ -6837,7 +6837,7 @@
     "ci_lower": 25.47,
     "ci_upper": 29.98,
     "games_played": 15,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "muse-spark",
@@ -6861,7 +6861,7 @@
     "ci_lower": 41.02,
     "ci_upper": 45.38,
     "games_played": 18,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -6
   },
   {
     "model_id": "claude-mythos-preview",
@@ -6918,7 +6918,7 @@
     "ci_lower": 38.07,
     "ci_upper": 42.26,
     "games_played": 18,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -14
   },
   {
     "model_id": "gemma-4-26b-a4b-it",
@@ -6940,14 +6940,14 @@
     ],
     "input_price": 70000.0,
     "output_price": null,
-    "rank": 196,
+    "rank": 197,
     "conservative": 27.98,
     "mu": 31.81,
     "sigma": 1.28,
     "ci_lower": 29.25,
     "ci_upper": 34.36,
     "games_played": 12,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gemma-4-31b-it",
@@ -6978,7 +6978,7 @@
     "ci_lower": 32.55,
     "ci_upper": 37.22,
     "games_played": 15,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-4-e2b-it",
@@ -7002,7 +7002,7 @@
     "ci_lower": 6.61,
     "ci_upper": 12.4,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-4-e4b-it",
@@ -7030,7 +7030,7 @@
     "ci_lower": 13.24,
     "ci_upper": 18.85,
     "games_played": 11,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "glm-5v-turbo",
@@ -7060,7 +7060,7 @@
     "ci_lower": 29.95,
     "ci_upper": 36.7,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3.6-plus",
@@ -7090,7 +7090,7 @@
     "ci_lower": 37.92,
     "ci_upper": 40.71,
     "games_played": 64,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -14
   },
   {
     "model_id": "seedance-2.0-fast",
@@ -7183,7 +7183,7 @@
     "ci_lower": 27.74,
     "ci_upper": 37.65,
     "games_played": 3,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mimo-v2-pro",
@@ -7211,7 +7211,7 @@
     "ci_lower": 35.36,
     "ci_upper": 41.88,
     "games_played": 7,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "minimax-m2.7",
@@ -7239,7 +7239,7 @@
     "ci_lower": 35.98,
     "ci_upper": 42.25,
     "games_played": 8,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -14
   },
   {
     "model_id": "gpt-5.4-mini",
@@ -7261,14 +7261,14 @@
     ],
     "input_price": 750000.0,
     "output_price": null,
-    "rank": 197,
+    "rank": 196,
     "conservative": 27.98,
     "mu": 31.16,
     "sigma": 1.06,
     "ci_lower": 29.04,
     "ci_upper": 33.28,
     "games_played": 18,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-5.4-nano",
@@ -7297,7 +7297,7 @@
     "ci_lower": 25.19,
     "ci_upper": 29.39,
     "games_played": 19,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mistral-small-latest",
@@ -7326,7 +7326,7 @@
     "ci_lower": 18.8,
     "ci_upper": 24.59,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nemotron-3-super-120b-a12b",
@@ -7354,7 +7354,7 @@
     "ci_lower": 25.99,
     "ci_upper": 29.78,
     "games_played": 23,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "ltx-2-19b",
@@ -7414,7 +7414,7 @@
     "ci_lower": 1.28,
     "ci_upper": 22.57,
     "games_played": 1,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "grok-4.20-beta-0309-reasoning",
@@ -7443,7 +7443,7 @@
     "ci_lower": 24.85,
     "ci_upper": 36.61,
     "games_played": 2,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "grok-4.20-multi-agent-beta-0309",
@@ -7496,7 +7496,7 @@
     "ci_lower": 25.1,
     "ci_upper": 29.76,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "sarvam-30b",
@@ -7520,7 +7520,7 @@
     "ci_lower": 19.2,
     "ci_upper": 24.01,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.4",
@@ -7549,7 +7549,7 @@
     "ci_lower": 40.4,
     "ci_upper": 44.04,
     "games_played": 27,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -8
   },
   {
     "model_id": "gpt-5.3-chat-latest",
@@ -7578,7 +7578,7 @@
     "ci_lower": 30.9,
     "ci_upper": 43.36,
     "games_played": 2,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-3.1-flash-lite-preview",
@@ -7609,7 +7609,7 @@
     "ci_lower": 30.22,
     "ci_upper": 34.93,
     "games_played": 14,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3.5-0.8b",
@@ -7633,7 +7633,7 @@
     "ci_lower": -6.41,
     "ci_upper": -0.62,
     "games_played": 20,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-2b",
@@ -7657,7 +7657,7 @@
     "ci_lower": 3.65,
     "ci_upper": 8.52,
     "games_played": 20,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-4b",
@@ -7681,7 +7681,7 @@
     "ci_lower": 18.89,
     "ci_upper": 22.81,
     "games_played": 25,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-9b",
@@ -7711,7 +7711,7 @@
     "ci_lower": 23.84,
     "ci_upper": 27.6,
     "games_played": 25,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gemini-3.1-flash-image-preview",
@@ -7768,7 +7768,7 @@
     "ci_lower": 23.92,
     "ci_upper": 30.79,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-122b-a10b",
@@ -7798,7 +7798,7 @@
     "ci_lower": 33.67,
     "ci_upper": 36.39,
     "games_played": 81,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3.5-27b",
@@ -7828,7 +7828,7 @@
     "ci_lower": 32.51,
     "ci_upper": 35.2,
     "games_played": 82,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3.5-35b-a3b",
@@ -7858,7 +7858,7 @@
     "ci_lower": 29.52,
     "ci_upper": 32.26,
     "games_played": 81,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-3.1-pro-preview",
@@ -7889,7 +7889,7 @@
     "ci_lower": 41.96,
     "ci_upper": 45.95,
     "games_played": 21,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -12
   },
   {
     "model_id": "claude-sonnet-4-6",
@@ -7920,7 +7920,7 @@
     "ci_lower": 36.01,
     "ci_upper": 39.83,
     "games_played": 22,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "seed-1.8",
@@ -7950,7 +7950,7 @@
     "ci_lower": 33.08,
     "ci_upper": 36.18,
     "games_played": 56,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "seed-2.0-mini",
@@ -7980,7 +7980,7 @@
     "ci_lower": 27.5,
     "ci_upper": 30.74,
     "games_played": 79,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3.5-397b-a17b",
@@ -8010,7 +8010,7 @@
     "ci_lower": 37.39,
     "ci_upper": 40.58,
     "games_played": 37,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -14
   },
   {
     "model_id": "seed-2.0-lite",
@@ -8034,7 +8034,7 @@
     "ci_lower": 32.06,
     "ci_upper": 39.5,
     "games_played": 5,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -17
   },
   {
     "model_id": "seed-2.0-pro",
@@ -8064,7 +8064,7 @@
     "ci_lower": 39.43,
     "ci_upper": 46.24,
     "games_played": 6,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -13
   },
   {
     "model_id": "qwen3-max-thinking",
@@ -8092,7 +8092,7 @@
     "ci_lower": 31.72,
     "ci_upper": 35.12,
     "games_played": 33,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "seedream-5-lite",
@@ -8150,7 +8150,7 @@
     "ci_lower": 37.26,
     "ci_upper": 45.59,
     "games_played": 5,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -15
   },
   {
     "model_id": "glm-5",
@@ -8178,7 +8178,7 @@
     "ci_lower": 37.2,
     "ci_upper": 44.72,
     "games_played": 5,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -15
   },
   {
     "model_id": "minicpm-sala",
@@ -8202,7 +8202,7 @@
     "ci_lower": 14.58,
     "ci_upper": 19.97,
     "games_played": 12,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "claude-opus-4-6",
@@ -8231,7 +8231,7 @@
     "ci_lower": 43.48,
     "ci_upper": 47.2,
     "games_played": 26,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -8
   },
   {
     "model_id": "gpt-5.3-codex",
@@ -8260,7 +8260,7 @@
     "ci_lower": 36.3,
     "ci_upper": 44.05,
     "games_played": 6,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "longcat-flash-lite",
@@ -8288,7 +8288,7 @@
     "ci_lower": 18.44,
     "ci_upper": 23.25,
     "games_played": 13,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kling-v3",
@@ -8465,7 +8465,7 @@
     "ci_lower": 36.92,
     "ci_upper": 43.54,
     "games_played": 7,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "grok-imagine-image-pro",
@@ -8582,7 +8582,7 @@
     "ci_lower": 37.6,
     "ci_upper": 40.84,
     "games_played": 39,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -14
   },
   {
     "model_id": "ernie-5.0",
@@ -8606,7 +8606,7 @@
     "ci_lower": 33.91,
     "ci_upper": 41.35,
     "games_played": 5,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "glm-4.7-flash",
@@ -8634,7 +8634,7 @@
     "ci_lower": 23.46,
     "ci_upper": 30.39,
     "games_played": 6,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "flux-2-klein",
@@ -8687,7 +8687,7 @@
     "ci_lower": 26.02,
     "ci_upper": 33.64,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.2-codex",
@@ -8716,7 +8716,7 @@
     "ci_lower": 34.63,
     "ci_upper": 44.05,
     "games_played": 3,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "longcat-flash-thinking-2601",
@@ -8744,7 +8744,7 @@
     "ci_lower": 34.79,
     "ci_upper": 40.03,
     "games_played": 11,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -16
   },
   {
     "model_id": "glm-image",
@@ -9341,7 +9341,7 @@
     "ci_lower": 26.3,
     "ci_upper": 33.21,
     "games_played": 6,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "minimax-m2.1",
@@ -9369,7 +9369,7 @@
     "ci_lower": 31.06,
     "ci_upper": 35.56,
     "games_played": 15,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "glm-4.7",
@@ -9397,7 +9397,7 @@
     "ci_lower": 33.77,
     "ci_upper": 38.58,
     "games_played": 13,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "flux-2-max",
@@ -9457,7 +9457,7 @@
     "ci_lower": 35.94,
     "ci_upper": 39.62,
     "games_played": 25,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "gpt-image-1.5",
@@ -9515,7 +9515,7 @@
     "ci_lower": 30.08,
     "ci_upper": 34.66,
     "games_played": 15,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nemotron-3-nano-30b-a3b",
@@ -9543,7 +9543,7 @@
     "ci_lower": 20.6,
     "ci_upper": 25.17,
     "games_played": 15,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-max",
@@ -9571,7 +9571,7 @@
     "ci_lower": 21.91,
     "ci_upper": 28.78,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.2-2025-12-11",
@@ -9600,7 +9600,7 @@
     "ci_lower": 40.37,
     "ci_upper": 44.27,
     "games_played": 23,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -9
   },
   {
     "model_id": "gpt-5.2-pro-2025-12-11",
@@ -9629,7 +9629,7 @@
     "ci_lower": 42.94,
     "ci_upper": 49.58,
     "games_played": 7,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -10
   },
   {
     "model_id": "ministral-3-14b-base-2512",
@@ -9646,14 +9646,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 389,
+    "rank": 388,
     "conservative": 2.56,
     "mu": 8.33,
     "sigma": 1.92,
     "ci_lower": 4.48,
     "ci_upper": 12.17,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-14b-instruct-2512",
@@ -9677,7 +9677,7 @@
     "ci_lower": 11.48,
     "ci_upper": 20.38,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-14b-latest",
@@ -9706,7 +9706,7 @@
     "ci_lower": 21.32,
     "ci_upper": 29.57,
     "games_played": 4,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "ministral-3-3b-base-2512",
@@ -9730,7 +9730,7 @@
     "ci_lower": -5.44,
     "ci_upper": 2.39,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-3b-instruct-2512",
@@ -9754,7 +9754,7 @@
     "ci_lower": 3.56,
     "ci_upper": 12.57,
     "games_played": 4,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "ministral-3b-latest",
@@ -9783,7 +9783,7 @@
     "ci_lower": 11.95,
     "ci_upper": 20.16,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-8b-base-2512",
@@ -9807,7 +9807,7 @@
     "ci_lower": -0.2,
     "ci_upper": 7.48,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-8b-instruct-2512",
@@ -9831,7 +9831,7 @@
     "ci_lower": 9.02,
     "ci_upper": 17.85,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-8b-latest",
@@ -9860,7 +9860,7 @@
     "ci_lower": 17.37,
     "ci_upper": 25.59,
     "games_played": 4,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "mistral-large-3-675b-base-2512",
@@ -9884,7 +9884,7 @@
     "ci_lower": 9.32,
     "ci_upper": 16.94,
     "games_played": 5,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-latest",
@@ -9913,7 +9913,7 @@
     "ci_lower": 9.54,
     "ci_upper": 17.16,
     "games_played": 5,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-3-675B-instruct-2512-eagle",
@@ -9937,7 +9937,7 @@
     "ci_lower": 9.22,
     "ci_upper": 16.84,
     "games_played": 5,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-3-675b-instruct-2512-nvfp4",
@@ -9961,7 +9961,7 @@
     "ci_lower": 9.42,
     "ci_upper": 17.04,
     "games_played": 5,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -19
   },
   {
     "model_id": "nova-2-lite",
@@ -9991,7 +9991,7 @@
     "ci_lower": 24.68,
     "ci_upper": 29.03,
     "games_played": 18,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "nova-2-omni",
@@ -10015,7 +10015,7 @@
     "ci_lower": 25.27,
     "ci_upper": 30.16,
     "games_played": 16,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-2-pro",
@@ -10039,7 +10039,7 @@
     "ci_lower": 30.25,
     "ci_upper": 34.66,
     "games_played": 17,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -15
   },
   {
     "model_id": "nova-2-sonic",
@@ -10069,7 +10069,7 @@
     "ci_lower": 10.18,
     "ci_upper": 20.82,
     "games_played": 3,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -15
   },
   {
     "model_id": "deepseek-v3.2",
@@ -10097,7 +10097,7 @@
     "ci_lower": 32.56,
     "ci_upper": 36.94,
     "games_played": 16,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-chat",
@@ -10153,7 +10153,7 @@
     "ci_lower": 33.6,
     "ci_upper": 39.63,
     "games_played": 8,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-reasoner",
@@ -10181,7 +10181,7 @@
     "ci_lower": 31.96,
     "ci_upper": 36.56,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "flux-2-dev",
@@ -10410,7 +10410,7 @@
     "ci_lower": 37.91,
     "ci_upper": 43.34,
     "games_played": 11,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -13
   },
   {
     "model_id": "gpt-5.1-codex",
@@ -10439,7 +10439,7 @@
     "ci_lower": 30.75,
     "ci_upper": 41.87,
     "games_played": 3,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-3-pro-preview",
@@ -10470,7 +10470,7 @@
     "ci_lower": 37.86,
     "ci_upper": 41.87,
     "games_played": 21,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -11
   },
   {
     "model_id": "gemini-3-pro-image-preview",
@@ -10529,7 +10529,7 @@
     "ci_lower": 27.26,
     "ci_upper": 38.5,
     "games_played": 3,
-    "rank_delta_14d": 27
+    "rank_delta_14d": 35
   },
   {
     "model_id": "grok-4-1-fast-non-reasoning",
@@ -10616,7 +10616,7 @@
     "ci_lower": 27.72,
     "ci_upper": 40.08,
     "games_played": 4,
-    "rank_delta_14d": 55
+    "rank_delta_14d": 63
   },
   {
     "model_id": "gpt-5.1-2025-11-13",
@@ -10645,7 +10645,7 @@
     "ci_lower": 36.19,
     "ci_upper": 42.0,
     "games_played": 9,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.1-codex-high",
@@ -10674,7 +10674,7 @@
     "ci_lower": 31.84,
     "ci_upper": 46.9,
     "games_played": 1,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -10
   },
   {
     "model_id": "gpt-5.1-codex-mini",
@@ -10703,7 +10703,7 @@
     "ci_lower": 0.2,
     "ci_upper": 15.81,
     "games_played": 1,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5.1-high-2025-11-12",
@@ -10732,7 +10732,7 @@
     "ci_lower": 35.7,
     "ci_upper": 45.12,
     "games_played": 3,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.1-instant-2025-11-12",
@@ -10761,7 +10761,7 @@
     "ci_lower": 36.33,
     "ci_upper": 42.14,
     "games_played": 9,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "gpt-5.1-medium-2025-11-12",
@@ -10790,7 +10790,7 @@
     "ci_lower": 33.64,
     "ci_upper": 48.73,
     "games_played": 1,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5.1-thinking-2025-11-12",
@@ -10819,7 +10819,7 @@
     "ci_lower": 36.44,
     "ci_upper": 42.25,
     "games_played": 9,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "minimax-m2",
@@ -10847,7 +10847,7 @@
     "ci_lower": 26.69,
     "ci_upper": 31.29,
     "games_played": 15,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -13
   },
   {
     "model_id": "sonic-3",
@@ -10904,7 +10904,7 @@
     "ci_lower": 24.67,
     "ci_upper": 29.32,
     "games_played": 16,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "glm-4.6",
@@ -10934,7 +10934,7 @@
     "ci_lower": 28.87,
     "ci_upper": 35.18,
     "games_played": 7,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "claude-sonnet-4-5-20250929",
@@ -10965,7 +10965,7 @@
     "ci_lower": 32.19,
     "ci_upper": 38.55,
     "games_played": 9,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-v3.2-exp",
@@ -10993,7 +10993,7 @@
     "ci_lower": 27.74,
     "ci_upper": 32.41,
     "games_played": 14,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "longcat-flash-thinking",
@@ -11021,7 +11021,7 @@
     "ci_lower": 28.3,
     "ci_upper": 33.09,
     "games_played": 14,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3-vl-235b-a22b-instruct",
@@ -11051,7 +11051,7 @@
     "ci_lower": 23.84,
     "ci_upper": 26.78,
     "games_played": 50,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-235b-a22b-thinking",
@@ -11081,7 +11081,7 @@
     "ci_lower": 25.75,
     "ci_upper": 28.65,
     "games_played": 58,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-vl-30b-a3b-instruct",
@@ -11111,7 +11111,7 @@
     "ci_lower": 15.66,
     "ci_upper": 18.53,
     "games_played": 50,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-30b-a3b-thinking",
@@ -11141,7 +11141,7 @@
     "ci_lower": 17.6,
     "ci_upper": 20.44,
     "games_played": 50,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-32b-instruct",
@@ -11165,7 +11165,7 @@
     "ci_lower": 19.54,
     "ci_upper": 22.51,
     "games_played": 45,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-32b-thinking",
@@ -11189,7 +11189,7 @@
     "ci_lower": 22.86,
     "ci_upper": 25.82,
     "games_played": 47,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-vl-4b-instruct",
@@ -11218,7 +11218,7 @@
     "ci_lower": 10.2,
     "ci_upper": 13.24,
     "games_played": 45,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-4b-thinking",
@@ -11247,7 +11247,7 @@
     "ci_lower": 12.28,
     "ci_upper": 15.23,
     "games_played": 48,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-8b-instruct",
@@ -11277,7 +11277,7 @@
     "ci_lower": 13.19,
     "ci_upper": 16.15,
     "games_played": 46,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-vl-8b-thinking",
@@ -11306,7 +11306,7 @@
     "ci_lower": 15.55,
     "ci_upper": 18.41,
     "games_played": 50,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gpt-5-codex-2025-09-15",
@@ -11330,7 +11330,7 @@
     "ci_lower": 29.04,
     "ci_upper": 44.07,
     "games_played": 1,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3-next-80b-a3b-base",
@@ -11382,7 +11382,7 @@
     "ci_lower": 19.6,
     "ci_upper": 23.35,
     "games_played": 24,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-next-80b-a3b-thinking",
@@ -11410,7 +11410,7 @@
     "ci_lower": 23.22,
     "ci_upper": 27.05,
     "games_played": 22,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kimi-k2-0905",
@@ -11438,7 +11438,7 @@
     "ci_lower": 22.31,
     "ci_upper": 29.23,
     "games_played": 6,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -17
   },
   {
     "model_id": "kimi-k2-instruct-0905",
@@ -11462,7 +11462,7 @@
     "ci_lower": 20.94,
     "ci_upper": 24.49,
     "games_played": 27,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kimi-k2-thinking-0905",
@@ -11490,7 +11490,7 @@
     "ci_lower": 35.17,
     "ci_upper": 39.32,
     "games_played": 20,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -14
   },
   {
     "model_id": "mistral-large-3-2509",
@@ -11519,7 +11519,7 @@
     "ci_lower": 11.0,
     "ci_upper": 17.48,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ray-2",
@@ -11663,7 +11663,7 @@
     "ci_lower": 19.56,
     "ci_upper": 23.93,
     "games_played": 16,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "grok-4-fast",
@@ -11692,7 +11692,7 @@
     "ci_lower": 31.44,
     "ci_upper": 37.81,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-4-fast-non-reasoning",
@@ -11778,7 +11778,7 @@
     "ci_lower": 23.06,
     "ci_upper": 38.08,
     "games_played": 1,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nvidia-nemotron-nano-9b-v2",
@@ -11802,7 +11802,7 @@
     "ci_lower": 18.96,
     "ci_upper": 26.41,
     "games_played": 5,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "glm-4.5v",
@@ -11861,7 +11861,7 @@
     "ci_lower": 32.82,
     "ci_upper": 36.45,
     "games_played": 30,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-5-high-2025-08-07",
@@ -11890,7 +11890,7 @@
     "ci_lower": 35.03,
     "ci_upper": 46.25,
     "games_played": 2,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5-medium-2025-08-07",
@@ -11919,7 +11919,7 @@
     "ci_lower": 30.65,
     "ci_upper": 41.86,
     "games_played": 2,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5-mini-2025-08-07",
@@ -11948,7 +11948,7 @@
     "ci_lower": 27.67,
     "ci_upper": 35.24,
     "games_played": 5,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5-nano-2025-08-07",
@@ -11977,7 +11977,7 @@
     "ci_lower": 19.77,
     "ci_upper": 27.38,
     "games_played": 5,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "claude-opus-4-1-20250805",
@@ -12006,7 +12006,7 @@
     "ci_lower": 29.98,
     "ci_upper": 36.26,
     "games_played": 8,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-oss-120b",
@@ -12034,7 +12034,7 @@
     "ci_lower": 28.75,
     "ci_upper": 35.2,
     "games_played": 7,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-oss-120b-high",
@@ -12062,7 +12062,7 @@
     "ci_lower": 25.45,
     "ci_upper": 31.85,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-oss-20b",
@@ -12090,7 +12090,7 @@
     "ci_lower": 18.09,
     "ci_upper": 24.85,
     "games_played": 7,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gpt-oss-20b-high",
@@ -12118,7 +12118,7 @@
     "ci_lower": 29.12,
     "ci_upper": 40.37,
     "games_played": 2,
-    "rank_delta_14d": -21
+    "rank_delta_14d": -15
   },
   {
     "model_id": "glm-4.5",
@@ -12146,7 +12146,7 @@
     "ci_lower": 27.59,
     "ci_upper": 32.33,
     "games_played": 14,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -12
   },
   {
     "model_id": "glm-4.5-air",
@@ -12170,7 +12170,7 @@
     "ci_lower": 24.22,
     "ci_upper": 28.92,
     "games_played": 14,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "qwen3-235b-a22b-thinking-2507",
@@ -12198,7 +12198,7 @@
     "ci_lower": 27.31,
     "ci_upper": 31.05,
     "games_played": 24,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-235b-a22b-instruct-2507",
@@ -12226,7 +12226,7 @@
     "ci_lower": 23.53,
     "ci_upper": 27.25,
     "games_played": 25,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -17
   },
   {
     "model_id": "devstral-small-2507",
@@ -12254,7 +12254,7 @@
     "ci_lower": 11.33,
     "ci_upper": 26.4,
     "games_played": 1,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -16
   },
   {
     "model_id": "kimi-k2-base",
@@ -12278,7 +12278,7 @@
     "ci_lower": 13.36,
     "ci_upper": 18.68,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "kimi-k2-instruct",
@@ -12306,7 +12306,7 @@
     "ci_lower": 21.22,
     "ci_upper": 24.7,
     "games_played": 30,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "devstral-medium-2507",
@@ -12334,7 +12334,7 @@
     "ci_lower": 15.94,
     "ci_upper": 30.97,
     "games_played": 1,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "grok-4",
@@ -12363,7 +12363,7 @@
     "ci_lower": 33.76,
     "ci_upper": 40.59,
     "games_played": 7,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "grok-4-heavy",
@@ -12498,7 +12498,7 @@
     "ci_lower": -9.92,
     "ci_upper": -4.28,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e2b-it",
@@ -12522,7 +12522,7 @@
     "ci_lower": -10.64,
     "ci_upper": -5.96,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e4b",
@@ -12546,7 +12546,7 @@
     "ci_lower": -5.87,
     "ci_upper": -0.42,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e4b-it",
@@ -12575,7 +12575,7 @@
     "ci_lower": -4.75,
     "ci_upper": -0.13,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ernie-4.5",
@@ -12603,7 +12603,7 @@
     "ci_lower": -13.27,
     "ci_upper": -7.7,
     "games_played": 20,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-3.2-24b-instruct-2506",
@@ -12632,7 +12632,7 @@
     "ci_lower": 8.48,
     "ci_upper": 13.5,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-2.5-flash-lite",
@@ -12661,7 +12661,7 @@
     "ci_lower": 10.28,
     "ci_upper": 15.74,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "minimax-m1-40k",
@@ -12685,7 +12685,7 @@
     "ci_lower": 20.14,
     "ci_upper": 24.63,
     "games_played": 16,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "minimax-m1-80k",
@@ -12713,7 +12713,7 @@
     "ci_lower": 21.03,
     "ci_upper": 25.48,
     "games_played": 16,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "magistral-medium",
@@ -12737,7 +12737,7 @@
     "ci_lower": 13.36,
     "ci_upper": 20.23,
     "games_played": 6,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "magistral-small-2506",
@@ -12761,7 +12761,7 @@
     "ci_lower": 11.66,
     "ci_upper": 19.87,
     "games_played": 4,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "o3-pro-2025-06-10",
@@ -12819,7 +12819,7 @@
     "ci_lower": 29.54,
     "ci_upper": 34.57,
     "games_played": 13,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -15
   },
   {
     "model_id": "imagen-4.0-fast-generate-001",
@@ -12988,7 +12988,7 @@
     "ci_lower": 23.69,
     "ci_upper": 28.17,
     "games_played": 16,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -19
   },
   {
     "model_id": "claude-opus-4-20250514",
@@ -13017,7 +13017,7 @@
     "ci_lower": 27.73,
     "ci_upper": 33.63,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "claude-sonnet-4-20250514",
@@ -13046,7 +13046,7 @@
     "ci_lower": 24.33,
     "ci_upper": 30.32,
     "games_played": 8,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gemini-2.5-flash",
@@ -13076,7 +13076,7 @@
     "ci_lower": 21.42,
     "ci_upper": 26.14,
     "games_played": 15,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-2.5-pro",
@@ -13106,7 +13106,7 @@
     "ci_lower": 27.5,
     "ci_upper": 32.47,
     "games_played": 15,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-diffusion",
@@ -13130,7 +13130,7 @@
     "ci_lower": 1.01,
     "ci_upper": 7.44,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e2b-it-litert-preview",
@@ -13154,7 +13154,7 @@
     "ci_lower": -9.84,
     "ci_upper": -6.1,
     "games_played": 28,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e4b-it-litert-preview",
@@ -13178,7 +13178,7 @@
     "ci_lower": -5.47,
     "ci_upper": -1.82,
     "games_played": 28,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "medgemma-4b-it",
@@ -13202,7 +13202,7 @@
     "ci_lower": 11.98,
     "ci_upper": 26.0,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "granite-4.0-tiny-preview",
@@ -13226,7 +13226,7 @@
     "ci_lower": -5.24,
     "ci_upper": 0.5,
     "games_played": 12,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "bagel",
@@ -13278,7 +13278,7 @@
     "ci_lower": 8.58,
     "ci_upper": 19.91,
     "games_played": 2,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-reasoning",
@@ -13302,7 +13302,7 @@
     "ci_lower": 12.37,
     "ci_upper": 18.34,
     "games_played": 9,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "phi-4-reasoning-plus",
@@ -13326,7 +13326,7 @@
     "ci_lower": 15.39,
     "ci_upper": 21.35,
     "games_played": 9,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3-235b-a22b",
@@ -13354,7 +13354,7 @@
     "ci_lower": 15.22,
     "ci_upper": 19.22,
     "games_played": 21,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-30b-a3b",
@@ -13382,7 +13382,7 @@
     "ci_lower": 17.43,
     "ci_upper": 23.46,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-32b",
@@ -13410,7 +13410,7 @@
     "ci_lower": 18.63,
     "ci_upper": 24.89,
     "games_played": 8,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "llama-guard-4-12b",
@@ -13467,7 +13467,7 @@
     "ci_lower": 17.81,
     "ci_upper": 22.46,
     "games_played": 17,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "granite-3.3-8b-base",
@@ -13491,7 +13491,7 @@
     "ci_lower": -0.45,
     "ci_upper": 3.82,
     "games_played": 19,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "granite-3.3-8b-instruct",
@@ -13519,7 +13519,7 @@
     "ci_lower": 2.72,
     "ci_upper": 7.63,
     "games_played": 14,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "o3-2025-04-16",
@@ -13548,7 +13548,7 @@
     "ci_lower": 30.31,
     "ci_upper": 34.2,
     "games_played": 22,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "o4-mini",
@@ -13577,7 +13577,7 @@
     "ci_lower": 26.99,
     "ci_upper": 31.68,
     "games_played": 14,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-4.1-2025-04-14",
@@ -13606,7 +13606,7 @@
     "ci_lower": 17.31,
     "ci_upper": 20.96,
     "games_played": 28,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4.1-mini-2025-04-14",
@@ -13635,7 +13635,7 @@
     "ci_lower": 13.32,
     "ci_upper": 17.06,
     "games_played": 28,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4.1-nano-2025-04-14",
@@ -13664,7 +13664,7 @@
     "ci_lower": 1.43,
     "ci_upper": 6.45,
     "games_played": 24,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "l3-8b-lunaris-v1",
@@ -13716,7 +13716,7 @@
     "ci_lower": 19.55,
     "ci_upper": 26.61,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-4-maverick",
@@ -13745,7 +13745,7 @@
     "ci_lower": 14.7,
     "ci_upper": 19.72,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-4-scout",
@@ -13774,7 +13774,7 @@
     "ci_lower": 7.88,
     "ci_upper": 13.05,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "arcana",
@@ -13826,7 +13826,7 @@
     "ci_lower": 5.04,
     "ci_upper": 8.77,
     "games_played": 30,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-v3-0324",
@@ -13854,7 +13854,7 @@
     "ci_lower": 14.16,
     "ci_upper": 21.59,
     "games_played": 5,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "llama-3.1-nemotron-nano-8b-v1",
@@ -13878,7 +13878,7 @@
     "ci_lower": 5.13,
     "ci_upper": 11.84,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.3-nemotron-super-49b-v1",
@@ -13902,7 +13902,7 @@
     "ci_lower": 13.67,
     "ci_upper": 20.54,
     "games_played": 7,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "mistral-small-3.1-24b-base-2503",
@@ -13931,7 +13931,7 @@
     "ci_lower": 1.06,
     "ci_upper": 8.59,
     "games_played": 5,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-3.1-24b-instruct-2503",
@@ -13955,7 +13955,7 @@
     "ci_lower": 4.47,
     "ci_upper": 10.16,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-12b-it",
@@ -13984,7 +13984,7 @@
     "ci_lower": 5.37,
     "ci_upper": 9.12,
     "games_played": 26,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemma-3-1b-it",
@@ -14008,7 +14008,7 @@
     "ci_lower": -10.61,
     "ci_upper": -5.52,
     "games_played": 18,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-27b-it",
@@ -14037,7 +14037,7 @@
     "ci_lower": 8.0,
     "ci_upper": 11.73,
     "games_played": 27,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-4b-it",
@@ -14066,7 +14066,7 @@
     "ci_lower": -2.06,
     "ci_upper": 1.92,
     "games_played": 26,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwq-32b",
@@ -14090,7 +14090,7 @@
     "ci_lower": 14.94,
     "ci_upper": 21.37,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "cogView-4-250304",
@@ -14142,7 +14142,7 @@
     "ci_lower": 9.66,
     "ci_upper": 13.41,
     "games_played": 28,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-4.5",
@@ -14171,7 +14171,7 @@
     "ci_lower": 19.5,
     "ci_upper": 23.22,
     "games_played": 26,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "wan-2.1-14b",
@@ -14229,7 +14229,7 @@
     "ci_lower": 23.71,
     "ci_upper": 28.88,
     "games_played": 11,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "grok-3",
@@ -14258,7 +14258,7 @@
     "ci_lower": 30.74,
     "ci_upper": 38.25,
     "games_played": 5,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "grok-3-mini",
@@ -14287,7 +14287,7 @@
     "ci_lower": 31.96,
     "ci_upper": 40.62,
     "games_played": 4,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen-image-2.0",
@@ -14344,7 +14344,7 @@
     "ci_lower": 12.47,
     "ci_upper": 18.01,
     "games_played": 13,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-mini",
@@ -14368,7 +14368,7 @@
     "ci_lower": -4.06,
     "ci_upper": 0.38,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-multimodal-instruct",
@@ -14397,7 +14397,7 @@
     "ci_lower": 2.88,
     "ci_upper": 8.12,
     "games_played": 13,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-coder-480b-a35b-instruct",
@@ -14425,7 +14425,7 @@
     "ci_lower": 21.12,
     "ci_upper": 27.19,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mistral-small-24b-base-2501",
@@ -14449,7 +14449,7 @@
     "ci_lower": 0.09,
     "ci_upper": 5.87,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-24b-instruct-2501",
@@ -14470,14 +14470,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 386,
+    "rank": 385,
     "conservative": 2.98,
     "mu": 7.58,
     "sigma": 1.53,
     "ci_lower": 4.51,
     "ci_upper": 10.64,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -18
   },
   {
     "model_id": "o3-mini",
@@ -14505,7 +14505,7 @@
     "ci_lower": 20.82,
     "ci_upper": 24.75,
     "games_played": 25,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen2.5-vl-72b",
@@ -14529,7 +14529,7 @@
     "ci_lower": 12.62,
     "ci_upper": 16.54,
     "games_played": 27,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen2.5-vl-7b",
@@ -14553,7 +14553,7 @@
     "ci_lower": 6.9,
     "ci_upper": 10.94,
     "games_played": 29,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-2.0-flash-thinking",
@@ -14577,7 +14577,7 @@
     "ci_lower": 17.86,
     "ci_upper": 27.29,
     "games_played": 3,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "deepseek-r1",
@@ -14633,7 +14633,7 @@
     "ci_lower": 15.37,
     "ci_upper": 23.64,
     "games_played": 4,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-r1-distill-llama-8b",
@@ -14657,7 +14657,7 @@
     "ci_lower": 7.7,
     "ci_upper": 16.01,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-r1-distill-qwen-14b",
@@ -14681,7 +14681,7 @@
     "ci_lower": 11.71,
     "ci_upper": 19.96,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-r1-distill-qwen-1.5b",
@@ -14705,7 +14705,7 @@
     "ci_lower": -1.96,
     "ci_upper": 6.7,
     "games_played": 4,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "deepseek-r1-distill-qwen-32b",
@@ -14733,7 +14733,7 @@
     "ci_lower": 13.87,
     "ci_upper": 22.13,
     "games_played": 4,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-r1-distill-qwen-7b",
@@ -14757,7 +14757,7 @@
     "ci_lower": 9.12,
     "ci_upper": 17.4,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-r1-zero",
@@ -14781,7 +14781,7 @@
     "ci_lower": 16.95,
     "ci_upper": 25.21,
     "games_played": 4,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "kimi-k1.5",
@@ -14805,7 +14805,7 @@
     "ci_lower": 17.38,
     "ci_upper": 23.74,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "eleven_v3",
@@ -14920,7 +14920,7 @@
     "ci_lower": 21.64,
     "ci_upper": 26.01,
     "games_played": 16,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -17
   },
   {
     "model_id": "flux-2-flex",
@@ -15294,7 +15294,7 @@
     "ci_lower": 15.16,
     "ci_upper": 19.62,
     "games_played": 19,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qvq-72b-preview",
@@ -15318,7 +15318,7 @@
     "ci_lower": 9.32,
     "ci_upper": 19.09,
     "games_played": 3,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "o1-2024-12-17",
@@ -15346,7 +15346,7 @@
     "ci_lower": 20.66,
     "ci_upper": 25.17,
     "games_played": 16,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "o1-pro",
@@ -15370,7 +15370,7 @@
     "ci_lower": 21.31,
     "ci_upper": 32.59,
     "games_played": 2,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-vl2",
@@ -15399,7 +15399,7 @@
     "ci_lower": 2.85,
     "ci_upper": 7.84,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-vl2-small",
@@ -15423,7 +15423,7 @@
     "ci_lower": 1.2,
     "ci_upper": 6.23,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-vl2-tiny",
@@ -15447,7 +15447,7 @@
     "ci_lower": -4.58,
     "ci_upper": 0.9,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-2-image-1212",
@@ -15503,7 +15503,7 @@
     "ci_lower": 5.76,
     "ci_upper": 10.86,
     "games_played": 13,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "llama-3.3-70b-instruct",
@@ -15531,7 +15531,7 @@
     "ci_lower": 14.11,
     "ci_upper": 20.28,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "hunyuan-video",
@@ -15645,7 +15645,7 @@
     "ci_lower": 16.55,
     "ci_upper": 21.86,
     "games_played": 13,
-    "rank_delta_14d": -28
+    "rank_delta_14d": -20
   },
   {
     "model_id": "ink-whisper",
@@ -15958,7 +15958,7 @@
     "ci_lower": 9.98,
     "ci_upper": 18.26,
     "games_played": 4,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-lite",
@@ -15987,7 +15987,7 @@
     "ci_lower": 7.34,
     "ci_upper": 11.35,
     "games_played": 24,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-micro",
@@ -16015,7 +16015,7 @@
     "ci_lower": 2.49,
     "ci_upper": 7.48,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-pro",
@@ -16044,7 +16044,7 @@
     "ci_lower": 12.08,
     "ci_upper": 16.21,
     "games_played": 24,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "pixtral-large",
@@ -16073,7 +16073,7 @@
     "ci_lower": 12.19,
     "ci_upper": 19.12,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gen-4-aleph",
@@ -16384,7 +16384,7 @@
     "ci_lower": 5.42,
     "ci_upper": 11.39,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-5-sonnet-20241022",
@@ -16413,7 +16413,7 @@
     "ci_lower": 18.69,
     "ci_upper": 23.03,
     "games_played": 17,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mochi-1",
@@ -16497,7 +16497,7 @@
     "ci_lower": -4.21,
     "ci_upper": 1.71,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "hermes-3-405b",
@@ -16525,7 +16525,7 @@
     "ci_lower": 4.53,
     "ci_upper": 9.85,
     "games_played": 13,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-nemotron-70b-instruct",
@@ -16549,7 +16549,7 @@
     "ci_lower": 0.95,
     "ci_upper": 7.52,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-3",
@@ -16687,7 +16687,7 @@
     "ci_lower": -1.02,
     "ci_upper": 4.52,
     "games_played": 10,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.2-3b-instruct",
@@ -16715,7 +16715,7 @@
     "ci_lower": -5.69,
     "ci_upper": 0.11,
     "games_played": 10,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.2-90b-instruct",
@@ -16744,7 +16744,7 @@
     "ci_lower": 5.35,
     "ci_upper": 10.46,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen-2.5-14b-instruct",
@@ -16761,14 +16761,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 388,
+    "rank": 389,
     "conservative": 2.56,
     "mu": 6.08,
     "sigma": 1.17,
     "ci_lower": 3.74,
     "ci_upper": 8.43,
     "games_played": 15,
-    "rank_delta_14d": -27
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen-2.5-32b-instruct",
@@ -16792,7 +16792,7 @@
     "ci_lower": 7.41,
     "ci_upper": 11.79,
     "games_played": 17,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen-2.5-72b-instruct",
@@ -16820,7 +16820,7 @@
     "ci_lower": 12.07,
     "ci_upper": 16.88,
     "games_played": 14,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen-2.5-7b-instruct",
@@ -16848,7 +16848,7 @@
     "ci_lower": 2.54,
     "ci_upper": 7.41,
     "games_played": 14,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen-2.5-coder-32b-instruct",
@@ -16876,7 +16876,7 @@
     "ci_lower": 2.16,
     "ci_upper": 7.04,
     "games_played": 13,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen-2.5-coder-7b-instruct",
@@ -16900,7 +16900,7 @@
     "ci_lower": -3.04,
     "ci_upper": 1.78,
     "games_played": 14,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mistral-small-2409",
@@ -16957,7 +16957,7 @@
     "ci_lower": -1.52,
     "ci_upper": 3.86,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "l3.1-70b-euryale-v2.2",
@@ -17013,7 +17013,7 @@
     "ci_lower": 10.76,
     "ci_upper": 19.01,
     "games_played": 5,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "o1-preview",
@@ -17041,7 +17041,7 @@
     "ci_lower": 16.78,
     "ci_upper": 22.91,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "aura-asteria-en",
@@ -17492,7 +17492,7 @@
     "ci_lower": 0.11,
     "ci_upper": 7.09,
     "games_played": 6,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen2-vl-72b",
@@ -17516,7 +17516,7 @@
     "ci_lower": 14.26,
     "ci_upper": 19.87,
     "games_played": 12,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-3.5-mini-instruct",
@@ -17544,7 +17544,7 @@
     "ci_lower": -3.84,
     "ci_upper": 0.24,
     "games_played": 22,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-3.5-moe-instruct",
@@ -17568,7 +17568,7 @@
     "ci_lower": 1.93,
     "ci_upper": 6.06,
     "games_played": 22,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-3.5-vision-instruct",
@@ -17592,7 +17592,7 @@
     "ci_lower": -2.58,
     "ci_upper": 4.47,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "jamba-1.5-large",
@@ -17620,7 +17620,7 @@
     "ci_lower": 1.37,
     "ci_upper": 7.5,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "jamba-1.5-mini",
@@ -17648,7 +17648,7 @@
     "ci_lower": -5.1,
     "ci_upper": 1.18,
     "games_played": 8,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "hermes-3-70b",
@@ -17669,14 +17669,14 @@
     ],
     "input_price": 700000.0,
     "output_price": null,
-    "rank": 385,
+    "rank": 386,
     "conservative": 2.98,
     "mu": 6.39,
     "sigma": 1.14,
     "ci_lower": 4.12,
     "ci_upper": 8.66,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -16
   },
   {
     "model_id": "grok-2",
@@ -17705,7 +17705,7 @@
     "ci_lower": 11.74,
     "ci_upper": 17.69,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-2-mini",
@@ -17729,7 +17729,7 @@
     "ci_lower": 8.92,
     "ci_upper": 14.87,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-4o-2024-08-06",
@@ -17758,7 +17758,7 @@
     "ci_lower": 13.34,
     "ci_upper": 16.61,
     "games_played": 37,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "flux-1.1-pro",
@@ -17902,7 +17902,7 @@
     "ci_lower": 8.41,
     "ci_upper": 16.8,
     "games_played": 4,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "llama-3.1-405b-instruct",
@@ -17930,7 +17930,7 @@
     "ci_lower": 14.82,
     "ci_upper": 20.1,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-70b-instruct",
@@ -17958,7 +17958,7 @@
     "ci_lower": 7.72,
     "ci_upper": 13.07,
     "games_played": 16,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-8b-instruct",
@@ -17986,7 +17986,7 @@
     "ci_lower": -2.36,
     "ci_upper": 3.23,
     "games_played": 16,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen2-72b-instruct",
@@ -18010,7 +18010,7 @@
     "ci_lower": 5.82,
     "ci_upper": 10.27,
     "games_played": 17,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen2-7b-instruct",
@@ -18034,7 +18034,7 @@
     "ci_lower": -4.33,
     "ci_upper": 0.94,
     "games_played": 14,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4o-mini-2024-07-18",
@@ -18063,7 +18063,7 @@
     "ci_lower": 4.06,
     "ci_upper": 9.88,
     "games_played": 9,
-    "rank_delta_14d": -23
+    "rank_delta_14d": -15
   },
   {
     "model_id": "mistral-nemo-instruct-2407",
@@ -18091,7 +18091,7 @@
     "ci_lower": -4.07,
     "ci_upper": 2.75,
     "games_played": 7,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-2-27b-it",
@@ -18115,7 +18115,7 @@
     "ci_lower": -0.62,
     "ci_upper": 4.08,
     "games_played": 16,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemma-2-9b-it",
@@ -18139,7 +18139,7 @@
     "ci_lower": -4.77,
     "ci_upper": -0.13,
     "games_played": 16,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-5-sonnet-20240620",
@@ -18168,7 +18168,7 @@
     "ci_lower": 16.13,
     "ci_upper": 21.96,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "codestral-22b",
@@ -18192,7 +18192,7 @@
     "ci_lower": 1.82,
     "ci_upper": 13.21,
     "games_played": 2,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "chatgpt-4o-latest",
@@ -18221,7 +18221,7 @@
     "ci_lower": 27.4,
     "ci_upper": 42.44,
     "games_played": 1,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-4o-2024-05-13",
@@ -18250,7 +18250,7 @@
     "ci_lower": 11.91,
     "ci_upper": 17.89,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-v2.5",
@@ -18278,7 +18278,7 @@
     "ci_lower": 8.37,
     "ci_upper": 13.98,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-1.5-flash",
@@ -18307,7 +18307,7 @@
     "ci_lower": 5.92,
     "ci_upper": 10.22,
     "games_played": 20,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-1.5-pro",
@@ -18336,7 +18336,7 @@
     "ci_lower": 11.9,
     "ci_upper": 16.12,
     "games_played": 21,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "grok-1.5v",
@@ -18360,7 +18360,7 @@
     "ci_lower": -0.34,
     "ci_upper": 6.26,
     "games_played": 7,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-4-turbo-2024-04-09",
@@ -18388,7 +18388,7 @@
     "ci_lower": 9.8,
     "ci_upper": 16.68,
     "games_played": 6,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-1.5",
@@ -18412,7 +18412,7 @@
     "ci_lower": -2.31,
     "ci_upper": 3.37,
     "games_played": 9,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-1.5-flash-8b",
@@ -18441,7 +18441,7 @@
     "ci_lower": -0.5,
     "ci_upper": 5.12,
     "games_played": 13,
-    "rank_delta_14d": -26
+    "rank_delta_14d": -18
   },
   {
     "model_id": "claude-3-haiku-20240307",
@@ -18470,7 +18470,7 @@
     "ci_lower": -1.14,
     "ci_upper": 4.28,
     "games_played": 10,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-opus-20240229",
@@ -18499,7 +18499,7 @@
     "ci_lower": 10.11,
     "ci_upper": 15.4,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-sonnet-20240229",
@@ -18528,7 +18528,7 @@
     "ci_lower": 1.96,
     "ci_upper": 7.16,
     "games_played": 11,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-1.0-pro",
@@ -18556,7 +18556,7 @@
     "ci_lower": -4.85,
     "ci_upper": 1.82,
     "games_played": 9,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "best",
@@ -18782,7 +18782,7 @@
     "ci_lower": 3.44,
     "ci_upper": 9.59,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-3.5-turbo-0125",
@@ -18810,7 +18810,7 @@
     "ci_lower": -8.82,
     "ci_upper": -2.48,
     "games_played": 8,
-    "rank_delta_14d": -25
+    "rank_delta_14d": -17
   },
   {
     "model_id": "whisper-1",
