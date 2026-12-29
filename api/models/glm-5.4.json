@@ -7,8 +7,8 @@
   "announcement_date": "2026-11-23",
   "release_date": "2026-12-02",
   "multimodal": true,
-  "license": "proprietary",
-  "is_open": false,
+  "license": "glm_5_4",
+  "is_open": true,
   "input_modalities": [
     "image",
     "text",

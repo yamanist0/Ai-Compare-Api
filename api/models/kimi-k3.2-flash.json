@@ -1,0 +1,30 @@
+{
+  "model_id": "kimi-k3.2-flash",
+  "name": "Kimi K3.2 Flash",
+  "model_type": "llm",
+  "organization": "Moonshot AI",
+  "organization_id": "moonshotai",
+  "announcement_date": "2026-12-22",
+  "release_date": "2026-12-22",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "image",
+    "text",
+    "video"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 6000.0,
+  "output_price": null,
+  "rank": 32,
+  "conservative": 47.69,
+  "mu": 52.38,
+  "sigma": 1.56,
+  "ci_lower": 49.26,
+  "ci_upper": 55.5,
+  "games_played": 8,
+  "rank_delta_14d": null
+}
