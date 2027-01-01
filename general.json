@@ -503,7 +503,7 @@
         "ci_lower": 47.87,
         "ci_upper": 51.46,
         "rank": 36,
-        "rank_delta_14d": -7,
+        "rank_delta_14d": -8,
         "games_played": 27
       },
       {
@@ -545,7 +545,7 @@
         "ci_lower": 47.74,
         "ci_upper": 52.21,
         "rank": 39,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -10,
         "games_played": 18
       },
       {
@@ -559,7 +559,7 @@
         "ci_lower": 47.54,
         "ci_upper": 51.35,
         "rank": 40,
-        "rank_delta_14d": -7,
+        "rank_delta_14d": -8,
         "games_played": 35
       },
       {
@@ -601,7 +601,7 @@
         "ci_lower": 47.22,
         "ci_upper": 51.91,
         "rank": 43,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -10,
         "games_played": 16
       },
       {
@@ -629,7 +629,7 @@
         "ci_lower": 47.81,
         "ci_upper": 55.98,
         "rank": 45,
-        "rank_delta_14d": -5,
+        "rank_delta_14d": -7,
         "games_played": 5
       },
       {
@@ -643,7 +643,7 @@
         "ci_lower": 46.92,
         "ci_upper": 51.68,
         "rank": 46,
-        "rank_delta_14d": 34,
+        "rank_delta_14d": 33,
         "games_played": 16
       },
       {
@@ -657,7 +657,7 @@
         "ci_lower": 46.57,
         "ci_upper": 51.25,
         "rank": 47,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -8,
         "games_played": 16
       },
       {
@@ -685,21 +685,7 @@
         "ci_lower": 46.65,
         "ci_upper": 51.97,
         "rank": 49,
-        "rank_delta_14d": -6,
-        "games_played": 11
-      },
-      {
-        "model_id": "muse-spark-1.1",
-        "model_name": "Muse Spark 1.1",
-        "organization_id": "meta",
-        "organization_name": "Meta",
-        "conservative": 45.3,
-        "mu": 49.21,
-        "sigma": 1.3,
-        "ci_lower": 46.6,
-        "ci_upper": 51.81,
-        "rank": 50,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -8,
         "games_played": 11
       },
       {
@@ -712,9 +698,23 @@
         "sigma": 1.24,
         "ci_lower": 46.54,
         "ci_upper": 51.48,
-        "rank": 51,
-        "rank_delta_14d": -11,
+        "rank": 50,
+        "rank_delta_14d": -10,
         "games_played": 13
+      },
+      {
+        "model_id": "muse-spark-1.1",
+        "model_name": "Muse Spark 1.1",
+        "organization_id": "meta",
+        "organization_name": "Meta",
+        "conservative": 45.3,
+        "mu": 49.21,
+        "sigma": 1.3,
+        "ci_lower": 46.6,
+        "ci_upper": 51.81,
+        "rank": 51,
+        "rank_delta_14d": -9,
+        "games_played": 11
       },
       {
         "model_id": "swe-2",
@@ -727,7 +727,7 @@
         "ci_lower": 47.34,
         "ci_upper": 55.87,
         "rank": 52,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -7,
         "games_played": 4
       },
       {
@@ -741,7 +741,7 @@
         "ci_lower": 46.14,
         "ci_upper": 50.09,
         "rank": 53,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -10,
         "games_played": 22
       },
       {
@@ -755,7 +755,7 @@
         "ci_lower": 46.07,
         "ci_upper": 50.02,
         "rank": 54,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -10,
         "games_played": 22
       },
       {
@@ -783,7 +783,7 @@
         "ci_lower": 45.84,
         "ci_upper": 50.86,
         "rank": 56,
-        "rank_delta_14d": 93,
+        "rank_delta_14d": 98,
         "games_played": 14
       },
       {
@@ -811,7 +811,7 @@
         "ci_lower": 45.77,
         "ci_upper": 52.32,
         "rank": 58,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -8,
         "games_played": 8
       },
       {
@@ -839,7 +839,7 @@
         "ci_lower": 46.17,
         "ci_upper": 54.77,
         "rank": 60,
-        "rank_delta_14d": -7,
+        "rank_delta_14d": -11,
         "games_played": 5
       },
       {
@@ -895,7 +895,7 @@
         "ci_lower": 45.53,
         "ci_upper": 53.21,
         "rank": 64,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -11,
         "games_played": 5
       },
       {
@@ -923,7 +923,7 @@
         "ci_lower": 44.67,
         "ci_upper": 50.96,
         "rank": 66,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -9,
         "games_played": 9
       },
       {
@@ -937,7 +937,7 @@
         "ci_lower": 43.83,
         "ci_upper": 46.89,
         "rank": 67,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -11,
         "games_played": 70
       },
       {
@@ -965,7 +965,7 @@
         "ci_lower": 43.63,
         "ci_upper": 46.98,
         "rank": 69,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -10,
         "games_played": 37
       },
       {
@@ -979,7 +979,7 @@
         "ci_lower": 43.41,
         "ci_upper": 47.13,
         "rank": 70,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -10,
         "games_played": 26
       },
       {
@@ -1007,7 +1007,7 @@
         "ci_lower": 43.22,
         "ci_upper": 47.21,
         "rank": 72,
-        "rank_delta_14d": -8,
+        "rank_delta_14d": -9,
         "games_played": 20
       },
       {
@@ -1021,7 +1021,7 @@
         "ci_lower": 43.11,
         "ci_upper": 47.25,
         "rank": 73,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -11,
         "games_played": 19
       },
       {
@@ -1049,7 +1049,7 @@
         "ci_lower": 44.03,
         "ci_upper": 51.99,
         "rank": 75,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -14,
         "games_played": 6
       },
       {
@@ -1063,7 +1063,7 @@
         "ci_lower": 45.7,
         "ci_upper": 61.09,
         "rank": 76,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -11,
         "games_played": 1
       },
       {
@@ -1077,7 +1077,7 @@
         "ci_lower": 43.01,
         "ci_upper": 47.8,
         "rank": 77,
-        "rank_delta_14d": -6,
+        "rank_delta_14d": -5,
         "games_played": 14
       },
       {
@@ -1091,7 +1091,7 @@
         "ci_lower": 43.03,
         "ci_upper": 48.05,
         "rank": 78,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -14,
         "games_played": 14
       },
       {
@@ -1105,7 +1105,7 @@
         "ci_lower": 42.74,
         "ci_upper": 46.65,
         "rank": 79,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -13,
         "games_played": 22
       },
       {
@@ -1119,7 +1119,7 @@
         "ci_lower": 43.24,
         "ci_upper": 49.94,
         "rank": 80,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -13,
         "games_played": 7
       },
       {
@@ -1133,7 +1133,7 @@
         "ci_lower": 42.32,
         "ci_upper": 45.7,
         "rank": 81,
-        "rank_delta_14d": -12,
+        "rank_delta_14d": -11,
         "games_played": 45
       },
       {
@@ -1147,7 +1147,7 @@
         "ci_lower": 42.27,
         "ci_upper": 45.8,
         "rank": 82,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -13,
         "games_played": 28
       },
       {
@@ -1161,7 +1161,7 @@
         "ci_lower": 42.33,
         "ci_upper": 46.28,
         "rank": 83,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 23
       },
       {
@@ -1175,7 +1175,7 @@
         "ci_lower": 42.79,
         "ci_upper": 49.43,
         "rank": 84,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -13,
         "games_played": 7
       },
       {
@@ -1189,7 +1189,7 @@
         "ci_lower": 42.67,
         "ci_upper": 49.16,
         "rank": 85,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -12,
         "games_played": 8
       },
       {
@@ -1203,7 +1203,7 @@
         "ci_lower": 42.04,
         "ci_upper": 46.1,
         "rank": 86,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -12,
         "games_played": 22
       },
       {
@@ -1217,7 +1217,7 @@
         "ci_lower": 41.85,
         "ci_upper": 45.84,
         "rank": 87,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -12,
         "games_played": 21
       },
       {
@@ -1245,7 +1245,7 @@
         "ci_lower": 43.07,
         "ci_upper": 53.39,
         "rank": 89,
-        "rank_delta_14d": -2,
+        "rank_delta_14d": -8,
         "games_played": 3
       },
       {
@@ -1259,7 +1259,7 @@
         "ci_lower": 42.1,
         "ci_upper": 48.79,
         "rank": 90,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -12,
         "games_played": 7
       },
       {
@@ -1273,7 +1273,7 @@
         "ci_lower": 41.42,
         "ci_upper": 45.66,
         "rank": 91,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -14,
         "games_played": 18
       },
       {
@@ -1287,7 +1287,7 @@
         "ci_lower": 41.23,
         "ci_upper": 44.95,
         "rank": 92,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -12,
         "games_played": 29
       },
       {
@@ -1315,7 +1315,7 @@
         "ci_lower": 40.79,
         "ci_upper": 43.7,
         "rank": 94,
-        "rank_delta_14d": -8,
+        "rank_delta_14d": -10,
         "games_played": 60
       },
       {
@@ -1329,7 +1329,7 @@
         "ci_lower": 40.75,
         "ci_upper": 43.78,
         "rank": 95,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -12,
         "games_played": 69
       },
       {
@@ -1343,7 +1343,7 @@
         "ci_lower": 41.71,
         "ci_upper": 48.99,
         "rank": 96,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -14,
         "games_played": 6
       },
       {
@@ -1357,7 +1357,7 @@
         "ci_lower": 40.95,
         "ci_upper": 45.3,
         "rank": 97,
-        "rank_delta_14d": -7,
+        "rank_delta_14d": -11,
         "games_played": 18
       },
       {
@@ -1385,7 +1385,7 @@
         "ci_lower": 41.56,
         "ci_upper": 49.39,
         "rank": 99,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -11,
         "games_played": 5
       },
       {
@@ -1413,7 +1413,7 @@
         "ci_lower": 41.21,
         "ci_upper": 48.1,
         "rank": 101,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -14,
         "games_played": 6
       },
       {
@@ -1427,7 +1427,7 @@
         "ci_lower": 40.32,
         "ci_upper": 43.95,
         "rank": 102,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -12,
         "games_played": 27
       },
       {
@@ -1455,7 +1455,7 @@
         "ci_lower": 40.29,
         "ci_upper": 44.2,
         "rank": 104,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -12,
         "games_played": 23
       },
       {
@@ -1483,7 +1483,7 @@
         "ci_lower": 41.46,
         "ci_upper": 51.28,
         "rank": 106,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -12,
         "games_played": 3
       },
       {
@@ -1525,7 +1525,7 @@
         "ci_lower": 39.84,
         "ci_upper": 43.76,
         "rank": 109,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -14,
         "games_played": 25
       },
       {
@@ -1539,7 +1539,7 @@
         "ci_lower": 40.24,
         "ci_upper": 46.2,
         "rank": 110,
-        "rank_delta_14d": -11,
+        "rank_delta_14d": -10,
         "games_played": 9
       },
       {
@@ -1553,7 +1553,7 @@
         "ci_lower": 40.04,
         "ci_upper": 46.39,
         "rank": 111,
-        "rank_delta_14d": -23,
+        "rank_delta_14d": -20,
         "games_played": 8
       },
       {
@@ -1581,7 +1581,7 @@
         "ci_lower": 42.28,
         "ci_upper": 58.53,
         "rank": 113,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 1
       },
       {
@@ -1609,7 +1609,7 @@
         "ci_lower": 39.37,
         "ci_upper": 46.18,
         "rank": 115,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -1637,7 +1637,7 @@
         "ci_lower": 38.3,
         "ci_upper": 42.47,
         "rank": 117,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -16,
         "games_played": 19
       },
       {
@@ -1651,7 +1651,7 @@
         "ci_lower": 37.84,
         "ci_upper": 40.63,
         "rank": 118,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -16,
         "games_played": 64
       },
       {
@@ -1665,7 +1665,7 @@
         "ci_lower": 38.93,
         "ci_upper": 46.59,
         "rank": 119,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -1679,7 +1679,7 @@
         "ci_lower": 38.03,
         "ci_upper": 42.23,
         "rank": 120,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -16,
         "games_played": 18
       },
       {
@@ -1693,7 +1693,7 @@
         "ci_lower": 37.76,
         "ci_upper": 41.77,
         "rank": 121,
-        "rank_delta_14d": -12,
+        "rank_delta_14d": -14,
         "games_played": 21
       },
       {
@@ -1707,7 +1707,7 @@
         "ci_lower": 37.49,
         "ci_upper": 40.73,
         "rank": 122,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -16,
         "games_played": 39
       },
       {
@@ -1735,7 +1735,7 @@
         "ci_lower": 38.53,
         "ci_upper": 46.22,
         "rank": 124,
-        "rank_delta_14d": -24,
+        "rank_delta_14d": -19,
         "games_played": 5
       },
       {
@@ -1749,7 +1749,7 @@
         "ci_lower": 37.87,
         "ci_upper": 43.3,
         "rank": 125,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -15,
         "games_played": 11
       },
       {
@@ -1763,7 +1763,7 @@
         "ci_lower": 37.29,
         "ci_upper": 40.48,
         "rank": 126,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -17,
         "games_played": 37
       },
       {
@@ -1777,7 +1777,7 @@
         "ci_lower": 37.32,
         "ci_upper": 41.16,
         "rank": 127,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -14,
         "games_played": 24
       },
       {
@@ -1791,7 +1791,7 @@
         "ci_lower": 40.12,
         "ci_upper": 55.19,
         "rank": 128,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -14,
         "games_played": 3
       },
       {
@@ -1805,7 +1805,7 @@
         "ci_lower": 37.73,
         "ci_upper": 44.66,
         "rank": 129,
-        "rank_delta_14d": -21,
+        "rank_delta_14d": -17,
         "games_played": 6
       },
       {
@@ -1819,7 +1819,7 @@
         "ci_lower": 37.61,
         "ci_upper": 44.51,
         "rank": 130,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 8
       },
       {
@@ -1833,7 +1833,7 @@
         "ci_lower": 36.87,
         "ci_upper": 41.55,
         "rank": 131,
-        "rank_delta_14d": -10,
+        "rank_delta_14d": -9,
         "games_played": 16
       },
       {
@@ -1847,7 +1847,7 @@
         "ci_lower": 38.96,
         "ci_upper": 52.14,
         "rank": 132,
-        "rank_delta_14d": -26,
+        "rank_delta_14d": -24,
         "games_played": 2
       },
       {
@@ -1875,7 +1875,7 @@
         "ci_lower": 36.67,
         "ci_upper": 42.58,
         "rank": 134,
-        "rank_delta_14d": -7,
+        "rank_delta_14d": -5,
         "games_played": 10
       },
       {
@@ -1889,7 +1889,7 @@
         "ci_lower": 36.84,
         "ci_upper": 43.46,
         "rank": 135,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -19,
         "games_played": 7
       },
       {
@@ -1903,7 +1903,7 @@
         "ci_lower": 37.23,
         "ci_upper": 45.56,
         "rank": 136,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -18,
         "games_played": 5
       },
       {
@@ -1917,7 +1917,7 @@
         "ci_lower": 35.95,
         "ci_upper": 39.78,
         "rank": 137,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -14,
         "games_played": 22
       },
       {
@@ -1931,7 +1931,7 @@
         "ci_lower": 36.4,
         "ci_upper": 42.21,
         "rank": 138,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -17,
         "games_played": 9
       },
       {
@@ -1945,7 +1945,7 @@
         "ci_lower": 35.85,
         "ci_upper": 39.53,
         "rank": 139,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -19,
         "games_played": 25
       },
       {
@@ -1959,7 +1959,7 @@
         "ci_lower": 36.3,
         "ci_upper": 42.1,
         "rank": 140,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -1973,7 +1973,7 @@
         "ci_lower": 37.22,
         "ci_upper": 47.05,
         "rank": 141,
-        "rank_delta_14d": -25,
+        "rank_delta_14d": -22,
         "games_played": 3
       },
       {
@@ -1987,22 +1987,8 @@
         "ci_lower": 36.15,
         "ci_upper": 41.96,
         "rank": 142,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -17,
         "games_played": 9
-      },
-      {
-        "model_id": "ampersand-v0.1",
-        "model_name": "Ampersand v0.1",
-        "organization_id": "humansand",
-        "organization_name": "humans&",
-        "conservative": 34.68,
-        "mu": 46.06,
-        "sigma": 3.79,
-        "ci_lower": 38.48,
-        "ci_upper": 53.64,
-        "rank": 143,
-        "rank_delta_14d": null,
-        "games_played": 1
       },
       {
         "model_id": "nemotron-3-ultra-550b-a55b",
@@ -2014,9 +2000,23 @@
         "sigma": 0.96,
         "ci_lower": 35.64,
         "ci_upper": 39.49,
-        "rank": 144,
-        "rank_delta_14d": -15,
+        "rank": 143,
+        "rank_delta_14d": -17,
         "games_played": 26
+      },
+      {
+        "model_id": "ampersand-v0.1",
+        "model_name": "Ampersand v0.1",
+        "organization_id": "humansand",
+        "organization_name": "humans&",
+        "conservative": 34.68,
+        "mu": 46.06,
+        "sigma": 3.79,
+        "ci_lower": 38.48,
+        "ci_upper": 53.64,
+        "rank": 144,
+        "rank_delta_14d": -17,
+        "games_played": 1
       },
       {
         "model_id": "minimax-m2.7",
@@ -2029,7 +2029,7 @@
         "ci_lower": 36.1,
         "ci_upper": 42.36,
         "rank": 145,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -12,
         "games_played": 8
       },
       {
@@ -2043,7 +2043,7 @@
         "ci_lower": 38.31,
         "ci_upper": 53.68,
         "rank": 146,
-        "rank_delta_14d": -22,
+        "rank_delta_14d": -18,
         "games_played": 1
       },
       {
@@ -2057,7 +2057,7 @@
         "ci_lower": 36.23,
         "ci_upper": 43.99,
         "rank": 147,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 6
       },
       {
@@ -2071,7 +2071,7 @@
         "ci_lower": 35.32,
         "ci_upper": 39.51,
         "rank": 148,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -17,
         "games_played": 19
       },
       {
@@ -2085,7 +2085,7 @@
         "ci_lower": 35.09,
         "ci_upper": 39.24,
         "rank": 149,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -17,
         "games_played": 20
       },
       {
@@ -2099,7 +2099,7 @@
         "ci_lower": 35.39,
         "ci_upper": 41.16,
         "rank": 150,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -2141,7 +2141,7 @@
         "ci_lower": 34.35,
         "ci_upper": 38.0,
         "rank": 153,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -12,
         "games_played": 26
       },
       {
@@ -2155,7 +2155,7 @@
         "ci_lower": 34.19,
         "ci_upper": 37.24,
         "rank": 154,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 43
       },
       {
@@ -2169,7 +2169,7 @@
         "ci_lower": 36.23,
         "ci_upper": 47.54,
         "rank": 155,
-        "rank_delta_14d": -25,
+        "rank_delta_14d": -17,
         "games_played": 2
       },
       {
@@ -2183,7 +2183,7 @@
         "ci_lower": 34.7,
         "ci_upper": 39.93,
         "rank": 156,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -19,
         "games_played": 11
       },
       {
@@ -2211,7 +2211,7 @@
         "ci_lower": 34.16,
         "ci_upper": 38.28,
         "rank": 158,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 19
       },
       {
@@ -2225,7 +2225,7 @@
         "ci_lower": 33.58,
         "ci_upper": 36.3,
         "rank": 159,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 81
       },
       {
@@ -2239,7 +2239,7 @@
         "ci_lower": 33.66,
         "ci_upper": 38.47,
         "rank": 160,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 13
       },
       {
@@ -2253,7 +2253,7 @@
         "ci_lower": 33.87,
         "ci_upper": 39.55,
         "rank": 161,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -17,
         "games_played": 9
       },
       {
@@ -2281,22 +2281,8 @@
         "ci_lower": 34.58,
         "ci_upper": 43.99,
         "rank": 163,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -15,
         "games_played": 3
-      },
-      {
-        "model_id": "gpt-5-high-2025-08-07",
-        "model_name": "GPT-5 High",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 32.05,
-        "mu": 40.47,
-        "sigma": 2.81,
-        "ci_lower": 34.86,
-        "ci_upper": 46.08,
-        "rank": 164,
-        "rank_delta_14d": -18,
-        "games_played": 2
       },
       {
         "model_id": "deepseek-v3.2-speciale",
@@ -2308,9 +2294,23 @@
         "sigma": 1.51,
         "ci_lower": 33.56,
         "ci_upper": 39.59,
-        "rank": 165,
-        "rank_delta_14d": -16,
+        "rank": 164,
+        "rank_delta_14d": -14,
         "games_played": 8
+      },
+      {
+        "model_id": "gpt-5-high-2025-08-07",
+        "model_name": "GPT-5 High",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 32.05,
+        "mu": 40.47,
+        "sigma": 2.81,
+        "ci_lower": 34.86,
+        "ci_upper": 46.08,
+        "rank": 165,
+        "rank_delta_14d": -18,
+        "games_played": 2
       },
       {
         "model_id": "ernie-5.0",
@@ -2323,7 +2323,7 @@
         "ci_lower": 33.9,
         "ci_upper": 41.34,
         "rank": 166,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -15,
         "games_played": 5
       },
       {
@@ -2337,7 +2337,7 @@
         "ci_lower": 33.72,
         "ci_upper": 40.55,
         "rank": 167,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -18,
         "games_played": 7
       },
       {
@@ -2351,7 +2351,7 @@
         "ci_lower": 32.72,
         "ci_upper": 36.35,
         "rank": 168,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 30
       },
       {
@@ -2379,7 +2379,7 @@
         "ci_lower": 32.57,
         "ci_upper": 36.99,
         "rank": 170,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -13,
         "games_played": 18
       },
       {
@@ -2393,7 +2393,7 @@
         "ci_lower": 32.51,
         "ci_upper": 36.9,
         "rank": 171,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 16
       },
       {
@@ -2407,7 +2407,7 @@
         "ci_lower": 32.47,
         "ci_upper": 37.14,
         "rank": 172,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 15
       },
       {
@@ -2421,7 +2421,7 @@
         "ci_lower": 33.04,
         "ci_upper": 41.88,
         "rank": 173,
-        "rank_delta_14d": -9,
+        "rank_delta_14d": -5,
         "games_played": 6
       },
       {
@@ -2449,7 +2449,7 @@
         "ci_lower": 31.6,
         "ci_upper": 35.0,
         "rank": 175,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 33
       },
       {
@@ -2477,7 +2477,7 @@
         "ci_lower": 31.11,
         "ci_upper": 34.05,
         "rank": 177,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 49
       },
       {
@@ -2491,7 +2491,7 @@
         "ci_lower": 31.84,
         "ci_upper": 38.11,
         "rank": 178,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 9
       },
       {
@@ -2505,7 +2505,7 @@
         "ci_lower": 32.58,
         "ci_upper": 42.07,
         "rank": 179,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -18,
         "games_played": 3
       },
       {
@@ -2519,7 +2519,7 @@
         "ci_lower": 31.99,
         "ci_upper": 39.43,
         "rank": 180,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -2561,7 +2561,7 @@
         "ci_lower": 31.91,
         "ci_upper": 40.57,
         "rank": 183,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -2575,7 +2575,7 @@
         "ci_lower": 33.32,
         "ci_upper": 48.42,
         "rank": 184,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 1
       },
       {
@@ -2589,7 +2589,7 @@
         "ci_lower": 30.85,
         "ci_upper": 36.73,
         "rank": 185,
-        "rank_delta_14d": -12,
+        "rank_delta_14d": -11,
         "games_played": 9
       },
       {
@@ -2603,7 +2603,7 @@
         "ci_lower": 32.74,
         "ci_upper": 46.67,
         "rank": 186,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 4
       },
       {
@@ -2645,7 +2645,7 @@
         "ci_lower": 30.55,
         "ci_upper": 36.49,
         "rank": 189,
-        "rank_delta_14d": -12,
+        "rank_delta_14d": -11,
         "games_played": 9
       },
       {
@@ -2659,7 +2659,7 @@
         "ci_lower": 30.16,
         "ci_upper": 34.86,
         "rank": 190,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 14
       },
       {
@@ -2673,7 +2673,7 @@
         "ci_lower": 30.05,
         "ci_upper": 34.63,
         "rank": 191,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 15
       },
       {
@@ -2701,7 +2701,7 @@
         "ci_lower": 29.42,
         "ci_upper": 32.16,
         "rank": 193,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 81
       },
       {
@@ -2715,7 +2715,7 @@
         "ci_lower": 29.95,
         "ci_upper": 36.23,
         "rank": 194,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 8
       },
       {
@@ -2743,7 +2743,7 @@
         "ci_lower": 29.88,
         "ci_upper": 36.63,
         "rank": 196,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 9
       },
       {
@@ -2771,7 +2771,7 @@
         "ci_lower": 28.96,
         "ci_upper": 33.2,
         "rank": 198,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 18
       },
       {
@@ -2785,7 +2785,7 @@
         "ci_lower": 29.13,
         "ci_upper": 34.24,
         "rank": 199,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 12
       },
       {
@@ -2799,7 +2799,7 @@
         "ci_lower": 30.61,
         "ci_upper": 41.82,
         "rank": 200,
-        "rank_delta_14d": -13,
+        "rank_delta_14d": -15,
         "games_played": 2
       },
       {
@@ -2827,7 +2827,7 @@
         "ci_lower": 30.82,
         "ci_upper": 43.28,
         "rank": 202,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 2
       },
       {
@@ -2841,7 +2841,7 @@
         "ci_lower": 28.92,
         "ci_upper": 34.49,
         "rank": 203,
-        "rank_delta_14d": -14,
+        "rank_delta_14d": -15,
         "games_played": 10
       },
       {
@@ -2855,7 +2855,7 @@
         "ci_lower": 29.81,
         "ci_upper": 39.07,
         "rank": 204,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -15,
         "games_played": 4
       },
       {
@@ -2869,7 +2869,7 @@
         "ci_lower": 29.34,
         "ci_upper": 36.89,
         "rank": 205,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 5
       },
       {
@@ -2897,7 +2897,7 @@
         "ci_lower": 28.5,
         "ci_upper": 33.88,
         "rank": 207,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 11
       },
       {
@@ -2925,7 +2925,7 @@
         "ci_lower": 28.65,
         "ci_upper": 35.11,
         "rank": 209,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -2939,7 +2939,7 @@
         "ci_lower": 28.2,
         "ci_upper": 32.99,
         "rank": 210,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -2953,7 +2953,7 @@
         "ci_lower": 27.41,
         "ci_upper": 30.65,
         "rank": 211,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 79
       },
       {
@@ -2995,7 +2995,7 @@
         "ci_lower": 27.2,
         "ci_upper": 30.95,
         "rank": 214,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 24
       },
       {
@@ -3023,7 +3023,7 @@
         "ci_lower": 27.42,
         "ci_upper": 32.4,
         "rank": 216,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 15
       },
       {
@@ -3037,7 +3037,7 @@
         "ci_lower": 28.82,
         "ci_upper": 40.07,
         "rank": 217,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 2
       },
       {
@@ -3079,7 +3079,7 @@
         "ci_lower": 28.38,
         "ci_upper": 39.65,
         "rank": 220,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 2
       },
       {
@@ -3093,7 +3093,7 @@
         "ci_lower": 26.68,
         "ci_upper": 31.29,
         "rank": 221,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -14,
         "games_played": 15
       },
       {
@@ -3121,7 +3121,7 @@
         "ci_lower": 27.73,
         "ci_upper": 37.64,
         "rank": 223,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 3
       },
       {
@@ -3149,7 +3149,7 @@
         "ci_lower": 25.63,
         "ci_upper": 28.53,
         "rank": 225,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 58
       },
       {
@@ -3163,7 +3163,7 @@
         "ci_lower": 26.18,
         "ci_upper": 32.35,
         "rank": 226,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -3177,7 +3177,7 @@
         "ci_lower": 27.72,
         "ci_upper": 40.06,
         "rank": 227,
-        "rank_delta_14d": 62,
+        "rank_delta_14d": 65,
         "games_played": 4
       },
       {
@@ -3191,7 +3191,7 @@
         "ci_lower": 26.07,
         "ci_upper": 32.3,
         "rank": 228,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 8
       },
       {
@@ -3205,7 +3205,7 @@
         "ci_lower": 26.21,
         "ci_upper": 33.12,
         "rank": 229,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 6
       },
       {
@@ -3219,7 +3219,7 @@
         "ci_lower": 25.51,
         "ci_upper": 29.82,
         "rank": 230,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 19
       },
       {
@@ -3233,7 +3233,7 @@
         "ci_lower": 27.24,
         "ci_upper": 38.49,
         "rank": 231,
-        "rank_delta_14d": 35,
+        "rank_delta_14d": 36,
         "games_played": 3
       },
       {
@@ -3247,7 +3247,7 @@
         "ci_lower": 25.34,
         "ci_upper": 29.85,
         "rank": 232,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 15
       },
       {
@@ -3261,7 +3261,7 @@
         "ci_lower": 25.11,
         "ci_upper": 29.32,
         "rank": 233,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 19
       },
       {
@@ -3345,7 +3345,7 @@
         "ci_lower": 24.68,
         "ci_upper": 28.56,
         "rank": 239,
-        "rank_delta_14d": -24,
+        "rank_delta_14d": -19,
         "games_played": 28
       },
       {
@@ -3359,7 +3359,7 @@
         "ci_lower": 24.56,
         "ci_upper": 28.9,
         "rank": 240,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 18
       },
       {
@@ -3373,7 +3373,7 @@
         "ci_lower": 24.58,
         "ci_upper": 29.23,
         "rank": 241,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -18,
         "games_played": 16
       },
       {
@@ -3387,7 +3387,7 @@
         "ci_lower": 23.71,
         "ci_upper": 26.66,
         "rank": 242,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 50
       },
       {
@@ -3401,7 +3401,7 @@
         "ci_lower": 24.14,
         "ci_upper": 28.83,
         "rank": 243,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 14
       },
       {
@@ -3415,7 +3415,7 @@
         "ci_lower": 25.04,
         "ci_upper": 33.4,
         "rank": 244,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 4
       },
       {
@@ -3429,7 +3429,7 @@
         "ci_lower": 23.71,
         "ci_upper": 27.47,
         "rank": 245,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 25
       },
       {
@@ -3443,7 +3443,7 @@
         "ci_lower": 24.23,
         "ci_upper": 30.23,
         "rank": 246,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 8
       },
       {
@@ -3471,7 +3471,7 @@
         "ci_lower": 23.42,
         "ci_upper": 27.15,
         "rank": 248,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -18,
         "games_played": 25
       },
       {
@@ -3485,7 +3485,7 @@
         "ci_lower": 23.82,
         "ci_upper": 29.29,
         "rank": 249,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 10
       },
       {
@@ -3499,7 +3499,7 @@
         "ci_lower": 23.64,
         "ci_upper": 28.82,
         "rank": 250,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 11
       },
       {
@@ -3513,7 +3513,7 @@
         "ci_lower": 23.1,
         "ci_upper": 26.93,
         "rank": 251,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 22
       },
       {
@@ -3527,7 +3527,7 @@
         "ci_lower": 23.81,
         "ci_upper": 30.67,
         "rank": 252,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -19,
         "games_played": 6
       },
       {
@@ -3541,7 +3541,7 @@
         "ci_lower": 22.73,
         "ci_upper": 25.69,
         "rank": 253,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 47
       },
       {
@@ -3555,7 +3555,7 @@
         "ci_lower": 23.05,
         "ci_upper": 27.38,
         "rank": 254,
-        "rank_delta_14d": -21,
+        "rank_delta_14d": -19,
         "games_played": 18
       },
       {
@@ -3569,7 +3569,7 @@
         "ci_lower": 24.76,
         "ci_upper": 36.52,
         "rank": 255,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 2
       },
       {
@@ -3583,7 +3583,7 @@
         "ci_lower": 23.27,
         "ci_upper": 30.2,
         "rank": 256,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 6
       },
       {
@@ -3611,7 +3611,7 @@
         "ci_lower": 22.4,
         "ci_upper": 30.01,
         "rank": 258,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -3625,7 +3625,7 @@
         "ci_lower": 24.34,
         "ci_upper": 39.8,
         "rank": 259,
-        "rank_delta_14d": -21,
+        "rank_delta_14d": -19,
         "games_played": 1
       },
       {
@@ -3639,7 +3639,7 @@
         "ci_lower": 21.56,
         "ci_upper": 25.94,
         "rank": 260,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -19,
         "games_played": 16
       },
       {
@@ -3653,7 +3653,7 @@
         "ci_lower": 22.19,
         "ci_upper": 29.11,
         "rank": 261,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -17,
         "games_played": 6
       },
       {
@@ -3667,7 +3667,7 @@
         "ci_lower": 21.72,
         "ci_upper": 27.05,
         "rank": 262,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 11
       },
       {
@@ -3681,7 +3681,7 @@
         "ci_lower": 21.41,
         "ci_upper": 26.15,
         "rank": 263,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 15
       },
       {
@@ -3695,7 +3695,7 @@
         "ci_lower": 21.09,
         "ci_upper": 24.57,
         "rank": 264,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 30
       },
       {
@@ -3723,7 +3723,7 @@
         "ci_lower": 21.3,
         "ci_upper": 26.03,
         "rank": 266,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 15
       },
       {
@@ -3737,7 +3737,7 @@
         "ci_lower": 21.79,
         "ci_upper": 28.66,
         "rank": 267,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 6
       },
       {
@@ -3751,7 +3751,7 @@
         "ci_lower": 21.59,
         "ci_upper": 27.76,
         "rank": 268,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 8
       },
       {
@@ -3765,7 +3765,7 @@
         "ci_lower": 20.83,
         "ci_upper": 24.37,
         "rank": 269,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 27
       },
       {
@@ -3779,7 +3779,7 @@
         "ci_lower": 20.88,
         "ci_upper": 25.33,
         "rank": 270,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 16
       },
       {
@@ -3793,7 +3793,7 @@
         "ci_lower": 20.69,
         "ci_upper": 24.62,
         "rank": 271,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 25
       },
       {
@@ -3807,22 +3807,8 @@
         "ci_lower": 21.06,
         "ci_upper": 27.13,
         "rank": 272,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 9
-      },
-      {
-        "model_id": "o1-2024-12-17",
-        "model_name": "o1",
-        "organization_id": "openai",
-        "organization_name": "OpenAI",
-        "conservative": 19.41,
-        "mu": 22.79,
-        "sigma": 1.13,
-        "ci_lower": 20.53,
-        "ci_upper": 25.04,
-        "rank": 273,
-        "rank_delta_14d": -20,
-        "games_played": 16
       },
       {
         "model_id": "grok-code-fast-1",
@@ -3834,9 +3820,23 @@
         "sigma": 3.76,
         "ci_lower": 23.16,
         "ci_upper": 38.19,
-        "rank": 274,
-        "rank_delta_14d": -17,
+        "rank": 273,
+        "rank_delta_14d": -16,
         "games_played": 1
+      },
+      {
+        "model_id": "o1-2024-12-17",
+        "model_name": "o1",
+        "organization_id": "openai",
+        "organization_name": "OpenAI",
+        "conservative": 19.41,
+        "mu": 22.79,
+        "sigma": 1.13,
+        "ci_lower": 20.53,
+        "ci_upper": 25.04,
+        "rank": 274,
+        "rank_delta_14d": -19,
+        "games_played": 16
       },
       {
         "model_id": "nemotron-3-nano-30b-a3b",
@@ -3849,7 +3849,7 @@
         "ci_lower": 20.42,
         "ci_upper": 24.99,
         "rank": 275,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 15
       },
       {
@@ -3863,7 +3863,7 @@
         "ci_lower": 21.16,
         "ci_upper": 29.41,
         "rank": 276,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 4
       },
       {
@@ -3877,7 +3877,7 @@
         "ci_lower": 19.99,
         "ci_upper": 24.48,
         "rank": 277,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 16
       },
       {
@@ -3891,7 +3891,7 @@
         "ci_lower": 19.41,
         "ci_upper": 22.38,
         "rank": 278,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 45
       },
       {
@@ -3905,7 +3905,7 @@
         "ci_lower": 19.47,
         "ci_upper": 23.21,
         "rank": 279,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 24
       },
       {
@@ -3919,7 +3919,7 @@
         "ci_lower": 21.29,
         "ci_upper": 32.57,
         "rank": 280,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 2
       },
       {
@@ -3933,7 +3933,7 @@
         "ci_lower": 19.36,
         "ci_upper": 23.08,
         "rank": 281,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 26
       },
       {
@@ -3947,7 +3947,7 @@
         "ci_lower": 19.47,
         "ci_upper": 23.86,
         "rank": 282,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 18
       },
       {
@@ -3961,7 +3961,7 @@
         "ci_lower": 19.42,
         "ci_upper": 23.78,
         "rank": 283,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -19,
         "games_played": 16
       },
       {
@@ -3975,7 +3975,7 @@
         "ci_lower": 19.01,
         "ci_upper": 23.82,
         "rank": 284,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 14
       },
       {
@@ -3989,7 +3989,7 @@
         "ci_lower": 18.75,
         "ci_upper": 22.68,
         "rank": 285,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 25
       },
       {
@@ -4017,7 +4017,7 @@
         "ci_lower": 19.46,
         "ci_upper": 26.52,
         "rank": 287,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -4031,7 +4031,7 @@
         "ci_lower": 18.91,
         "ci_upper": 24.04,
         "rank": 288,
-        "rank_delta_14d": null,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -4045,7 +4045,7 @@
         "ci_lower": 18.9,
         "ci_upper": 24.02,
         "rank": 289,
-        "rank_delta_14d": -21,
+        "rank_delta_14d": -19,
         "games_played": 14
       },
       {
@@ -4059,7 +4059,7 @@
         "ci_lower": 18.52,
         "ci_upper": 22.87,
         "rank": 290,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 17
       },
       {
@@ -4073,7 +4073,7 @@
         "ci_lower": 18.55,
         "ci_upper": 24.34,
         "rank": 291,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 9
       },
       {
@@ -4087,7 +4087,7 @@
         "ci_lower": 18.29,
         "ci_upper": 23.1,
         "rank": 292,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 13
       },
       {
@@ -4101,7 +4101,7 @@
         "ci_lower": 18.81,
         "ci_upper": 26.26,
         "rank": 293,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 5
       },
       {
@@ -4115,7 +4115,7 @@
         "ci_lower": 18.5,
         "ci_upper": 24.76,
         "rank": 294,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -17,
         "games_played": 8
       },
       {
@@ -4129,7 +4129,7 @@
         "ci_lower": 17.46,
         "ci_upper": 20.3,
         "rank": 295,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 50
       },
       {
@@ -4143,7 +4143,7 @@
         "ci_lower": 18.23,
         "ci_upper": 24.9,
         "rank": 296,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 9
       },
       {
@@ -4157,7 +4157,7 @@
         "ci_lower": 17.68,
         "ci_upper": 22.33,
         "rank": 297,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 17
       },
       {
@@ -4171,7 +4171,7 @@
         "ci_lower": 17.16,
         "ci_upper": 20.82,
         "rank": 298,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 28
       },
       {
@@ -4185,7 +4185,7 @@
         "ci_lower": 17.93,
         "ci_upper": 24.69,
         "rank": 299,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -18,
         "games_played": 7
       },
       {
@@ -4199,7 +4199,7 @@
         "ci_lower": 17.28,
         "ci_upper": 23.32,
         "rank": 300,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 8
       },
       {
@@ -4213,7 +4213,7 @@
         "ci_lower": 17.24,
         "ci_upper": 23.59,
         "rank": 301,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 8
       },
       {
@@ -4227,7 +4227,7 @@
         "ci_lower": 17.69,
         "ci_upper": 27.12,
         "rank": 302,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 3
       },
       {
@@ -4255,7 +4255,7 @@
         "ci_lower": 16.38,
         "ci_upper": 21.7,
         "rank": 304,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -4269,7 +4269,7 @@
         "ci_lower": 16.58,
         "ci_upper": 22.71,
         "rank": 305,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -18,
         "games_played": 8
       },
       {
@@ -4283,7 +4283,7 @@
         "ci_lower": 15.52,
         "ci_upper": 18.39,
         "rank": 306,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 50
       },
       {
@@ -4297,7 +4297,7 @@
         "ci_lower": 16.78,
         "ci_upper": 25.04,
         "rank": 307,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -17,
         "games_played": 4
       },
       {
@@ -4311,7 +4311,7 @@
         "ci_lower": 15.41,
         "ci_upper": 18.27,
         "rank": 308,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -17,
         "games_played": 50
       },
       {
@@ -4325,7 +4325,7 @@
         "ci_lower": 15.95,
         "ci_upper": 21.78,
         "rank": 309,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -4339,7 +4339,7 @@
         "ci_lower": 15.34,
         "ci_upper": 18.98,
         "rank": 310,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 37
       },
       {
@@ -4353,7 +4353,7 @@
         "ci_lower": 15.07,
         "ci_upper": 19.07,
         "rank": 311,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 21
       },
       {
@@ -4367,7 +4367,7 @@
         "ci_lower": 15.01,
         "ci_upper": 19.47,
         "rank": 312,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 19
       },
       {
@@ -4381,7 +4381,7 @@
         "ci_lower": 15.23,
         "ci_upper": 21.19,
         "rank": 313,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -4395,7 +4395,7 @@
         "ci_lower": 14.91,
         "ci_upper": 20.23,
         "rank": 314,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -4409,7 +4409,7 @@
         "ci_lower": 14.64,
         "ci_upper": 19.93,
         "rank": 315,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -4423,7 +4423,7 @@
         "ci_lower": 14.53,
         "ci_upper": 19.55,
         "rank": 316,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -4437,7 +4437,7 @@
         "ci_lower": 14.79,
         "ci_upper": 21.22,
         "rank": 317,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -4451,7 +4451,7 @@
         "ci_lower": 15.21,
         "ci_upper": 23.47,
         "rank": 318,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -4465,7 +4465,7 @@
         "ci_lower": 14.42,
         "ci_upper": 19.82,
         "rank": 319,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -4479,7 +4479,7 @@
         "ci_lower": 14.12,
         "ci_upper": 19.73,
         "rank": 320,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -4493,7 +4493,7 @@
         "ci_lower": 13.94,
         "ci_upper": 20.1,
         "rank": 321,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -4507,7 +4507,7 @@
         "ci_lower": 13.19,
         "ci_upper": 16.47,
         "rank": 322,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 37
       },
       {
@@ -4521,7 +4521,7 @@
         "ci_lower": 13.05,
         "ci_upper": 16.01,
         "rank": 323,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 46
       },
       {
@@ -4535,7 +4535,7 @@
         "ci_lower": 13.18,
         "ci_upper": 16.92,
         "rank": 324,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 28
       },
       {
@@ -4549,7 +4549,7 @@
         "ci_lower": 14.0,
         "ci_upper": 21.43,
         "rank": 325,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -4563,7 +4563,7 @@
         "ci_lower": 15.7,
         "ci_upper": 30.74,
         "rank": 326,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 1
       },
       {
@@ -4577,7 +4577,7 @@
         "ci_lower": 13.2,
         "ci_upper": 18.52,
         "rank": 327,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -4591,7 +4591,7 @@
         "ci_lower": 13.5,
         "ci_upper": 20.37,
         "rank": 328,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -4605,7 +4605,7 @@
         "ci_lower": 13.09,
         "ci_upper": 18.7,
         "rank": 329,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -15,
         "games_played": 11
       },
       {
@@ -4633,7 +4633,7 @@
         "ci_lower": 12.47,
         "ci_upper": 16.4,
         "rank": 331,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -15,
         "games_played": 27
       },
       {
@@ -4661,7 +4661,7 @@
         "ci_lower": 12.14,
         "ci_upper": 15.09,
         "rank": 333,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 48
       },
       {
@@ -4675,7 +4675,7 @@
         "ci_lower": 12.29,
         "ci_upper": 17.84,
         "rank": 334,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -4689,7 +4689,7 @@
         "ci_lower": 11.91,
         "ci_upper": 16.04,
         "rank": 335,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 24
       },
       {
@@ -4717,7 +4717,7 @@
         "ci_lower": 11.89,
         "ci_upper": 16.7,
         "rank": 337,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -4731,7 +4731,7 @@
         "ci_lower": 11.72,
         "ci_upper": 15.95,
         "rank": 338,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 21
       },
       {
@@ -4745,7 +4745,7 @@
         "ci_lower": 12.04,
         "ci_upper": 18.98,
         "rank": 339,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -4759,7 +4759,7 @@
         "ci_lower": 11.72,
         "ci_upper": 17.71,
         "rank": 340,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -4773,7 +4773,7 @@
         "ci_lower": 11.56,
         "ci_upper": 17.51,
         "rank": 341,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -4787,7 +4787,7 @@
         "ci_lower": 14.39,
         "ci_upper": 32.7,
         "rank": 342,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -14,
         "games_played": 4
       },
       {
@@ -4801,7 +4801,7 @@
         "ci_lower": 11.79,
         "ci_upper": 20.0,
         "rank": 343,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 4
       },
       {
@@ -4815,7 +4815,7 @@
         "ci_lower": 11.54,
         "ci_upper": 19.8,
         "rank": 344,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 4
       },
       {
@@ -4843,7 +4843,7 @@
         "ci_lower": 10.06,
         "ci_upper": 13.1,
         "rank": 346,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 45
       },
       {
@@ -4857,7 +4857,7 @@
         "ci_lower": 10.83,
         "ci_upper": 17.32,
         "rank": 347,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -4871,7 +4871,7 @@
         "ci_lower": 11.3,
         "ci_upper": 20.2,
         "rank": 348,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -4885,7 +4885,7 @@
         "ci_lower": 10.11,
         "ci_upper": 15.57,
         "rank": 349,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -4899,7 +4899,7 @@
         "ci_lower": 9.93,
         "ci_upper": 15.22,
         "rank": 350,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -4913,7 +4913,7 @@
         "ci_lower": 9.51,
         "ci_upper": 13.25,
         "rank": 351,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 28
       },
       {
@@ -4927,7 +4927,7 @@
         "ci_lower": 10.59,
         "ci_upper": 18.84,
         "rank": 352,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -4941,7 +4941,7 @@
         "ci_lower": 11.92,
         "ci_upper": 25.94,
         "rank": 353,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -4955,7 +4955,7 @@
         "ci_lower": 9.61,
         "ci_upper": 16.49,
         "rank": 354,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -4969,7 +4969,7 @@
         "ci_lower": 9.81,
         "ci_upper": 18.09,
         "rank": 355,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -4983,7 +4983,7 @@
         "ci_lower": 9.38,
         "ci_upper": 17.0,
         "rank": 356,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -4997,7 +4997,7 @@
         "ci_lower": 10.05,
         "ci_upper": 20.67,
         "rank": 357,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -14,
         "games_played": 3
       },
       {
@@ -5011,7 +5011,7 @@
         "ci_lower": 9.27,
         "ci_upper": 16.89,
         "rank": 358,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -5025,7 +5025,7 @@
         "ci_lower": 11.12,
         "ci_upper": 26.18,
         "rank": 359,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -18,
         "games_played": 1
       },
       {
@@ -5039,7 +5039,7 @@
         "ci_lower": 9.16,
         "ci_upper": 16.78,
         "rank": 360,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -5053,7 +5053,7 @@
         "ci_lower": 8.74,
         "ci_upper": 14.69,
         "rank": 361,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -5067,7 +5067,7 @@
         "ci_lower": 9.06,
         "ci_upper": 16.69,
         "rank": 362,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -5081,7 +5081,7 @@
         "ci_lower": 8.3,
         "ci_upper": 13.33,
         "rank": 363,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -5095,7 +5095,7 @@
         "ci_lower": 7.84,
         "ci_upper": 11.57,
         "rank": 364,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -15,
         "games_played": 27
       },
       {
@@ -5109,7 +5109,7 @@
         "ci_lower": 8.95,
         "ci_upper": 17.24,
         "rank": 365,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 4
       },
       {
@@ -5123,7 +5123,7 @@
         "ci_lower": 8.19,
         "ci_upper": 13.8,
         "rank": 366,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -5137,7 +5137,7 @@
         "ci_lower": 9.17,
         "ci_upper": 18.95,
         "rank": 367,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 3
       },
       {
@@ -5151,7 +5151,7 @@
         "ci_lower": 8.83,
         "ci_upper": 17.66,
         "rank": 368,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -5165,7 +5165,7 @@
         "ci_lower": 7.71,
         "ci_upper": 12.88,
         "rank": 369,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -5179,7 +5179,7 @@
         "ci_lower": 7.55,
         "ci_upper": 12.9,
         "rank": 370,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 16
       },
       {
@@ -5193,7 +5193,7 @@
         "ci_lower": 7.17,
         "ci_upper": 11.18,
         "rank": 371,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 24
       },
       {
@@ -5207,7 +5207,7 @@
         "ci_lower": 8.25,
         "ci_upper": 16.64,
         "rank": 372,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -15,
         "games_played": 4
       },
       {
@@ -5221,7 +5221,7 @@
         "ci_lower": 7.24,
         "ci_upper": 11.62,
         "rank": 373,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -17,
         "games_played": 17
       },
       {
@@ -5235,7 +5235,7 @@
         "ci_lower": 6.75,
         "ci_upper": 10.79,
         "rank": 374,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 29
       },
       {
@@ -5249,7 +5249,7 @@
         "ci_lower": 8.4,
         "ci_upper": 19.73,
         "rank": 375,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 2
       },
       {
@@ -5263,7 +5263,7 @@
         "ci_lower": 7.53,
         "ci_upper": 15.85,
         "rank": 376,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -5277,7 +5277,7 @@
         "ci_lower": 6.46,
         "ci_upper": 12.26,
         "rank": 377,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -5291,7 +5291,7 @@
         "ci_lower": 5.75,
         "ci_upper": 10.05,
         "rank": 378,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 20
       },
       {
@@ -5305,7 +5305,7 @@
         "ci_lower": 5.65,
         "ci_upper": 10.1,
         "rank": 379,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -5319,7 +5319,7 @@
         "ci_lower": 5.58,
         "ci_upper": 10.68,
         "rank": 380,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -5333,7 +5333,7 @@
         "ci_lower": 5.2,
         "ci_upper": 8.95,
         "rank": 381,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 26
       },
       {
@@ -5347,7 +5347,7 @@
         "ci_lower": 4.88,
         "ci_upper": 8.61,
         "rank": 382,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 30
       },
       {
@@ -5361,7 +5361,7 @@
         "ci_lower": 5.18,
         "ci_upper": 10.29,
         "rank": 383,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -5375,7 +5375,7 @@
         "ci_lower": 5.23,
         "ci_upper": 11.2,
         "rank": 384,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -5389,7 +5389,7 @@
         "ci_lower": 4.96,
         "ci_upper": 11.67,
         "rank": 385,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -5403,7 +5403,7 @@
         "ci_lower": 4.37,
         "ci_upper": 9.69,
         "rank": 386,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -5417,7 +5417,7 @@
         "ci_lower": 4.29,
         "ci_upper": 9.98,
         "rank": 387,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -5431,7 +5431,7 @@
         "ci_lower": 3.96,
         "ci_upper": 8.51,
         "rank": 388,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -5445,7 +5445,7 @@
         "ci_lower": 4.33,
         "ci_upper": 10.45,
         "rank": 389,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -5473,7 +5473,7 @@
         "ci_lower": 4.33,
         "ci_upper": 12.02,
         "rank": 391,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -15,
         "games_played": 6
       },
       {
@@ -5487,7 +5487,7 @@
         "ci_lower": 3.56,
         "ci_upper": 8.25,
         "rank": 392,
-        "rank_delta_14d": -20,
+        "rank_delta_14d": -17,
         "games_played": 15
       },
       {
@@ -5501,7 +5501,7 @@
         "ci_lower": 3.52,
         "ci_upper": 8.38,
         "rank": 393,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 20
       },
       {
@@ -5515,7 +5515,7 @@
         "ci_lower": 2.95,
         "ci_upper": 7.41,
         "rank": 394,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 23
       },
       {
@@ -5529,7 +5529,7 @@
         "ci_lower": 3.27,
         "ci_upper": 9.41,
         "rank": 395,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -5543,7 +5543,7 @@
         "ci_lower": 2.7,
         "ci_upper": 7.69,
         "rank": 396,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -5557,7 +5557,7 @@
         "ci_lower": 2.73,
         "ci_upper": 7.97,
         "rank": 397,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -5585,7 +5585,7 @@
         "ci_lower": 2.36,
         "ci_upper": 7.23,
         "rank": 399,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -5599,7 +5599,7 @@
         "ci_lower": 3.38,
         "ci_upper": 12.38,
         "rank": 400,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 4
       },
       {
@@ -5613,7 +5613,7 @@
         "ci_lower": 2.32,
         "ci_upper": 7.31,
         "rank": 401,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -5627,7 +5627,7 @@
         "ci_lower": 2.0,
         "ci_upper": 6.87,
         "rank": 402,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 13
       },
       {
@@ -5641,7 +5641,7 @@
         "ci_lower": 1.76,
         "ci_upper": 5.89,
         "rank": 403,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 22
       },
       {
@@ -5655,7 +5655,7 @@
         "ci_lower": 1.78,
         "ci_upper": 6.98,
         "rank": 404,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -5669,7 +5669,7 @@
         "ci_lower": 1.28,
         "ci_upper": 6.3,
         "rank": 405,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 24
       },
       {
@@ -5683,7 +5683,7 @@
         "ci_lower": 1.05,
         "ci_upper": 6.08,
         "rank": 406,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -5697,7 +5697,7 @@
         "ci_lower": 1.59,
         "ci_upper": 8.87,
         "rank": 407,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -5711,7 +5711,7 @@
         "ci_lower": 1.2,
         "ci_upper": 7.33,
         "rank": 408,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -5725,7 +5725,7 @@
         "ci_lower": 0.83,
         "ci_upper": 7.26,
         "rank": 409,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -5739,7 +5739,7 @@
         "ci_lower": 0.8,
         "ci_upper": 7.36,
         "rank": 410,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -5753,7 +5753,7 @@
         "ci_lower": 0.89,
         "ci_upper": 8.42,
         "rank": 411,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 5
       },
       {
@@ -5767,7 +5767,7 @@
         "ci_lower": 1.67,
         "ci_upper": 13.06,
         "rank": 412,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 2
       },
       {
@@ -5781,7 +5781,7 @@
         "ci_lower": -0.08,
         "ci_upper": 5.7,
         "rank": 413,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -5795,7 +5795,7 @@
         "ci_lower": -0.61,
         "ci_upper": 3.66,
         "rank": 414,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -16,
         "games_played": 19
       },
       {
@@ -5809,7 +5809,7 @@
         "ci_lower": -0.04,
         "ci_upper": 6.94,
         "rank": 415,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -5823,7 +5823,7 @@
         "ci_lower": 2.35,
         "ci_upper": 19.13,
         "rank": 416,
-        "rank_delta_14d": -15,
+        "rank_delta_14d": -14,
         "games_played": 4
       },
       {
@@ -5837,7 +5837,7 @@
         "ci_lower": -0.79,
         "ci_upper": 3.92,
         "rank": 417,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 16
       },
       {
@@ -5851,7 +5851,7 @@
         "ci_lower": -0.67,
         "ci_upper": 4.95,
         "rank": 418,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 13
       },
       {
@@ -5865,7 +5865,7 @@
         "ci_lower": -0.49,
         "ci_upper": 6.11,
         "rank": 419,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -5879,7 +5879,7 @@
         "ci_lower": -0.35,
         "ci_upper": 7.33,
         "rank": 420,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -5893,7 +5893,7 @@
         "ci_lower": -1.19,
         "ci_upper": 4.35,
         "rank": 421,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 10
       },
       {
@@ -5907,7 +5907,7 @@
         "ci_lower": -1.32,
         "ci_upper": 4.11,
         "rank": 422,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 10
       },
       {
@@ -5921,7 +5921,7 @@
         "ci_lower": -1.69,
         "ci_upper": 3.69,
         "rank": 423,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 12
       },
       {
@@ -5935,7 +5935,7 @@
         "ci_lower": -2.23,
         "ci_upper": 1.75,
         "rank": 424,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 26
       },
       {
@@ -5949,7 +5949,7 @@
         "ci_lower": 1.46,
         "ci_upper": 20.29,
         "rank": 425,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 1
       },
       {
@@ -5977,7 +5977,7 @@
         "ci_lower": -2.49,
         "ci_upper": 3.19,
         "rank": 427,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -5991,7 +5991,7 @@
         "ci_lower": -2.52,
         "ci_upper": 3.06,
         "rank": 428,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 16
       },
       {
@@ -6005,7 +6005,7 @@
         "ci_lower": 1.21,
         "ci_upper": 22.49,
         "rank": 429,
-        "rank_delta_14d": -16,
+        "rank_delta_14d": -15,
         "games_played": 1
       },
       {
@@ -6019,7 +6019,7 @@
         "ci_lower": -2.13,
         "ci_upper": 6.54,
         "rank": 430,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 4
       },
       {
@@ -6033,7 +6033,7 @@
         "ci_lower": -3.21,
         "ci_upper": 1.62,
         "rank": 431,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -6047,7 +6047,7 @@
         "ci_lower": -2.73,
         "ci_upper": 4.32,
         "rank": 432,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -6061,7 +6061,7 @@
         "ci_lower": -4.01,
         "ci_upper": 0.08,
         "rank": 433,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 22
       },
       {
@@ -6075,7 +6075,7 @@
         "ci_lower": -4.23,
         "ci_upper": 0.21,
         "rank": 434,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -6089,7 +6089,7 @@
         "ci_lower": -4.5,
         "ci_upper": 0.77,
         "rank": 435,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 14
       },
       {
@@ -6103,7 +6103,7 @@
         "ci_lower": -4.38,
         "ci_upper": 1.54,
         "rank": 436,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -6117,7 +6117,7 @@
         "ci_lower": -4.23,
         "ci_upper": 2.6,
         "rank": 437,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 7
       },
       {
@@ -6131,22 +6131,8 @@
         "ci_lower": -4.92,
         "ci_upper": -0.3,
         "rank": 438,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 17
-      },
-      {
-        "model_id": "gemma-2-9b-it",
-        "model_name": "Gemma 2 9B",
-        "organization_id": "google",
-        "organization_name": "Google",
-        "conservative": -6.1,
-        "mu": -2.61,
-        "sigma": 1.16,
-        "ci_lower": -4.94,
-        "ci_upper": -0.29,
-        "rank": 439,
-        "rank_delta_14d": -19,
-        "games_played": 16
       },
       {
         "model_id": "deepseek-vl2-tiny",
@@ -6158,9 +6144,23 @@
         "sigma": 1.37,
         "ci_lower": -4.73,
         "ci_upper": 0.75,
-        "rank": 440,
-        "rank_delta_14d": -17,
+        "rank": 439,
+        "rank_delta_14d": -16,
         "games_played": 14
+      },
+      {
+        "model_id": "gemma-2-9b-it",
+        "model_name": "Gemma 2 9B",
+        "organization_id": "google",
+        "organization_name": "Google",
+        "conservative": -6.1,
+        "mu": -2.61,
+        "sigma": 1.16,
+        "ci_lower": -4.94,
+        "ci_upper": -0.29,
+        "rank": 440,
+        "rank_delta_14d": -16,
+        "games_played": 16
       },
       {
         "model_id": "gemma-3n-e4b-it-litert-preview",
@@ -6173,7 +6173,7 @@
         "ci_lower": -5.63,
         "ci_upper": -1.99,
         "rank": 441,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 28
       },
       {
@@ -6187,7 +6187,7 @@
         "ci_lower": -5.39,
         "ci_upper": -0.24,
         "rank": 442,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 19
       },
       {
@@ -6201,7 +6201,7 @@
         "ci_lower": -5.02,
         "ci_upper": 1.65,
         "rank": 443,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -6215,7 +6215,7 @@
         "ci_lower": -5.4,
         "ci_upper": 0.35,
         "rank": 444,
-        "rank_delta_14d": -17,
+        "rank_delta_14d": -15,
         "games_played": 12
       },
       {
@@ -6229,7 +6229,7 @@
         "ci_lower": -5.27,
         "ci_upper": 1.01,
         "rank": 445,
-        "rank_delta_14d": -19,
+        "rank_delta_14d": -17,
         "games_played": 8
       },
       {
@@ -6243,7 +6243,7 @@
         "ci_lower": -5.71,
         "ci_upper": 0.59,
         "rank": 446,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 9
       },
       {
@@ -6257,7 +6257,7 @@
         "ci_lower": -5.86,
         "ci_upper": -0.06,
         "rank": 447,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 10
       },
       {
@@ -6271,7 +6271,7 @@
         "ci_lower": -6.03,
         "ci_upper": -0.58,
         "rank": 448,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -6285,7 +6285,7 @@
         "ci_lower": -5.59,
         "ci_upper": 2.23,
         "rank": 449,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 6
       },
       {
@@ -6299,7 +6299,7 @@
         "ci_lower": -6.51,
         "ci_upper": -0.72,
         "rank": 450,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 20
       },
       {
@@ -6313,7 +6313,7 @@
         "ci_lower": -8.99,
         "ci_upper": -2.65,
         "rank": 451,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 8
       },
       {
@@ -6327,7 +6327,7 @@
         "ci_lower": -10.0,
         "ci_upper": -6.26,
         "rank": 452,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 28
       },
       {
@@ -6341,7 +6341,7 @@
         "ci_lower": -10.08,
         "ci_upper": -4.43,
         "rank": 453,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 11
       },
       {
@@ -6355,7 +6355,7 @@
         "ci_lower": -10.81,
         "ci_upper": -6.12,
         "rank": 454,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 17
       },
       {
@@ -6369,7 +6369,7 @@
         "ci_lower": -10.78,
         "ci_upper": -5.68,
         "rank": 455,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 18
       },
       {
@@ -6383,7 +6383,7 @@
         "ci_lower": -13.45,
         "ci_upper": -7.87,
         "rank": 456,
-        "rank_delta_14d": -18,
+        "rank_delta_14d": -16,
         "games_played": 20
       }
     ]
