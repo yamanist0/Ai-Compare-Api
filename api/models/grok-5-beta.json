@@ -1,0 +1,29 @@
+{
+  "model_id": "grok-5-beta",
+  "name": "Grok 5 Beta",
+  "model_type": "llm",
+  "organization": "xAI",
+  "organization_id": "xai",
+  "announcement_date": "2026-12-31",
+  "release_date": "2026-12-31",
+  "multimodal": true,
+  "license": "proprietary",
+  "is_open": false,
+  "input_modalities": [
+    "image",
+    "text"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "input_price": 200000.0,
+  "output_price": null,
+  "rank": 9,
+  "conservative": 55.25,
+  "mu": 62.02,
+  "sigma": 2.26,
+  "ci_lower": 57.51,
+  "ci_upper": 66.53,
+  "games_played": 5,
+  "rank_delta_14d": null
+}

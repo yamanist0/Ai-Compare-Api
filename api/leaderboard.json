@@ -20,11 +20,11 @@
     "input_price": 200000.0,
     "output_price": null,
     "rank": 1,
-    "conservative": 60.06,
-    "mu": 63.16,
+    "conservative": 59.93,
+    "mu": 63.03,
     "sigma": 1.03,
-    "ci_lower": 61.09,
-    "ci_upper": 65.22,
+    "ci_lower": 60.97,
+    "ci_upper": 65.09,
     "games_played": 29,
     "rank_delta_14d": null
   },
@@ -49,11 +49,11 @@
     "input_price": 200000.0,
     "output_price": null,
     "rank": 2,
-    "conservative": 58.26,
-    "mu": 61.2,
-    "sigma": 0.98,
-    "ci_lower": 59.24,
-    "ci_upper": 63.16,
+    "conservative": 57.99,
+    "mu": 60.89,
+    "sigma": 0.97,
+    "ci_lower": 58.96,
+    "ci_upper": 62.83,
     "games_played": 29,
     "rank_delta_14d": -1
   },
@@ -102,42 +102,13 @@
     "input_price": 200000.0,
     "output_price": null,
     "rank": 4,
-    "conservative": 56.92,
-    "mu": 61.99,
+    "conservative": 56.83,
+    "mu": 61.91,
     "sigma": 1.69,
-    "ci_lower": 58.61,
-    "ci_upper": 65.38,
+    "ci_lower": 58.52,
+    "ci_upper": 65.29,
     "games_played": 9,
     "rank_delta_14d": -2
-  },
-  {
-    "model_id": "claude-opus-5-5",
-    "name": "Claude Opus 5.5",
-    "model_type": "llm",
-    "organization": "Anthropic",
-    "organization_id": "anthropic",
-    "announcement_date": "2026-09-22",
-    "release_date": "2026-09-22",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 200000.0,
-    "output_price": null,
-    "rank": 5,
-    "conservative": 55.84,
-    "mu": 58.61,
-    "sigma": 0.92,
-    "ci_lower": 56.77,
-    "ci_upper": 60.45,
-    "games_played": 31,
-    "rank_delta_14d": 0
   },
   {
     "model_id": "gpt-6.3-astra",
@@ -160,14 +131,43 @@
     ],
     "input_price": 400000.0,
     "output_price": null,
-    "rank": 6,
-    "conservative": 55.73,
-    "mu": 59.63,
+    "rank": 5,
+    "conservative": 55.75,
+    "mu": 59.64,
     "sigma": 1.3,
-    "ci_lower": 57.03,
-    "ci_upper": 62.23,
+    "ci_lower": 57.04,
+    "ci_upper": 62.24,
     "games_played": 15,
-    "rank_delta_14d": -2
+    "rank_delta_14d": -1
+  },
+  {
+    "model_id": "claude-opus-5-5",
+    "name": "Claude Opus 5.5",
+    "model_type": "llm",
+    "organization": "Anthropic",
+    "organization_id": "anthropic",
+    "announcement_date": "2026-09-22",
+    "release_date": "2026-09-22",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 200000.0,
+    "output_price": null,
+    "rank": 6,
+    "conservative": 55.67,
+    "mu": 58.42,
+    "sigma": 0.92,
+    "ci_lower": 56.58,
+    "ci_upper": 60.26,
+    "games_played": 31,
+    "rank_delta_14d": -1
   },
   {
     "model_id": "claude-sonnet-5-6",
@@ -190,11 +190,11 @@
     "input_price": 100000.0,
     "output_price": null,
     "rank": 7,
-    "conservative": 55.68,
-    "mu": 58.61,
+    "conservative": 55.57,
+    "mu": 58.5,
     "sigma": 0.98,
-    "ci_lower": 56.66,
-    "ci_upper": 60.57,
+    "ci_lower": 56.55,
+    "ci_upper": 60.45,
     "games_played": 29,
     "rank_delta_14d": null
   },
@@ -221,13 +221,42 @@
     "input_price": 150000.0,
     "output_price": null,
     "rank": 8,
-    "conservative": 55.46,
-    "mu": 59.92,
+    "conservative": 55.43,
+    "mu": 59.88,
     "sigma": 1.48,
-    "ci_lower": 56.95,
-    "ci_upper": 62.89,
+    "ci_lower": 56.91,
+    "ci_upper": 62.85,
     "games_played": 11,
     "rank_delta_14d": -5
+  },
+  {
+    "model_id": "grok-5-beta",
+    "name": "Grok 5 Beta",
+    "model_type": "llm",
+    "organization": "xAI",
+    "organization_id": "xai",
+    "announcement_date": "2026-12-31",
+    "release_date": "2026-12-31",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 200000.0,
+    "output_price": null,
+    "rank": 9,
+    "conservative": 55.25,
+    "mu": 62.02,
+    "sigma": 2.26,
+    "ci_lower": 57.51,
+    "ci_upper": 66.53,
+    "games_played": 5,
+    "rank_delta_14d": null
   },
   {
     "model_id": "claude-sonnet-5-5",
@@ -249,14 +278,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 9,
-    "conservative": 55.0,
-    "mu": 57.47,
+    "rank": 10,
+    "conservative": 54.86,
+    "mu": 57.33,
     "sigma": 0.82,
-    "ci_lower": 55.82,
-    "ci_upper": 59.12,
+    "ci_lower": 55.69,
+    "ci_upper": 58.98,
     "games_played": 45,
-    "rank_delta_14d": -1
+    "rank_delta_14d": -2
   },
   {
     "model_id": "gpt-6.2-astra",
@@ -278,14 +307,14 @@
     ],
     "input_price": 400000.0,
     "output_price": null,
-    "rank": 10,
-    "conservative": 54.4,
-    "mu": 58.47,
+    "rank": 11,
+    "conservative": 54.39,
+    "mu": 58.46,
     "sigma": 1.36,
-    "ci_lower": 55.76,
-    "ci_upper": 61.18,
+    "ci_lower": 55.74,
+    "ci_upper": 61.17,
     "games_played": 13,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -5
   },
   {
     "model_id": "gemini-4-carbon",
@@ -309,14 +338,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 11,
-    "conservative": 54.12,
-    "mu": 58.22,
+    "rank": 12,
+    "conservative": 54.05,
+    "mu": 58.15,
     "sigma": 1.37,
-    "ci_lower": 55.49,
-    "ci_upper": 60.96,
+    "ci_lower": 55.42,
+    "ci_upper": 60.88,
     "games_played": 15,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -5
   },
   {
     "model_id": "gpt-6-astra",
@@ -338,14 +367,14 @@
     ],
     "input_price": 1000000.0,
     "output_price": null,
-    "rank": 12,
-    "conservative": 53.74,
-    "mu": 56.92,
+    "rank": 13,
+    "conservative": 53.71,
+    "mu": 56.89,
     "sigma": 1.06,
-    "ci_lower": 54.8,
-    "ci_upper": 59.04,
+    "ci_lower": 54.77,
+    "ci_upper": 59.01,
     "games_played": 22,
-    "rank_delta_14d": -3
+    "rank_delta_14d": -4
   },
   {
     "model_id": "gpt-6.2-cyber",
@@ -366,12 +395,12 @@
     ],
     "input_price": 2000000.0,
     "output_price": null,
-    "rank": 13,
-    "conservative": 52.32,
-    "mu": 57.98,
+    "rank": 14,
+    "conservative": 52.31,
+    "mu": 57.97,
     "sigma": 1.89,
-    "ci_lower": 54.2,
-    "ci_upper": 61.75,
+    "ci_lower": 54.19,
+    "ci_upper": 61.74,
     "games_played": 7,
     "rank_delta_14d": null
   },
@@ -396,14 +425,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 14,
-    "conservative": 51.81,
-    "mu": 54.51,
+    "rank": 15,
+    "conservative": 51.73,
+    "mu": 54.42,
     "sigma": 0.9,
-    "ci_lower": 52.71,
-    "ci_upper": 56.31,
+    "ci_lower": 52.63,
+    "ci_upper": 56.22,
     "games_played": 30,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -5
   },
   {
     "model_id": "claude-mythos-preview",
@@ -425,12 +454,12 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 15,
-    "conservative": 51.73,
-    "mu": 55.56,
+    "rank": 16,
+    "conservative": 51.72,
+    "mu": 55.54,
     "sigma": 1.28,
-    "ci_lower": 53.0,
-    "ci_upper": 58.11,
+    "ci_lower": 52.99,
+    "ci_upper": 58.09,
     "games_played": 16,
     "rank_delta_14d": null
   },
@@ -456,14 +485,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 16,
-    "conservative": 51.07,
-    "mu": 54.62,
+    "rank": 17,
+    "conservative": 51.03,
+    "mu": 54.57,
     "sigma": 1.18,
-    "ci_lower": 52.25,
-    "ci_upper": 56.98,
+    "ci_lower": 52.21,
+    "ci_upper": 56.94,
     "games_played": 19,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -5
   },
   {
     "model_id": "gpt-6.2-sol",
@@ -485,14 +514,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 17,
-    "conservative": 50.65,
-    "mu": 54.59,
+    "rank": 18,
+    "conservative": 50.63,
+    "mu": 54.58,
     "sigma": 1.32,
-    "ci_lower": 51.96,
-    "ci_upper": 57.22,
+    "ci_lower": 51.95,
+    "ci_upper": 57.21,
     "games_played": 13,
-    "rank_delta_14d": -6
+    "rank_delta_14d": -7
   },
   {
     "model_id": "gemini-helium",
@@ -516,12 +545,12 @@
     ],
     "input_price": 75000.0,
     "output_price": null,
-    "rank": 18,
-    "conservative": 50.55,
-    "mu": 55.76,
+    "rank": 19,
+    "conservative": 50.46,
+    "mu": 55.68,
     "sigma": 1.74,
-    "ci_lower": 52.28,
-    "ci_upper": 59.24,
+    "ci_lower": 52.2,
+    "ci_upper": 59.15,
     "games_played": 7,
     "rank_delta_14d": null
   },
@@ -545,14 +574,14 @@
     ],
     "input_price": 500000.0,
     "output_price": null,
-    "rank": 19,
-    "conservative": 50.38,
-    "mu": 54.29,
+    "rank": 20,
+    "conservative": 50.33,
+    "mu": 54.24,
     "sigma": 1.3,
-    "ci_lower": 51.68,
-    "ci_upper": 56.9,
+    "ci_lower": 51.63,
+    "ci_upper": 56.85,
     "games_played": 12,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "claude-fable-5-1",
@@ -574,14 +603,14 @@
     ],
     "input_price": 250000.0,
     "output_price": null,
-    "rank": 20,
-    "conservative": 50.34,
-    "mu": 55.78,
+    "rank": 21,
+    "conservative": 50.32,
+    "mu": 55.77,
     "sigma": 1.82,
-    "ci_lower": 52.15,
-    "ci_upper": 59.41,
+    "ci_lower": 52.14,
+    "ci_upper": 59.4,
     "games_played": 6,
-    "rank_delta_14d": -4
+    "rank_delta_14d": -5
   },
   {
     "model_id": "gpt-6.1-sol",
@@ -603,43 +632,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 21,
-    "conservative": 50.3,
-    "mu": 53.91,
-    "sigma": 1.2,
-    "ci_lower": 51.5,
-    "ci_upper": 56.32,
-    "games_played": 17,
-    "rank_delta_14d": -8
-  },
-  {
-    "model_id": "gpt-5.6-sol",
-    "name": "GPT-5.6 Sol",
-    "model_type": "llm",
-    "organization": "OpenAI",
-    "organization_id": "openai",
-    "announcement_date": "2026-07-09",
-    "release_date": "2026-07-09",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 500000.0,
-    "output_price": null,
     "rank": 22,
-    "conservative": 49.6,
-    "mu": 52.04,
-    "sigma": 0.81,
-    "ci_lower": 50.41,
-    "ci_upper": 53.66,
-    "games_played": 45,
-    "rank_delta_14d": -5
+    "conservative": 50.24,
+    "mu": 53.85,
+    "sigma": 1.2,
+    "ci_lower": 51.45,
+    "ci_upper": 56.25,
+    "games_played": 17,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "claude-fable-5",
@@ -662,13 +662,42 @@
     "input_price": 1000000.0,
     "output_price": null,
     "rank": 23,
-    "conservative": 49.6,
-    "mu": 52.82,
+    "conservative": 49.57,
+    "mu": 52.79,
     "sigma": 1.07,
-    "ci_lower": 50.67,
-    "ci_upper": 54.97,
+    "ci_lower": 50.65,
+    "ci_upper": 54.94,
     "games_played": 19,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
+  },
+  {
+    "model_id": "gpt-5.6-sol",
+    "name": "GPT-5.6 Sol",
+    "model_type": "llm",
+    "organization": "OpenAI",
+    "organization_id": "openai",
+    "announcement_date": "2026-07-09",
+    "release_date": "2026-07-09",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 500000.0,
+    "output_price": null,
+    "rank": 24,
+    "conservative": 49.54,
+    "mu": 51.98,
+    "sigma": 0.81,
+    "ci_lower": 50.35,
+    "ci_upper": 53.6,
+    "games_played": 45,
+    "rank_delta_14d": -6
   },
   {
     "model_id": "muse-wonder-full-1.0",
@@ -685,14 +714,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 24,
-    "conservative": 49.56,
-    "mu": 52.94,
-    "sigma": 1.13,
-    "ci_lower": 50.69,
-    "ci_upper": 55.19,
+    "rank": 25,
+    "conservative": 49.46,
+    "mu": 52.84,
+    "sigma": 1.12,
+    "ci_lower": 50.59,
+    "ci_upper": 55.09,
     "games_played": 18,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "ling-3.3-flash",
@@ -709,12 +738,12 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 25,
-    "conservative": 48.98,
-    "mu": 51.75,
+    "rank": 26,
+    "conservative": 48.92,
+    "mu": 51.68,
     "sigma": 0.92,
-    "ci_lower": 49.9,
-    "ci_upper": 53.59,
+    "ci_lower": 49.84,
+    "ci_upper": 53.52,
     "games_played": 27,
     "rank_delta_14d": null
   },
@@ -733,42 +762,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 26,
-    "conservative": 48.93,
-    "mu": 52.45,
-    "sigma": 1.18,
-    "ci_lower": 50.1,
-    "ci_upper": 54.8,
-    "games_played": 16,
-    "rank_delta_14d": -7
-  },
-  {
-    "model_id": "ernie-5.5-flash-preview",
-    "name": "ERNIE 5.5 Flash Preview",
-    "model_type": "llm",
-    "organization": "Baidu",
-    "organization_id": "baidu",
-    "announcement_date": "2026-11-11",
-    "release_date": "2026-11-11",
-    "multimodal": false,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 28000.0,
-    "output_price": null,
     "rank": 27,
-    "conservative": 48.86,
-    "mu": 52.64,
-    "sigma": 1.26,
-    "ci_lower": 50.12,
-    "ci_upper": 55.16,
-    "games_played": 13,
-    "rank_delta_14d": -7
+    "conservative": 48.82,
+    "mu": 52.35,
+    "sigma": 1.17,
+    "ci_lower": 50.0,
+    "ci_upper": 54.7,
+    "games_played": 16,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "muse-spark-1.3",
@@ -793,13 +794,41 @@
     "input_price": 2000.0,
     "output_price": null,
     "rank": 28,
-    "conservative": 48.84,
-    "mu": 53.25,
+    "conservative": 48.82,
+    "mu": 53.23,
     "sigma": 1.47,
-    "ci_lower": 50.31,
-    "ci_upper": 56.19,
+    "ci_lower": 50.29,
+    "ci_upper": 56.17,
     "games_played": 10,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -6
+  },
+  {
+    "model_id": "ernie-5.5-flash-preview",
+    "name": "ERNIE 5.5 Flash Preview",
+    "model_type": "llm",
+    "organization": "Baidu",
+    "organization_id": "baidu",
+    "announcement_date": "2026-11-11",
+    "release_date": "2026-11-11",
+    "multimodal": false,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 28000.0,
+    "output_price": null,
+    "rank": 29,
+    "conservative": 48.79,
+    "mu": 52.57,
+    "sigma": 1.26,
+    "ci_lower": 50.05,
+    "ci_upper": 55.09,
+    "games_played": 13,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "deepseek-v4.1-flash-1017",
@@ -821,14 +850,14 @@
     ],
     "input_price": 6000.0,
     "output_price": null,
-    "rank": 29,
-    "conservative": 48.22,
-    "mu": 52.22,
+    "rank": 30,
+    "conservative": 48.19,
+    "mu": 52.19,
     "sigma": 1.33,
-    "ci_lower": 49.56,
-    "ci_upper": 54.89,
+    "ci_lower": 49.52,
+    "ci_upper": 54.85,
     "games_played": 11,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "qwen4-max",
@@ -851,14 +880,14 @@
     ],
     "input_price": 75000.0,
     "output_price": null,
-    "rank": 30,
-    "conservative": 48.21,
-    "mu": 52.28,
-    "sigma": 1.36,
-    "ci_lower": 49.56,
-    "ci_upper": 54.99,
+    "rank": 31,
+    "conservative": 48.09,
+    "mu": 52.16,
+    "sigma": 1.35,
+    "ci_lower": 49.45,
+    "ci_upper": 54.86,
     "games_played": 11,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
   },
   {
     "model_id": "kimi-k3",
@@ -881,44 +910,14 @@
     ],
     "input_price": 285000.0,
     "output_price": null,
-    "rank": 31,
-    "conservative": 48.05,
-    "mu": 50.75,
-    "sigma": 0.9,
-    "ci_lower": 48.95,
-    "ci_upper": 52.55,
-    "games_played": 30,
-    "rank_delta_14d": -8
-  },
-  {
-    "model_id": "kimi-k3.2-flash",
-    "name": "Kimi K3.2 Flash",
-    "model_type": "llm",
-    "organization": "Moonshot AI",
-    "organization_id": "moonshotai",
-    "announcement_date": "2026-12-22",
-    "release_date": "2026-12-22",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text",
-      "video"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 6000.0,
-    "output_price": null,
     "rank": 32,
-    "conservative": 47.69,
-    "mu": 52.38,
-    "sigma": 1.56,
-    "ci_lower": 49.26,
-    "ci_upper": 55.5,
-    "games_played": 8,
-    "rank_delta_14d": null
+    "conservative": 48.02,
+    "mu": 50.72,
+    "sigma": 0.9,
+    "ci_lower": 48.92,
+    "ci_upper": 52.52,
+    "games_played": 30,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "glm-5.3",
@@ -940,11 +939,11 @@
     "input_price": 120000.0,
     "output_price": null,
     "rank": 33,
-    "conservative": 47.61,
-    "mu": 50.89,
+    "conservative": 47.58,
+    "mu": 50.86,
     "sigma": 1.09,
-    "ci_lower": 48.7,
-    "ci_upper": 53.07,
+    "ci_lower": 48.67,
+    "ci_upper": 53.05,
     "games_played": 17,
     "rank_delta_14d": -7
   },
@@ -970,13 +969,43 @@
     "input_price": 200000.0,
     "output_price": null,
     "rank": 34,
-    "conservative": 47.53,
-    "mu": 50.2,
+    "conservative": 47.51,
+    "mu": 50.18,
     "sigma": 0.89,
-    "ci_lower": 48.42,
-    "ci_upper": 51.98,
+    "ci_lower": 48.4,
+    "ci_upper": 51.97,
     "games_played": 34,
     "rank_delta_14d": -9
+  },
+  {
+    "model_id": "kimi-k3.2-flash",
+    "name": "Kimi K3.2 Flash",
+    "model_type": "llm",
+    "organization": "Moonshot AI",
+    "organization_id": "moonshotai",
+    "announcement_date": "2026-12-22",
+    "release_date": "2026-12-22",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 6000.0,
+    "output_price": null,
+    "rank": 35,
+    "conservative": 47.49,
+    "mu": 52.14,
+    "sigma": 1.55,
+    "ci_lower": 49.04,
+    "ci_upper": 55.24,
+    "games_played": 8,
+    "rank_delta_14d": null
   },
   {
     "model_id": "longcat-2.5",
@@ -999,14 +1028,14 @@
     ],
     "input_price": 6000.0,
     "output_price": null,
-    "rank": 35,
-    "conservative": 47.2,
-    "mu": 50.45,
+    "rank": 36,
+    "conservative": 47.18,
+    "mu": 50.43,
     "sigma": 1.08,
-    "ci_lower": 48.28,
-    "ci_upper": 52.62,
+    "ci_lower": 48.26,
+    "ci_upper": 52.6,
     "games_played": 19,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
   },
   {
     "model_id": "claude-opus-4-8",
@@ -1028,14 +1057,14 @@
     ],
     "input_price": 500000.0,
     "output_price": null,
-    "rank": 36,
-    "conservative": 46.98,
-    "mu": 49.67,
+    "rank": 37,
+    "conservative": 46.97,
+    "mu": 49.66,
     "sigma": 0.9,
-    "ci_lower": 47.87,
-    "ci_upper": 51.46,
+    "ci_lower": 47.86,
+    "ci_upper": 51.45,
     "games_played": 27,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
   },
   {
     "model_id": "deepseek-v4-pro-0813",
@@ -1056,14 +1085,14 @@
     ],
     "input_price": 44000.0,
     "output_price": null,
-    "rank": 37,
-    "conservative": 46.85,
-    "mu": 50.93,
+    "rank": 38,
+    "conservative": 46.84,
+    "mu": 50.92,
     "sigma": 1.36,
-    "ci_lower": 48.21,
-    "ci_upper": 53.65,
+    "ci_lower": 48.2,
+    "ci_upper": 53.64,
     "games_played": 11,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -8
   },
   {
     "model_id": "deepseek-v4.1-flash",
@@ -1085,14 +1114,14 @@
     ],
     "input_price": 6000.0,
     "output_price": null,
-    "rank": 38,
-    "conservative": 46.77,
-    "mu": 49.9,
+    "rank": 39,
+    "conservative": 46.74,
+    "mu": 49.87,
     "sigma": 1.04,
-    "ci_lower": 47.81,
-    "ci_upper": 51.99,
+    "ci_lower": 47.79,
+    "ci_upper": 51.96,
     "games_played": 20,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -8
   },
   {
     "model_id": "muse-wonder-1.0",
@@ -1116,14 +1145,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 39,
-    "conservative": 46.62,
-    "mu": 49.98,
+    "rank": 40,
+    "conservative": 46.54,
+    "mu": 49.9,
     "sigma": 1.12,
-    "ci_lower": 47.74,
-    "ci_upper": 52.21,
+    "ci_lower": 47.66,
+    "ci_upper": 52.13,
     "games_played": 18,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "claude-haiku-5-5",
@@ -1145,14 +1174,14 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 40,
-    "conservative": 46.59,
-    "mu": 49.45,
+    "rank": 41,
+    "conservative": 46.52,
+    "mu": 49.38,
     "sigma": 0.95,
-    "ci_lower": 47.54,
-    "ci_upper": 51.35,
+    "ci_lower": 47.47,
+    "ci_upper": 51.28,
     "games_played": 35,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
   },
   {
     "model_id": "glm-5.3-flash",
@@ -1175,14 +1204,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 41,
-    "conservative": 46.22,
-    "mu": 49.86,
+    "rank": 42,
+    "conservative": 46.14,
+    "mu": 49.78,
     "sigma": 1.21,
-    "ci_lower": 47.43,
-    "ci_upper": 52.29,
+    "ci_lower": 47.36,
+    "ci_upper": 52.21,
     "games_played": 15,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "hy4-preview",
@@ -1199,14 +1228,43 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 42,
-    "conservative": 46.07,
-    "mu": 48.69,
+    "rank": 43,
+    "conservative": 46.03,
+    "mu": 48.65,
     "sigma": 0.88,
-    "ci_lower": 46.94,
-    "ci_upper": 50.44,
+    "ci_lower": 46.9,
+    "ci_upper": 50.4,
     "games_played": 32,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
+  },
+  {
+    "model_id": "gpt-5.6-terra",
+    "name": "GPT-5.6 Terra",
+    "model_type": "llm",
+    "organization": "OpenAI",
+    "organization_id": "openai",
+    "announcement_date": "2026-07-09",
+    "release_date": "2026-07-09",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 200000.0,
+    "output_price": null,
+    "rank": 44,
+    "conservative": 45.97,
+    "mu": 48.37,
+    "sigma": 0.8,
+    "ci_lower": 46.77,
+    "ci_upper": 49.96,
+    "games_played": 45,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "muse-wonder",
@@ -1230,43 +1288,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 43,
-    "conservative": 46.04,
-    "mu": 49.56,
+    "rank": 45,
+    "conservative": 45.96,
+    "mu": 49.48,
     "sigma": 1.17,
-    "ci_lower": 47.22,
-    "ci_upper": 51.91,
+    "ci_lower": 47.13,
+    "ci_upper": 51.83,
     "games_played": 16,
-    "rank_delta_14d": -10
-  },
-  {
-    "model_id": "gpt-5.6-terra",
-    "name": "GPT-5.6 Terra",
-    "model_type": "llm",
-    "organization": "OpenAI",
-    "organization_id": "openai",
-    "announcement_date": "2026-07-09",
-    "release_date": "2026-07-09",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 200000.0,
-    "output_price": null,
-    "rank": 44,
-    "conservative": 46.0,
-    "mu": 48.4,
-    "sigma": 0.8,
-    "ci_lower": 46.8,
-    "ci_upper": 50.0,
-    "games_played": 45,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -12
   },
   {
     "model_id": "gemini-4-hydrogen",
@@ -1290,14 +1319,14 @@
     ],
     "input_price": 75000.0,
     "output_price": null,
-    "rank": 45,
-    "conservative": 45.77,
-    "mu": 51.89,
+    "rank": 46,
+    "conservative": 45.74,
+    "mu": 51.86,
     "sigma": 2.04,
-    "ci_lower": 47.81,
-    "ci_upper": 55.98,
+    "ci_lower": 47.78,
+    "ci_upper": 55.94,
     "games_played": 5,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -8
   },
   {
     "model_id": "minimax-m4",
@@ -1320,14 +1349,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 46,
-    "conservative": 45.72,
-    "mu": 49.3,
+    "rank": 47,
+    "conservative": 45.65,
+    "mu": 49.22,
     "sigma": 1.19,
-    "ci_lower": 46.92,
-    "ci_upper": 51.68,
+    "ci_lower": 46.84,
+    "ci_upper": 51.61,
     "games_played": 16,
-    "rank_delta_14d": 33
+    "rank_delta_14d": 32
   },
   {
     "model_id": "mimo-v2.6-pro",
@@ -1351,14 +1380,14 @@
     ],
     "input_price": 3600.0,
     "output_price": null,
-    "rank": 47,
-    "conservative": 45.41,
-    "mu": 48.91,
+    "rank": 48,
+    "conservative": 45.38,
+    "mu": 48.88,
     "sigma": 1.17,
-    "ci_lower": 46.57,
-    "ci_upper": 51.25,
+    "ci_lower": 46.55,
+    "ci_upper": 51.22,
     "games_played": 16,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
   },
   {
     "model_id": "gemini-3.8-flash",
@@ -1382,14 +1411,14 @@
     ],
     "input_price": 750000.0,
     "output_price": null,
-    "rank": 48,
-    "conservative": 45.38,
-    "mu": 49.33,
+    "rank": 49,
+    "conservative": 45.35,
+    "mu": 49.31,
     "sigma": 1.32,
-    "ci_lower": 46.7,
-    "ci_upper": 51.97,
+    "ci_lower": 46.67,
+    "ci_upper": 51.94,
     "games_played": 13,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "inkling-2-small",
@@ -1411,44 +1440,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 49,
-    "conservative": 45.33,
-    "mu": 49.31,
-    "sigma": 1.33,
-    "ci_lower": 46.65,
-    "ci_upper": 51.97,
-    "games_played": 11,
-    "rank_delta_14d": -8
-  },
-  {
-    "model_id": "minimax-m3.1-flash",
-    "name": "MiniMax M3.1 Flash",
-    "model_type": "llm",
-    "organization": "MiniMax",
-    "organization_id": "minimax",
-    "announcement_date": "2026-10-19",
-    "release_date": "2026-10-19",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text",
-      "video"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 15000.0,
-    "output_price": null,
     "rank": 50,
-    "conservative": 45.3,
-    "mu": 49.01,
-    "sigma": 1.24,
-    "ci_lower": 46.54,
-    "ci_upper": 51.48,
-    "games_played": 13,
-    "rank_delta_14d": -10
+    "conservative": 45.31,
+    "mu": 49.29,
+    "sigma": 1.33,
+    "ci_lower": 46.63,
+    "ci_upper": 51.95,
+    "games_played": 11,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "muse-spark-1.1",
@@ -1472,13 +1471,43 @@
     "input_price": 150000.0,
     "output_price": null,
     "rank": 51,
-    "conservative": 45.3,
-    "mu": 49.21,
+    "conservative": 45.29,
+    "mu": 49.2,
     "sigma": 1.3,
     "ci_lower": 46.6,
     "ci_upper": 51.81,
     "games_played": 11,
     "rank_delta_14d": -9
+  },
+  {
+    "model_id": "minimax-m3.1-flash",
+    "name": "MiniMax M3.1 Flash",
+    "model_type": "llm",
+    "organization": "MiniMax",
+    "organization_id": "minimax",
+    "announcement_date": "2026-10-19",
+    "release_date": "2026-10-19",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 15000.0,
+    "output_price": null,
+    "rank": 52,
+    "conservative": 45.28,
+    "mu": 48.99,
+    "sigma": 1.24,
+    "ci_lower": 46.51,
+    "ci_upper": 51.46,
+    "games_played": 13,
+    "rank_delta_14d": -12
   },
   {
     "model_id": "swe-2",
@@ -1495,14 +1524,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 52,
+    "rank": 53,
     "conservative": 45.2,
     "mu": 51.6,
     "sigma": 2.13,
-    "ci_lower": 47.34,
+    "ci_lower": 47.33,
     "ci_upper": 55.87,
     "games_played": 4,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -8
   },
   {
     "model_id": "qwen3.8-flash-next",
@@ -1519,14 +1548,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 53,
-    "conservative": 45.15,
+    "rank": 54,
+    "conservative": 45.14,
     "mu": 48.11,
     "sigma": 0.99,
-    "ci_lower": 46.14,
-    "ci_upper": 50.09,
+    "ci_lower": 46.13,
+    "ci_upper": 50.08,
     "games_played": 22,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "qwen3.8-flash",
@@ -1549,14 +1578,14 @@
     ],
     "input_price": 16000.0,
     "output_price": null,
-    "rank": 54,
+    "rank": 55,
     "conservative": 45.08,
     "mu": 48.04,
     "sigma": 0.99,
     "ci_lower": 46.07,
     "ci_upper": 50.02,
     "games_played": 22,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "gpt-5.5",
@@ -1578,14 +1607,14 @@
     ],
     "input_price": 500000.0,
     "output_price": null,
-    "rank": 55,
-    "conservative": 44.73,
-    "mu": 47.48,
+    "rank": 56,
+    "conservative": 44.72,
+    "mu": 47.47,
     "sigma": 0.92,
-    "ci_lower": 45.64,
-    "ci_upper": 49.31,
+    "ci_lower": 45.63,
+    "ci_upper": 49.3,
     "games_played": 27,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "deepseek-v4.1-flash-1214",
@@ -1607,14 +1636,14 @@
     ],
     "input_price": 6000.0,
     "output_price": null,
-    "rank": 56,
-    "conservative": 44.58,
-    "mu": 48.35,
-    "sigma": 1.26,
-    "ci_lower": 45.84,
-    "ci_upper": 50.86,
+    "rank": 57,
+    "conservative": 44.52,
+    "mu": 48.29,
+    "sigma": 1.25,
+    "ci_lower": 45.78,
+    "ci_upper": 50.8,
     "games_played": 14,
-    "rank_delta_14d": 98
+    "rank_delta_14d": 97
   },
   {
     "model_id": "claude-sonnet-5",
@@ -1636,14 +1665,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 57,
-    "conservative": 44.34,
-    "mu": 47.34,
+    "rank": 58,
+    "conservative": 44.32,
+    "mu": 47.32,
     "sigma": 1.0,
-    "ci_lower": 45.34,
-    "ci_upper": 49.34,
+    "ci_lower": 45.32,
+    "ci_upper": 49.32,
     "games_played": 22,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "gpt-6.1-terra",
@@ -1665,45 +1694,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 58,
-    "conservative": 44.13,
-    "mu": 49.04,
-    "sigma": 1.64,
-    "ci_lower": 45.77,
-    "ci_upper": 52.32,
-    "games_played": 8,
-    "rank_delta_14d": -8
-  },
-  {
-    "model_id": "gemini-3.7-flash",
-    "name": "Gemini 3.7 Flash",
-    "model_type": "llm",
-    "organization": "Google",
-    "organization_id": "google",
-    "announcement_date": "2026-08-13",
-    "release_date": "2026-08-13",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "audio",
-      "image",
-      "text",
-      "video"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 750000.0,
-    "output_price": null,
     "rank": 59,
-    "conservative": 44.06,
-    "mu": 47.46,
-    "sigma": 1.13,
-    "ci_lower": 45.19,
-    "ci_upper": 49.73,
-    "games_played": 18,
-    "rank_delta_14d": -12
+    "conservative": 44.12,
+    "mu": 49.03,
+    "sigma": 1.64,
+    "ci_lower": 45.76,
+    "ci_upper": 52.31,
+    "games_played": 8,
+    "rank_delta_14d": -9
   },
   {
     "model_id": "gpt-5.5-pro",
@@ -1727,41 +1725,43 @@
     "output_price": null,
     "rank": 60,
     "conservative": 44.02,
-    "mu": 50.47,
+    "mu": 50.46,
     "sigma": 2.15,
     "ci_lower": 46.17,
-    "ci_upper": 54.77,
+    "ci_upper": 54.76,
     "games_played": 5,
     "rank_delta_14d": -11
   },
   {
-    "model_id": "gpt-6.2-astra-law",
-    "name": "GPT-6.2 Astra Law",
+    "model_id": "gemini-3.7-flash",
+    "name": "Gemini 3.7 Flash",
     "model_type": "llm",
-    "organization": "OpenAI",
-    "organization_id": "openai",
-    "announcement_date": "2026-11-17",
-    "release_date": "2026-11-17",
+    "organization": "Google",
+    "organization_id": "google",
+    "announcement_date": "2026-08-13",
+    "release_date": "2026-08-13",
     "multimodal": true,
     "license": "proprietary",
     "is_open": false,
     "input_modalities": [
+      "audio",
       "image",
-      "text"
+      "text",
+      "video"
     ],
     "output_modalities": [
       "text"
     ],
-    "input_price": 400000.0,
+    "input_price": 750000.0,
     "output_price": null,
     "rank": 61,
-    "conservative": 43.77,
-    "mu": 53.14,
-    "sigma": 3.12,
-    "ci_lower": 46.89,
-    "ci_upper": 59.39,
-    "games_played": 2,
-    "rank_delta_14d": -6
+    "conservative": 44.0,
+    "mu": 47.4,
+    "sigma": 1.13,
+    "ci_lower": 45.13,
+    "ci_upper": 49.67,
+    "games_played": 18,
+    "rank_delta_14d": -14
   },
   {
     "model_id": "mistral-5-flash",
@@ -1784,13 +1784,42 @@
     "input_price": 25000.0,
     "output_price": null,
     "rank": 62,
-    "conservative": 43.7,
-    "mu": 46.84,
+    "conservative": 43.66,
+    "mu": 46.8,
     "sigma": 1.05,
-    "ci_lower": 44.75,
-    "ci_upper": 48.94,
+    "ci_lower": 44.71,
+    "ci_upper": 48.9,
     "games_played": 21,
     "rank_delta_14d": null
+  },
+  {
+    "model_id": "gpt-6.2-astra-law",
+    "name": "GPT-6.2 Astra Law",
+    "model_type": "llm",
+    "organization": "OpenAI",
+    "organization_id": "openai",
+    "announcement_date": "2026-11-17",
+    "release_date": "2026-11-17",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 400000.0,
+    "output_price": null,
+    "rank": 63,
+    "conservative": 43.63,
+    "mu": 53.0,
+    "sigma": 3.12,
+    "ci_lower": 46.75,
+    "ci_upper": 59.25,
+    "games_played": 2,
+    "rank_delta_14d": -8
   },
   {
     "model_id": "mistral-large-4",
@@ -1812,14 +1841,14 @@
     ],
     "input_price": 70000.0,
     "output_price": null,
-    "rank": 63,
-    "conservative": 43.64,
-    "mu": 47.41,
+    "rank": 64,
+    "conservative": 43.62,
+    "mu": 47.4,
     "sigma": 1.26,
-    "ci_lower": 44.89,
-    "ci_upper": 49.92,
+    "ci_lower": 44.88,
+    "ci_upper": 49.91,
     "games_played": 15,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "gpt-6-sol",
@@ -1841,14 +1870,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 64,
-    "conservative": 43.61,
-    "mu": 49.37,
+    "rank": 65,
+    "conservative": 43.6,
+    "mu": 49.36,
     "sigma": 1.92,
-    "ci_lower": 45.53,
-    "ci_upper": 53.21,
+    "ci_lower": 45.52,
+    "ci_upper": 53.2,
     "games_played": 5,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "muse-spark-open",
@@ -1872,14 +1901,14 @@
     ],
     "input_price": 150000.0,
     "output_price": null,
-    "rank": 65,
-    "conservative": 43.36,
-    "mu": 46.68,
+    "rank": 66,
+    "conservative": 43.34,
+    "mu": 46.66,
     "sigma": 1.11,
-    "ci_lower": 44.46,
-    "ci_upper": 48.89,
+    "ci_lower": 44.44,
+    "ci_upper": 48.88,
     "games_played": 17,
-    "rank_delta_14d": -7
+    "rank_delta_14d": -8
   },
   {
     "model_id": "grok-4.7",
@@ -1901,14 +1930,14 @@
     ],
     "input_price": 500000.0,
     "output_price": null,
-    "rank": 66,
-    "conservative": 43.1,
-    "mu": 47.81,
+    "rank": 67,
+    "conservative": 43.04,
+    "mu": 47.76,
     "sigma": 1.57,
-    "ci_lower": 44.67,
-    "ci_upper": 50.96,
+    "ci_lower": 44.61,
+    "ci_upper": 50.9,
     "games_played": 9,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "seed-2.1-pro",
@@ -1925,14 +1954,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 67,
-    "conservative": 43.06,
-    "mu": 45.36,
+    "rank": 68,
+    "conservative": 43.04,
+    "mu": 45.33,
     "sigma": 0.77,
-    "ci_lower": 43.83,
-    "ci_upper": 46.89,
+    "ci_lower": 43.8,
+    "ci_upper": 46.86,
     "games_played": 70,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "ergo-1.0",
@@ -1953,14 +1982,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 68,
-    "conservative": 43.01,
-    "mu": 48.42,
+    "rank": 69,
+    "conservative": 42.92,
+    "mu": 48.33,
     "sigma": 1.8,
-    "ci_lower": 44.81,
-    "ci_upper": 52.03,
+    "ci_lower": 44.72,
+    "ci_upper": 51.94,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3.7-max",
@@ -1981,14 +2010,14 @@
     ],
     "input_price": 250000.0,
     "output_price": null,
-    "rank": 69,
-    "conservative": 42.8,
+    "rank": 70,
+    "conservative": 42.79,
     "mu": 45.31,
     "sigma": 0.84,
     "ci_lower": 43.63,
     "ci_upper": 46.98,
     "games_played": 37,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "claude-opus-4-6",
@@ -2010,14 +2039,14 @@
     ],
     "input_price": 5000000.0,
     "output_price": null,
-    "rank": 70,
-    "conservative": 42.48,
-    "mu": 45.27,
+    "rank": 71,
+    "conservative": 42.47,
+    "mu": 45.26,
     "sigma": 0.93,
-    "ci_lower": 43.41,
-    "ci_upper": 47.13,
+    "ci_lower": 43.4,
+    "ci_upper": 47.12,
     "games_played": 26,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "muse-ember-1.1",
@@ -2041,14 +2070,14 @@
     ],
     "input_price": 2000.0,
     "output_price": null,
-    "rank": 71,
-    "conservative": 42.46,
-    "mu": 47.34,
+    "rank": 72,
+    "conservative": 42.4,
+    "mu": 47.28,
     "sigma": 1.63,
-    "ci_lower": 44.08,
-    "ci_upper": 50.6,
+    "ci_lower": 44.03,
+    "ci_upper": 50.54,
     "games_played": 8,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "claude-opus-4-7",
@@ -2070,14 +2099,14 @@
     ],
     "input_price": 5000000.0,
     "output_price": null,
-    "rank": 72,
-    "conservative": 42.23,
-    "mu": 45.21,
+    "rank": 73,
+    "conservative": 42.21,
+    "mu": 45.2,
     "sigma": 1.0,
-    "ci_lower": 43.22,
-    "ci_upper": 47.21,
+    "ci_lower": 43.21,
+    "ci_upper": 47.19,
     "games_played": 20,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "glm-5.2",
@@ -2098,43 +2127,14 @@
     ],
     "input_price": 140000.0,
     "output_price": null,
-    "rank": 73,
-    "conservative": 42.08,
-    "mu": 45.18,
-    "sigma": 1.03,
-    "ci_lower": 43.11,
-    "ci_upper": 47.25,
-    "games_played": 19,
-    "rank_delta_14d": -11
-  },
-  {
-    "model_id": "mistral-5-nano",
-    "name": "Mistral 5 Nano",
-    "model_type": "llm",
-    "organization": "Mistral AI",
-    "organization_id": "mistral",
-    "announcement_date": "2026-12-17",
-    "release_date": "2026-12-17",
-    "multimodal": true,
-    "license": "mistral_5_ecosystem_open_weight_license",
-    "is_open": true,
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 12500.0,
-    "output_price": null,
     "rank": 74,
-    "conservative": 42.05,
-    "mu": 45.22,
-    "sigma": 1.06,
+    "conservative": 42.06,
+    "mu": 45.17,
+    "sigma": 1.03,
     "ci_lower": 43.1,
-    "ci_upper": 47.33,
-    "games_played": 21,
-    "rank_delta_14d": null
+    "ci_upper": 47.23,
+    "games_played": 19,
+    "rank_delta_14d": -12
   },
   {
     "model_id": "muse-ember-1.0",
@@ -2159,13 +2159,42 @@
     "input_price": 4000.0,
     "output_price": null,
     "rank": 75,
-    "conservative": 42.05,
-    "mu": 48.01,
+    "conservative": 42.02,
+    "mu": 47.98,
     "sigma": 1.99,
-    "ci_lower": 44.03,
-    "ci_upper": 51.99,
+    "ci_lower": 44.0,
+    "ci_upper": 51.95,
     "games_played": 6,
     "rank_delta_14d": -14
+  },
+  {
+    "model_id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "model_type": "llm",
+    "organization": "Mistral AI",
+    "organization_id": "mistral",
+    "announcement_date": "2026-12-17",
+    "release_date": "2026-12-17",
+    "multimodal": true,
+    "license": "mistral_5_ecosystem_open_weight_license",
+    "is_open": true,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 12500.0,
+    "output_price": null,
+    "rank": 76,
+    "conservative": 42.01,
+    "mu": 45.18,
+    "sigma": 1.06,
+    "ci_lower": 43.07,
+    "ci_upper": 47.3,
+    "games_played": 21,
+    "rank_delta_14d": null
   },
   {
     "model_id": "claude-mythos-5-1",
@@ -2187,14 +2216,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 76,
+    "rank": 77,
     "conservative": 41.85,
     "mu": 53.39,
     "sigma": 3.85,
     "ci_lower": 45.7,
     "ci_upper": 61.09,
     "games_played": 1,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "grok-4.5",
@@ -2216,14 +2245,14 @@
     ],
     "input_price": 300000.0,
     "output_price": null,
-    "rank": 77,
-    "conservative": 41.81,
-    "mu": 45.41,
+    "rank": 78,
+    "conservative": 41.77,
+    "mu": 45.36,
     "sigma": 1.2,
-    "ci_lower": 43.01,
-    "ci_upper": 47.8,
+    "ci_lower": 42.96,
+    "ci_upper": 47.75,
     "games_played": 14,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "mimo-v2.6-flash",
@@ -2247,14 +2276,14 @@
     ],
     "input_price": 2800.0,
     "output_price": null,
-    "rank": 78,
-    "conservative": 41.78,
-    "mu": 45.54,
+    "rank": 79,
+    "conservative": 41.76,
+    "mu": 45.52,
     "sigma": 1.25,
-    "ci_lower": 43.03,
-    "ci_upper": 48.05,
+    "ci_lower": 43.01,
+    "ci_upper": 48.03,
     "games_played": 14,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "beam-1.0-501b-a23b",
@@ -2275,14 +2304,14 @@
     ],
     "input_price": 40000.0,
     "output_price": null,
-    "rank": 79,
-    "conservative": 41.76,
-    "mu": 44.7,
+    "rank": 80,
+    "conservative": 41.75,
+    "mu": 44.68,
     "sigma": 0.98,
-    "ci_lower": 42.74,
-    "ci_upper": 46.65,
+    "ci_lower": 42.73,
+    "ci_upper": 46.64,
     "games_played": 22,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -14
   },
   {
     "model_id": "swe-2-flash",
@@ -2299,14 +2328,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 80,
-    "conservative": 41.56,
-    "mu": 46.59,
-    "sigma": 1.68,
-    "ci_lower": 43.24,
-    "ci_upper": 49.94,
+    "rank": 81,
+    "conservative": 41.55,
+    "mu": 46.58,
+    "sigma": 1.67,
+    "ci_lower": 43.23,
+    "ci_upper": 49.92,
     "games_played": 7,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -14
   },
   {
     "model_id": "gpt-5.6-luna",
@@ -2328,14 +2357,14 @@
     ],
     "input_price": 20000.0,
     "output_price": null,
-    "rank": 81,
-    "conservative": 41.48,
-    "mu": 44.01,
+    "rank": 82,
+    "conservative": 41.45,
+    "mu": 43.98,
     "sigma": 0.84,
-    "ci_lower": 42.32,
-    "ci_upper": 45.7,
+    "ci_lower": 42.29,
+    "ci_upper": 45.67,
     "games_played": 45,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "kimi-k2.6",
@@ -2358,14 +2387,14 @@
     ],
     "input_price": 150000.0,
     "output_price": null,
-    "rank": 82,
-    "conservative": 41.39,
-    "mu": 44.04,
+    "rank": 83,
+    "conservative": 41.38,
+    "mu": 44.03,
     "sigma": 0.88,
     "ci_lower": 42.27,
-    "ci_upper": 45.8,
+    "ci_upper": 45.79,
     "games_played": 28,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -14
   },
   {
     "model_id": "qwen3.8-27b",
@@ -2388,14 +2417,14 @@
     ],
     "input_price": 40000.0,
     "output_price": null,
-    "rank": 83,
-    "conservative": 41.35,
+    "rank": 84,
+    "conservative": 41.34,
     "mu": 44.3,
     "sigma": 0.99,
     "ci_lower": 42.33,
-    "ci_upper": 46.28,
+    "ci_upper": 46.27,
     "games_played": 23,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.2-pro-2025-12-11",
@@ -2417,43 +2446,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 84,
-    "conservative": 41.13,
+    "rank": 85,
+    "conservative": 41.12,
     "mu": 46.11,
     "sigma": 1.66,
     "ci_lower": 42.79,
     "ci_upper": 49.43,
     "games_played": 7,
-    "rank_delta_14d": -13
-  },
-  {
-    "model_id": "grok-4.6",
-    "name": "Grok 4.6",
-    "model_type": "llm",
-    "organization": "xAI",
-    "organization_id": "xai",
-    "announcement_date": "2026-08-12",
-    "release_date": "2026-08-12",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 500000.0,
-    "output_price": null,
-    "rank": 85,
-    "conservative": 41.05,
-    "mu": 45.91,
-    "sigma": 1.62,
-    "ci_lower": 42.67,
-    "ci_upper": 49.16,
-    "games_played": 8,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -14
   },
   {
     "model_id": "deepseek-v4-pro-max",
@@ -2484,6 +2484,35 @@
     "rank_delta_14d": -12
   },
   {
+    "model_id": "grok-4.6",
+    "name": "Grok 4.6",
+    "model_type": "llm",
+    "organization": "xAI",
+    "organization_id": "xai",
+    "announcement_date": "2026-08-12",
+    "release_date": "2026-08-12",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 500000.0,
+    "output_price": null,
+    "rank": 87,
+    "conservative": 41.0,
+    "mu": 45.86,
+    "sigma": 1.62,
+    "ci_lower": 42.62,
+    "ci_upper": 49.11,
+    "games_played": 8,
+    "rank_delta_14d": -14
+  },
+  {
     "model_id": "gemini-3.1-pro-preview",
     "name": "Gemini 3.1 Pro",
     "model_type": "llm",
@@ -2505,14 +2534,14 @@
     ],
     "input_price": 2000000.0,
     "output_price": null,
-    "rank": 87,
-    "conservative": 40.86,
-    "mu": 43.85,
+    "rank": 88,
+    "conservative": 40.85,
+    "mu": 43.84,
     "sigma": 1.0,
     "ci_lower": 41.85,
-    "ci_upper": 45.84,
+    "ci_upper": 45.83,
     "games_played": 21,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "ember-1",
@@ -2533,14 +2562,14 @@
     ],
     "input_price": 300000.0,
     "output_price": null,
-    "rank": 88,
+    "rank": 89,
     "conservative": 40.59,
     "mu": 46.92,
     "sigma": 2.11,
     "ci_lower": 42.7,
     "ci_upper": 51.13,
     "games_played": 4,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "sakana-namazu",
@@ -2562,14 +2591,14 @@
     ],
     "input_price": 150000.0,
     "output_price": null,
-    "rank": 89,
+    "rank": 90,
     "conservative": 40.5,
     "mu": 48.23,
     "sigma": 2.58,
     "ci_lower": 43.07,
     "ci_upper": 53.39,
     "games_played": 3,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -9
   },
   {
     "model_id": "deepseek-v4-flash-vision-exp",
@@ -2591,14 +2620,14 @@
     ],
     "input_price": 140000.0,
     "output_price": null,
-    "rank": 90,
+    "rank": 91,
     "conservative": 40.42,
-    "mu": 45.45,
+    "mu": 45.44,
     "sigma": 1.67,
-    "ci_lower": 42.1,
-    "ci_upper": 48.79,
+    "ci_lower": 42.09,
+    "ci_upper": 48.78,
     "games_played": 7,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "gemini-3.5-flash",
@@ -2622,14 +2651,14 @@
     ],
     "input_price": 1500000.0,
     "output_price": null,
-    "rank": 91,
-    "conservative": 40.36,
-    "mu": 43.54,
+    "rank": 92,
+    "conservative": 40.35,
+    "mu": 43.53,
     "sigma": 1.06,
-    "ci_lower": 41.42,
-    "ci_upper": 45.66,
+    "ci_lower": 41.41,
+    "ci_upper": 45.65,
     "games_played": 18,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "hy3",
@@ -2650,14 +2679,14 @@
     ],
     "input_price": 35000.0,
     "output_price": null,
-    "rank": 92,
-    "conservative": 40.3,
-    "mu": 43.09,
+    "rank": 93,
+    "conservative": 40.28,
+    "mu": 43.07,
     "sigma": 0.93,
-    "ci_lower": 41.23,
-    "ci_upper": 44.95,
+    "ci_lower": 41.21,
+    "ci_upper": 44.93,
     "games_played": 29,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "muse-glimmer-1.5-30b",
@@ -2674,12 +2703,12 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 93,
-    "conservative": 40.25,
-    "mu": 44.04,
+    "rank": 94,
+    "conservative": 40.2,
+    "mu": 43.99,
     "sigma": 1.26,
-    "ci_lower": 41.51,
-    "ci_upper": 46.56,
+    "ci_lower": 41.47,
+    "ci_upper": 46.52,
     "games_played": 13,
     "rank_delta_14d": null
   },
@@ -2703,14 +2732,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 94,
+    "rank": 95,
     "conservative": 40.07,
     "mu": 42.25,
     "sigma": 0.73,
     "ci_lower": 40.79,
     "ci_upper": 43.7,
     "games_played": 60,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "seed-2.1-turbo",
@@ -2727,70 +2756,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 95,
-    "conservative": 39.99,
-    "mu": 42.27,
-    "sigma": 0.76,
-    "ci_lower": 40.75,
-    "ci_upper": 43.78,
-    "games_played": 69,
-    "rank_delta_14d": -12
-  },
-  {
-    "model_id": "solar-mini-4-5",
-    "name": "Solar Mini 4.5",
-    "model_type": "llm",
-    "organization": "Upstage",
-    "organization_id": "upstage",
-    "announcement_date": "2026-12-03",
-    "release_date": "2026-12-03",
-    "multimodal": false,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 10000.0,
-    "output_price": null,
     "rank": 96,
-    "conservative": 39.89,
-    "mu": 45.35,
-    "sigma": 1.82,
-    "ci_lower": 41.71,
-    "ci_upper": 48.99,
-    "games_played": 6,
-    "rank_delta_14d": -14
-  },
-  {
-    "model_id": "subq-savant-1.5",
-    "name": "SubQ Savant 1.5",
-    "model_type": "llm",
-    "organization": "Subquadratic",
-    "organization_id": "subquadratic",
-    "announcement_date": "2026-12-21",
-    "release_date": "2026-12-21",
-    "multimodal": false,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 10000.0,
-    "output_price": null,
-    "rank": 98,
-    "conservative": 39.86,
-    "mu": 47.31,
-    "sigma": 2.48,
-    "ci_lower": 42.34,
-    "ci_upper": 52.27,
-    "games_played": 4,
-    "rank_delta_14d": null
+    "conservative": 39.97,
+    "mu": 42.24,
+    "sigma": 0.76,
+    "ci_lower": 40.73,
+    "ci_upper": 43.76,
+    "games_played": 69,
+    "rank_delta_14d": -13
   },
   {
     "model_id": "muse-spark",
@@ -2817,6 +2790,62 @@
     "rank_delta_14d": -11
   },
   {
+    "model_id": "solar-mini-4-5",
+    "name": "Solar Mini 4.5",
+    "model_type": "llm",
+    "organization": "Upstage",
+    "organization_id": "upstage",
+    "announcement_date": "2026-12-03",
+    "release_date": "2026-12-03",
+    "multimodal": false,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 10000.0,
+    "output_price": null,
+    "rank": 98,
+    "conservative": 39.85,
+    "mu": 45.31,
+    "sigma": 1.82,
+    "ci_lower": 41.67,
+    "ci_upper": 48.94,
+    "games_played": 6,
+    "rank_delta_14d": -16
+  },
+  {
+    "model_id": "subq-savant-1.5",
+    "name": "SubQ Savant 1.5",
+    "model_type": "llm",
+    "organization": "Subquadratic",
+    "organization_id": "subquadratic",
+    "announcement_date": "2026-12-21",
+    "release_date": "2026-12-21",
+    "multimodal": false,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 10000.0,
+    "output_price": null,
+    "rank": 99,
+    "conservative": 39.82,
+    "mu": 47.27,
+    "sigma": 2.48,
+    "ci_lower": 42.3,
+    "ci_upper": 52.24,
+    "games_played": 4,
+    "rank_delta_14d": null
+  },
+  {
     "model_id": "gpt-6-luna",
     "name": "GPT-6 Luna",
     "model_type": "llm",
@@ -2836,42 +2865,14 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 99,
-    "conservative": 39.6,
-    "mu": 45.48,
-    "sigma": 1.96,
-    "ci_lower": 41.56,
-    "ci_upper": 49.39,
-    "games_played": 5,
-    "rank_delta_14d": -11
-  },
-  {
-    "model_id": "ling-3.0-flash-fin",
-    "name": "Ling 3.0 Flash Fin",
-    "model_type": "llm",
-    "organization": "InclusionAI",
-    "organization_id": "inclusionai",
-    "announcement_date": "2026-09-03",
-    "release_date": "2026-09-03",
-    "multimodal": false,
-    "license": "unknown",
-    "is_open": false,
-    "input_modalities": [
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 12000.0,
-    "output_price": null,
     "rank": 100,
-    "conservative": 39.52,
-    "mu": 45.82,
-    "sigma": 2.1,
-    "ci_lower": 41.62,
-    "ci_upper": 50.02,
-    "games_played": 6,
-    "rank_delta_14d": -15
+    "conservative": 39.59,
+    "mu": 45.46,
+    "sigma": 1.96,
+    "ci_lower": 41.55,
+    "ci_upper": 49.38,
+    "games_played": 5,
+    "rank_delta_14d": -12
   },
   {
     "model_id": "gemini-3.6-flash",
@@ -2905,6 +2906,34 @@
     "rank_delta_14d": -14
   },
   {
+    "model_id": "ling-3.0-flash-fin",
+    "name": "Ling 3.0 Flash Fin",
+    "model_type": "llm",
+    "organization": "InclusionAI",
+    "organization_id": "inclusionai",
+    "announcement_date": "2026-09-03",
+    "release_date": "2026-09-03",
+    "multimodal": false,
+    "license": "unknown",
+    "is_open": false,
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 12000.0,
+    "output_price": null,
+    "rank": 102,
+    "conservative": 39.47,
+    "mu": 45.77,
+    "sigma": 2.1,
+    "ci_lower": 41.57,
+    "ci_upper": 49.97,
+    "games_played": 6,
+    "rank_delta_14d": -17
+  },
+  {
     "model_id": "gpt-5.4",
     "name": "GPT-5.4",
     "model_type": "llm",
@@ -2924,14 +2953,14 @@
     ],
     "input_price": 2500000.0,
     "output_price": null,
-    "rank": 102,
+    "rank": 103,
     "conservative": 39.41,
-    "mu": 42.14,
+    "mu": 42.13,
     "sigma": 0.91,
     "ci_lower": 40.32,
     "ci_upper": 43.95,
     "games_played": 27,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "deepseek-v4-flash-0731",
@@ -2952,14 +2981,14 @@
     ],
     "input_price": 15000.0,
     "output_price": null,
-    "rank": 103,
-    "conservative": 39.36,
-    "mu": 44.08,
+    "rank": 104,
+    "conservative": 39.35,
+    "mu": 44.07,
     "sigma": 1.57,
     "ci_lower": 40.93,
-    "ci_upper": 47.23,
+    "ci_upper": 47.22,
     "games_played": 8,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5.2-2025-12-11",
@@ -2981,44 +3010,14 @@
     ],
     "input_price": 1750000.0,
     "output_price": null,
-    "rank": 104,
+    "rank": 105,
     "conservative": 39.32,
-    "mu": 42.25,
+    "mu": 42.24,
     "sigma": 0.98,
     "ci_lower": 40.29,
     "ci_upper": 44.2,
     "games_played": 23,
-    "rank_delta_14d": -12
-  },
-  {
-    "model_id": "glm-5.3-flashx-legal",
-    "name": "GLM-5.3-FlashX-Legal",
-    "model_type": "llm",
-    "organization": "Zhipu AI",
-    "organization_id": "zai-org",
-    "announcement_date": "2026-10-12",
-    "release_date": "2026-10-12",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text",
-      "video"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 75000.0,
-    "output_price": null,
-    "rank": 105,
-    "conservative": 39.09,
-    "mu": 52.54,
-    "sigma": 4.48,
-    "ci_lower": 43.57,
-    "ci_upper": 61.51,
-    "games_played": 1,
-    "rank_delta_14d": -8
+    "rank_delta_14d": -13
   },
   {
     "model_id": "mai-code-2",
@@ -3049,6 +3048,30 @@
     "rank_delta_14d": -12
   },
   {
+    "model_id": "grok-4-heavy",
+    "name": "Grok-4 Heavy",
+    "model_type": "llm",
+    "organization": "xAI",
+    "organization_id": "xai",
+    "announcement_date": "2025-07-09",
+    "release_date": null,
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [],
+    "output_modalities": [],
+    "input_price": null,
+    "output_price": null,
+    "rank": 107,
+    "conservative": 38.95,
+    "mu": 44.68,
+    "sigma": 1.91,
+    "ci_lower": 40.86,
+    "ci_upper": 48.49,
+    "games_played": 6,
+    "rank_delta_14d": null
+  },
+  {
     "model_id": "intellect-4",
     "name": "INTELLECT-4",
     "model_type": "llm",
@@ -3067,38 +3090,44 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 107,
-    "conservative": 38.98,
-    "mu": 44.54,
+    "rank": 108,
+    "conservative": 38.88,
+    "mu": 44.44,
     "sigma": 1.85,
-    "ci_lower": 40.83,
-    "ci_upper": 48.25,
+    "ci_lower": 40.73,
+    "ci_upper": 48.14,
     "games_played": 6,
     "rank_delta_14d": null
   },
   {
-    "model_id": "grok-4-heavy",
-    "name": "Grok-4 Heavy",
+    "model_id": "glm-5.3-flashx-legal",
+    "name": "GLM-5.3-FlashX-Legal",
     "model_type": "llm",
-    "organization": "xAI",
-    "organization_id": "xai",
-    "announcement_date": "2025-07-09",
-    "release_date": null,
+    "organization": "Zhipu AI",
+    "organization_id": "zai-org",
+    "announcement_date": "2026-10-12",
+    "release_date": "2026-10-12",
     "multimodal": true,
     "license": "proprietary",
     "is_open": false,
-    "input_modalities": [],
-    "output_modalities": [],
-    "input_price": null,
+    "input_modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 75000.0,
     "output_price": null,
-    "rank": 108,
-    "conservative": 38.95,
-    "mu": 44.68,
-    "sigma": 1.91,
-    "ci_lower": 40.86,
-    "ci_upper": 48.49,
-    "games_played": 6,
-    "rank_delta_14d": null
+    "rank": 109,
+    "conservative": 38.88,
+    "mu": 52.35,
+    "sigma": 4.49,
+    "ci_lower": 43.37,
+    "ci_upper": 61.32,
+    "games_played": 1,
+    "rank_delta_14d": -11
   },
   {
     "model_id": "minimax-m3",
@@ -3121,14 +3150,14 @@
     ],
     "input_price": 56000.0,
     "output_price": null,
-    "rank": 109,
-    "conservative": 38.86,
-    "mu": 41.8,
+    "rank": 110,
+    "conservative": 38.85,
+    "mu": 41.79,
     "sigma": 0.98,
-    "ci_lower": 39.84,
-    "ci_upper": 43.76,
+    "ci_lower": 39.83,
+    "ci_upper": 43.75,
     "games_played": 25,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "step-5",
@@ -3151,14 +3180,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 110,
-    "conservative": 38.75,
-    "mu": 43.22,
+    "rank": 111,
+    "conservative": 38.7,
+    "mu": 43.16,
     "sigma": 1.49,
-    "ci_lower": 40.24,
-    "ci_upper": 46.2,
+    "ci_lower": 40.19,
+    "ci_upper": 46.14,
     "games_played": 9,
-    "rank_delta_14d": -10
+    "rank_delta_14d": -11
   },
   {
     "model_id": "qwen4-35b-a3b",
@@ -3181,14 +3210,14 @@
     ],
     "input_price": 3000.0,
     "output_price": null,
-    "rank": 111,
-    "conservative": 38.46,
-    "mu": 43.22,
-    "sigma": 1.59,
-    "ci_lower": 40.04,
-    "ci_upper": 46.39,
+    "rank": 112,
+    "conservative": 38.39,
+    "mu": 43.15,
+    "sigma": 1.58,
+    "ci_lower": 39.98,
+    "ci_upper": 46.32,
     "games_played": 8,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -21
   },
   {
     "model_id": "hy4-flash",
@@ -3210,14 +3239,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 112,
-    "conservative": 38.42,
-    "mu": 43.05,
+    "rank": 113,
+    "conservative": 38.37,
+    "mu": 43.0,
     "sigma": 1.54,
-    "ci_lower": 39.97,
-    "ci_upper": 46.14,
+    "ci_lower": 39.91,
+    "ci_upper": 46.08,
     "games_played": 9,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "gpt-6-cyber",
@@ -3239,14 +3268,14 @@
     ],
     "input_price": 2000000.0,
     "output_price": null,
-    "rank": 113,
-    "conservative": 38.21,
-    "mu": 50.41,
-    "sigma": 4.06,
-    "ci_lower": 42.28,
-    "ci_upper": 58.53,
+    "rank": 114,
+    "conservative": 38.19,
+    "mu": 50.38,
+    "sigma": 4.07,
+    "ci_lower": 42.25,
+    "ci_upper": 58.51,
     "games_played": 1,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "inkling-2-mini",
@@ -3268,14 +3297,14 @@
     ],
     "input_price": 15000.0,
     "output_price": null,
-    "rank": 114,
-    "conservative": 37.89,
-    "mu": 40.71,
+    "rank": 115,
+    "conservative": 37.88,
+    "mu": 40.69,
     "sigma": 0.94,
-    "ci_lower": 38.83,
-    "ci_upper": 42.59,
+    "ci_lower": 38.82,
+    "ci_upper": 42.57,
     "games_played": 29,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "seed-2.0-pro",
@@ -3298,14 +3327,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 115,
+    "rank": 116,
     "conservative": 37.67,
     "mu": 42.78,
     "sigma": 1.7,
     "ci_lower": 39.37,
     "ci_upper": 46.18,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nemotron-labs-cascade-3-30b-a3b",
@@ -3322,7 +3351,7 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 116,
+    "rank": 117,
     "conservative": 37.46,
     "mu": 40.95,
     "sigma": 1.16,
@@ -3350,14 +3379,14 @@
     ],
     "input_price": 18000.0,
     "output_price": null,
-    "rank": 117,
+    "rank": 118,
     "conservative": 37.25,
     "mu": 40.38,
     "sigma": 1.04,
-    "ci_lower": 38.3,
+    "ci_lower": 38.29,
     "ci_upper": 42.47,
     "games_played": 19,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.6-plus",
@@ -3380,14 +3409,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 118,
+    "rank": 119,
     "conservative": 37.15,
     "mu": 39.24,
     "sigma": 0.7,
     "ci_lower": 37.84,
     "ci_upper": 40.63,
     "games_played": 64,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "flint-1.1",
@@ -3404,14 +3433,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 119,
+    "rank": 120,
     "conservative": 37.01,
     "mu": 42.76,
     "sigma": 1.91,
     "ci_lower": 38.93,
     "ci_upper": 46.59,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "glm-5.1",
@@ -3432,14 +3461,14 @@
     ],
     "input_price": 205000.0,
     "output_price": null,
-    "rank": 120,
+    "rank": 121,
     "conservative": 36.99,
     "mu": 40.13,
     "sigma": 1.05,
     "ci_lower": 38.03,
     "ci_upper": 42.23,
     "games_played": 18,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-3-pro-preview",
@@ -3463,14 +3492,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 121,
+    "rank": 122,
     "conservative": 36.75,
     "mu": 39.76,
     "sigma": 1.0,
-    "ci_lower": 37.76,
+    "ci_lower": 37.75,
     "ci_upper": 41.77,
     "games_played": 21,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "kimi-k2.5",
@@ -3493,14 +3522,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 122,
-    "conservative": 36.67,
+    "rank": 123,
+    "conservative": 36.68,
     "mu": 39.11,
     "sigma": 0.81,
     "ci_lower": 37.49,
     "ci_upper": 40.73,
     "games_played": 39,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "k2-horizon-375b-a23b",
@@ -3517,14 +3546,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 123,
-    "conservative": 36.63,
-    "mu": 39.92,
+    "rank": 124,
+    "conservative": 36.62,
+    "mu": 39.91,
     "sigma": 1.1,
-    "ci_lower": 37.73,
-    "ci_upper": 42.12,
+    "ci_lower": 37.72,
+    "ci_upper": 42.1,
     "games_played": 18,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "daisyrose-27b",
@@ -3546,14 +3575,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 124,
+    "rank": 125,
     "conservative": 36.6,
-    "mu": 42.38,
+    "mu": 42.37,
     "sigma": 1.92,
-    "ci_lower": 38.53,
+    "ci_lower": 38.52,
     "ci_upper": 46.22,
     "games_played": 5,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "claude-opus-4-5-20251101",
@@ -3575,14 +3604,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 125,
+    "rank": 126,
     "conservative": 36.51,
     "mu": 40.58,
     "sigma": 1.36,
     "ci_lower": 37.87,
     "ci_upper": 43.3,
     "games_played": 11,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen3.5-397b-a17b",
@@ -3605,14 +3634,14 @@
     ],
     "input_price": 220000.0,
     "output_price": null,
-    "rank": 126,
+    "rank": 127,
     "conservative": 36.5,
-    "mu": 38.89,
+    "mu": 38.88,
     "sigma": 0.8,
     "ci_lower": 37.29,
     "ci_upper": 40.48,
     "games_played": 37,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "inkling-small",
@@ -3635,14 +3664,14 @@
     ],
     "input_price": 60000.0,
     "output_price": null,
-    "rank": 127,
-    "conservative": 36.36,
-    "mu": 39.24,
+    "rank": 128,
+    "conservative": 36.35,
+    "mu": 39.23,
     "sigma": 0.96,
-    "ci_lower": 37.32,
-    "ci_upper": 41.16,
+    "ci_lower": 37.31,
+    "ci_upper": 41.15,
     "games_played": 24,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "qwen3.8-omni-flash",
@@ -3659,14 +3688,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 128,
-    "conservative": 36.35,
-    "mu": 47.65,
+    "rank": 129,
+    "conservative": 36.33,
+    "mu": 47.64,
     "sigma": 3.77,
-    "ci_lower": 40.12,
-    "ci_upper": 55.19,
+    "ci_lower": 40.1,
+    "ci_upper": 55.18,
     "games_played": 3,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "laguna-s-2.1",
@@ -3687,14 +3716,14 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 129,
-    "conservative": 36.0,
-    "mu": 41.2,
+    "rank": 130,
+    "conservative": 35.99,
+    "mu": 41.19,
     "sigma": 1.73,
     "ci_lower": 37.73,
     "ci_upper": 44.66,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kimi-k2.7-code",
@@ -3717,14 +3746,14 @@
     ],
     "input_price": 136000.0,
     "output_price": null,
-    "rank": 130,
-    "conservative": 35.88,
-    "mu": 41.06,
+    "rank": 131,
+    "conservative": 35.86,
+    "mu": 41.03,
     "sigma": 1.73,
-    "ci_lower": 37.61,
-    "ci_upper": 44.51,
+    "ci_lower": 37.58,
+    "ci_upper": 44.48,
     "games_played": 8,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "inkling",
@@ -3747,14 +3776,14 @@
     ],
     "input_price": 160000.0,
     "output_price": null,
-    "rank": 131,
+    "rank": 132,
     "conservative": 35.69,
-    "mu": 39.21,
+    "mu": 39.2,
     "sigma": 1.17,
-    "ci_lower": 36.87,
+    "ci_lower": 36.86,
     "ci_upper": 41.55,
     "games_played": 16,
-    "rank_delta_14d": -9
+    "rank_delta_14d": -10
   },
   {
     "model_id": "gemini-3.8-flash-cyber",
@@ -3771,14 +3800,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 132,
-    "conservative": 35.67,
-    "mu": 45.55,
+    "rank": 133,
+    "conservative": 35.65,
+    "mu": 45.53,
     "sigma": 3.29,
-    "ci_lower": 38.96,
-    "ci_upper": 52.14,
+    "ci_lower": 38.94,
+    "ci_upper": 52.12,
     "games_played": 2,
-    "rank_delta_14d": -24
+    "rank_delta_14d": -25
   },
   {
     "model_id": "glm-5",
@@ -3799,14 +3828,14 @@
     ],
     "input_price": 1000000.0,
     "output_price": null,
-    "rank": 133,
+    "rank": 134,
     "conservative": 35.27,
     "mu": 40.9,
     "sigma": 1.88,
     "ci_lower": 37.15,
     "ci_upper": 44.66,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mercury-3",
@@ -3827,14 +3856,14 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 134,
-    "conservative": 35.19,
+    "rank": 135,
+    "conservative": 35.18,
     "mu": 39.62,
     "sigma": 1.48,
-    "ci_lower": 36.67,
-    "ci_upper": 42.58,
+    "ci_lower": 36.66,
+    "ci_upper": 42.57,
     "games_played": 10,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "step-3.5-flash",
@@ -3856,14 +3885,14 @@
     ],
     "input_price": 20000.0,
     "output_price": null,
-    "rank": 135,
+    "rank": 136,
     "conservative": 35.18,
     "mu": 40.15,
     "sigma": 1.66,
     "ci_lower": 36.84,
     "ci_upper": 43.46,
     "games_played": 7,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "minimax-m2.5",
@@ -3885,14 +3914,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 136,
-    "conservative": 35.15,
+    "rank": 137,
+    "conservative": 35.14,
     "mu": 41.39,
     "sigma": 2.08,
     "ci_lower": 37.23,
-    "ci_upper": 45.56,
+    "ci_upper": 45.55,
     "games_played": 5,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "claude-sonnet-4-6",
@@ -3916,14 +3945,14 @@
     ],
     "input_price": 3000000.0,
     "output_price": null,
-    "rank": 137,
+    "rank": 138,
     "conservative": 34.99,
-    "mu": 37.86,
+    "mu": 37.85,
     "sigma": 0.96,
-    "ci_lower": 35.95,
-    "ci_upper": 39.78,
+    "ci_lower": 35.94,
+    "ci_upper": 39.77,
     "games_played": 22,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5.1-thinking-2025-11-12",
@@ -3945,14 +3974,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 138,
+    "rank": 139,
     "conservative": 34.95,
     "mu": 39.31,
     "sigma": 1.45,
     "ci_lower": 36.4,
     "ci_upper": 42.21,
     "games_played": 9,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-3-flash-preview",
@@ -3976,14 +4005,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 139,
+    "rank": 140,
     "conservative": 34.93,
     "mu": 37.69,
     "sigma": 0.92,
     "ci_lower": 35.85,
     "ci_upper": 39.53,
     "games_played": 25,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "gpt-5.1-instant-2025-11-12",
@@ -4005,14 +4034,14 @@
     ],
     "input_price": 1250000.0,
     "output_price": null,
-    "rank": 140,
+    "rank": 141,
     "conservative": 34.84,
     "mu": 39.2,
     "sigma": 1.45,
     "ci_lower": 36.3,
     "ci_upper": 42.1,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mai-code-2-flash",
@@ -4033,14 +4062,14 @@
     ],
     "input_price": 5000.0,
     "output_price": null,
-    "rank": 141,
+    "rank": 142,
     "conservative": 34.76,
-    "mu": 42.14,
+    "mu": 42.13,
     "sigma": 2.46,
     "ci_lower": 37.22,
     "ci_upper": 47.05,
     "games_played": 3,
-    "rank_delta_14d": -22
+    "rank_delta_14d": -23
   },
   {
     "model_id": "gpt-5.1-2025-11-13",
@@ -4062,14 +4091,14 @@
     ],
     "input_price": 1250000.0,
     "output_price": null,
-    "rank": 142,
+    "rank": 143,
     "conservative": 34.7,
     "mu": 39.06,
     "sigma": 1.45,
     "ci_lower": 36.15,
     "ci_upper": 41.96,
     "games_played": 9,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "ampersand-v0.1",
@@ -4097,7 +4126,7 @@
     "ci_lower": 38.48,
     "ci_upper": 53.64,
     "games_played": 1,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nemotron-3-ultra-550b-a55b",
@@ -4119,14 +4148,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 143,
+    "rank": 145,
     "conservative": 34.68,
-    "mu": 37.57,
+    "mu": 37.56,
     "sigma": 0.96,
     "ci_lower": 35.64,
-    "ci_upper": 39.49,
+    "ci_upper": 39.48,
     "games_played": 26,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "minimax-m2.7",
@@ -4147,14 +4176,14 @@
     ],
     "input_price": 60000.0,
     "output_price": null,
-    "rank": 145,
-    "conservative": 34.53,
-    "mu": 39.23,
+    "rank": 146,
+    "conservative": 34.51,
+    "mu": 39.2,
     "sigma": 1.57,
-    "ci_lower": 36.1,
-    "ci_upper": 42.36,
+    "ci_lower": 36.07,
+    "ci_upper": 42.33,
     "games_played": 8,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "gemini-3.5-flash-cyber",
@@ -4171,14 +4200,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 146,
+    "rank": 147,
     "conservative": 34.46,
-    "mu": 46.0,
+    "mu": 45.99,
     "sigma": 3.84,
-    "ci_lower": 38.31,
-    "ci_upper": 53.68,
+    "ci_lower": 38.3,
+    "ci_upper": 53.67,
     "games_played": 1,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gpt-5.3-codex",
@@ -4200,14 +4229,14 @@
     ],
     "input_price": 1750000.0,
     "output_price": null,
-    "rank": 147,
+    "rank": 148,
     "conservative": 34.29,
     "mu": 40.11,
     "sigma": 1.94,
     "ci_lower": 36.23,
     "ci_upper": 43.99,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "deepseek-v4-flash-0423",
@@ -4228,14 +4257,14 @@
     ],
     "input_price": 18000.0,
     "output_price": null,
-    "rank": 148,
+    "rank": 149,
     "conservative": 34.27,
     "mu": 37.41,
     "sigma": 1.05,
     "ci_lower": 35.32,
     "ci_upper": 39.51,
     "games_played": 19,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kimi-k2-thinking-0905",
@@ -4256,14 +4285,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 149,
-    "conservative": 34.06,
+    "rank": 150,
+    "conservative": 34.05,
     "mu": 37.17,
     "sigma": 1.04,
     "ci_lower": 35.09,
     "ci_upper": 39.24,
     "games_played": 20,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mimo-v2.5",
@@ -4287,14 +4316,14 @@
     ],
     "input_price": 3400.0,
     "output_price": null,
-    "rank": 150,
-    "conservative": 33.94,
-    "mu": 38.27,
+    "rank": 151,
+    "conservative": 33.95,
+    "mu": 38.28,
     "sigma": 1.44,
     "ci_lower": 35.39,
     "ci_upper": 41.16,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mimo-v2-pro",
@@ -4315,14 +4344,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 151,
+    "rank": 152,
     "conservative": 33.68,
     "mu": 38.57,
     "sigma": 1.63,
     "ci_lower": 35.31,
     "ci_upper": 41.83,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ling-3.0-flash",
@@ -4343,14 +4372,14 @@
     ],
     "input_price": 12000.0,
     "output_price": null,
-    "rank": 152,
+    "rank": 153,
     "conservative": 33.45,
     "mu": 36.62,
     "sigma": 1.06,
     "ci_lower": 34.51,
     "ci_upper": 38.74,
     "games_played": 19,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "muse-glimmer-30b",
@@ -4372,14 +4401,14 @@
     ],
     "input_price": 40000.0,
     "output_price": null,
-    "rank": 153,
+    "rank": 154,
     "conservative": 33.43,
     "mu": 36.18,
     "sigma": 0.91,
     "ci_lower": 34.35,
     "ci_upper": 38.0,
     "games_played": 26,
-    "rank_delta_14d": -12
+    "rank_delta_14d": -13
   },
   {
     "model_id": "qwen3.6-27b",
@@ -4402,14 +4431,14 @@
     ],
     "input_price": 320000.0,
     "output_price": null,
-    "rank": 154,
+    "rank": 155,
     "conservative": 33.42,
     "mu": 35.71,
     "sigma": 0.76,
     "ci_lower": 34.19,
     "ci_upper": 37.24,
     "games_played": 43,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "muse-spark-1.2",
@@ -4432,14 +4461,14 @@
     ],
     "input_price": 2000.0,
     "output_price": null,
-    "rank": 155,
+    "rank": 156,
     "conservative": 33.41,
     "mu": 41.88,
     "sigma": 2.83,
     "ci_lower": 36.23,
     "ci_upper": 47.54,
     "games_played": 2,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "longcat-flash-thinking-2601",
@@ -4460,14 +4489,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 156,
+    "rank": 157,
     "conservative": 33.39,
     "mu": 37.31,
     "sigma": 1.31,
     "ci_lower": 34.7,
     "ci_upper": 39.93,
     "games_played": 11,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "gpt-5.1-high-2025-11-12",
@@ -4489,14 +4518,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 157,
+    "rank": 158,
     "conservative": 33.22,
     "mu": 40.29,
     "sigma": 2.36,
     "ci_lower": 35.58,
     "ci_upper": 45.0,
     "games_played": 3,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nemotron-3.5-super-vl-120b-a12b",
@@ -4519,14 +4548,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 158,
-    "conservative": 33.14,
+    "rank": 159,
+    "conservative": 33.13,
     "mu": 36.22,
     "sigma": 1.03,
     "ci_lower": 34.16,
     "ci_upper": 38.28,
     "games_played": 19,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-122b-a10b",
@@ -4549,14 +4578,14 @@
     ],
     "input_price": 290000.0,
     "output_price": null,
-    "rank": 159,
+    "rank": 160,
     "conservative": 32.9,
     "mu": 34.94,
     "sigma": 0.68,
     "ci_lower": 33.58,
     "ci_upper": 36.3,
     "games_played": 81,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "solar-pro4",
@@ -4577,14 +4606,14 @@
     ],
     "input_price": 60000.0,
     "output_price": null,
-    "rank": 161,
+    "rank": 162,
     "conservative": 32.45,
     "mu": 36.71,
     "sigma": 1.42,
     "ci_lower": 33.87,
-    "ci_upper": 39.55,
+    "ci_upper": 39.54,
     "games_played": 9,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "glm-4.7",
@@ -4605,14 +4634,14 @@
     ],
     "input_price": 80000.0,
     "output_price": null,
-    "rank": 160,
+    "rank": 161,
     "conservative": 32.45,
     "mu": 36.06,
     "sigma": 1.2,
     "ci_lower": 33.66,
     "ci_upper": 38.47,
     "games_played": 13,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "seed-1.8",
@@ -4635,14 +4664,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 162,
-    "conservative": 32.25,
-    "mu": 34.57,
+    "rank": 163,
+    "conservative": 32.24,
+    "mu": 34.56,
     "sigma": 0.77,
     "ci_lower": 33.02,
     "ci_upper": 36.11,
     "games_played": 56,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.2-codex",
@@ -4664,14 +4693,14 @@
     ],
     "input_price": 1750000.0,
     "output_price": null,
-    "rank": 163,
+    "rank": 164,
     "conservative": 32.22,
     "mu": 39.28,
     "sigma": 2.35,
     "ci_lower": 34.58,
     "ci_upper": 43.99,
     "games_played": 3,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-v3.2-speciale",
@@ -4692,14 +4721,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 164,
+    "rank": 165,
     "conservative": 32.05,
     "mu": 36.58,
     "sigma": 1.51,
     "ci_lower": 33.56,
     "ci_upper": 39.59,
     "games_played": 8,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5-high-2025-08-07",
@@ -4721,14 +4750,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 165,
+    "rank": 166,
     "conservative": 32.05,
     "mu": 40.47,
     "sigma": 2.81,
     "ci_lower": 34.86,
     "ci_upper": 46.08,
     "games_played": 2,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "ernie-5.0",
@@ -4745,14 +4774,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 166,
+    "rank": 167,
     "conservative": 32.04,
     "mu": 37.62,
     "sigma": 1.86,
     "ci_lower": 33.9,
     "ci_upper": 41.34,
     "games_played": 5,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "grok-4",
@@ -4774,14 +4803,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 167,
+    "rank": 168,
     "conservative": 32.01,
-    "mu": 37.14,
+    "mu": 37.13,
     "sigma": 1.71,
     "ci_lower": 33.72,
     "ci_upper": 40.55,
     "games_played": 7,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gpt-5-2025-08-07",
@@ -4803,14 +4832,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 168,
+    "rank": 169,
     "conservative": 31.82,
     "mu": 34.54,
     "sigma": 0.91,
     "ci_lower": 32.72,
     "ci_upper": 36.35,
     "games_played": 30,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-27b",
@@ -4833,14 +4862,14 @@
     ],
     "input_price": 260000.0,
     "output_price": null,
-    "rank": 169,
+    "rank": 170,
     "conservative": 31.75,
     "mu": 33.76,
     "sigma": 0.67,
     "ci_lower": 32.42,
     "ci_upper": 35.11,
     "games_played": 82,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mai-thinking-1",
@@ -4857,14 +4886,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 170,
+    "rank": 171,
     "conservative": 31.46,
     "mu": 34.78,
     "sigma": 1.11,
     "ci_lower": 32.57,
     "ci_upper": 36.99,
     "games_played": 18,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -14
   },
   {
     "model_id": "deepseek-v3.2",
@@ -4885,14 +4914,14 @@
     ],
     "input_price": 130000.0,
     "output_price": null,
-    "rank": 171,
+    "rank": 172,
     "conservative": 31.42,
     "mu": 34.7,
     "sigma": 1.1,
     "ci_lower": 32.51,
     "ci_upper": 36.9,
     "games_played": 16,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-4-31b-it",
@@ -4916,14 +4945,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 172,
+    "rank": 173,
     "conservative": 31.31,
     "mu": 34.81,
     "sigma": 1.17,
     "ci_lower": 32.47,
     "ci_upper": 37.14,
     "games_played": 15,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "solar-mini4",
@@ -4944,14 +4973,14 @@
     ],
     "input_price": 10000.0,
     "output_price": null,
-    "rank": 173,
-    "conservative": 30.82,
-    "mu": 37.46,
+    "rank": 174,
+    "conservative": 30.81,
+    "mu": 37.44,
     "sigma": 2.21,
-    "ci_lower": 33.04,
-    "ci_upper": 41.88,
+    "ci_lower": 33.02,
+    "ci_upper": 41.86,
     "games_played": 6,
-    "rank_delta_14d": -5
+    "rank_delta_14d": -6
   },
   {
     "model_id": "deepseek-reasoner",
@@ -4972,14 +5001,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 174,
+    "rank": 175,
     "conservative": 30.8,
     "mu": 34.25,
     "sigma": 1.15,
     "ci_lower": 31.95,
     "ci_upper": 36.55,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-max-thinking",
@@ -5000,14 +5029,14 @@
     ],
     "input_price": 240000.0,
     "output_price": null,
-    "rank": 175,
+    "rank": 176,
     "conservative": 30.75,
     "mu": 33.3,
     "sigma": 0.85,
     "ci_lower": 31.6,
     "ci_upper": 35.0,
     "games_played": 33,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-sonnet-4-5-20250929",
@@ -5031,14 +5060,14 @@
     ],
     "input_price": 3000000.0,
     "output_price": null,
-    "rank": 176,
+    "rank": 177,
     "conservative": 30.53,
     "mu": 35.31,
     "sigma": 1.59,
     "ci_lower": 32.13,
     "ci_upper": 38.49,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.6-35b-a3b",
@@ -5061,14 +5090,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 177,
+    "rank": 178,
     "conservative": 30.37,
     "mu": 32.58,
     "sigma": 0.74,
     "ci_lower": 31.11,
     "ci_upper": 34.05,
     "games_played": 49,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.5-instant",
@@ -5090,14 +5119,14 @@
     ],
     "input_price": 5000000.0,
     "output_price": null,
-    "rank": 178,
+    "rank": 179,
     "conservative": 30.27,
-    "mu": 34.98,
+    "mu": 34.97,
     "sigma": 1.57,
     "ci_lower": 31.84,
     "ci_upper": 38.11,
     "games_played": 9,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "particle-1",
@@ -5119,14 +5148,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 179,
-    "conservative": 30.21,
-    "mu": 37.33,
+    "rank": 180,
+    "conservative": 30.2,
+    "mu": 37.32,
     "sigma": 2.37,
     "ci_lower": 32.58,
     "ci_upper": 42.07,
     "games_played": 3,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "seed-2.0-lite",
@@ -5143,14 +5172,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 180,
+    "rank": 181,
     "conservative": 30.13,
     "mu": 35.71,
     "sigma": 1.86,
     "ci_lower": 31.99,
     "ci_upper": 39.43,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "minimax-m2.1",
@@ -5171,14 +5200,14 @@
     ],
     "input_price": 300000.0,
     "output_price": null,
-    "rank": 181,
+    "rank": 182,
     "conservative": 29.91,
     "mu": 33.29,
     "sigma": 1.12,
     "ci_lower": 31.04,
     "ci_upper": 35.54,
     "games_played": 15,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-4-fast",
@@ -5200,14 +5229,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 182,
+    "rank": 183,
     "conservative": 29.81,
     "mu": 34.59,
     "sigma": 1.59,
     "ci_lower": 31.4,
     "ci_upper": 37.78,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-3-mini",
@@ -5229,14 +5258,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 183,
+    "rank": 184,
     "conservative": 29.75,
     "mu": 36.24,
     "sigma": 2.16,
     "ci_lower": 31.91,
     "ci_upper": 40.57,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.1-medium-2025-11-12",
@@ -5258,14 +5287,14 @@
     ],
     "input_price": 1250000.0,
     "output_price": null,
-    "rank": 184,
+    "rank": 185,
     "conservative": 29.55,
     "mu": 40.87,
     "sigma": 3.77,
     "ci_lower": 33.32,
     "ci_upper": 48.42,
     "games_played": 1,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "k2-horizon-32b",
@@ -5282,43 +5311,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 185,
+    "rank": 186,
     "conservative": 29.38,
     "mu": 33.79,
     "sigma": 1.47,
     "ci_lower": 30.85,
     "ci_upper": 36.73,
     "games_played": 9,
-    "rank_delta_14d": -11
-  },
-  {
-    "model_id": "gpt-rosalind-research",
-    "name": "GPT-Rosalind",
-    "model_type": "llm",
-    "organization": "OpenAI",
-    "organization_id": "openai",
-    "announcement_date": "2026-04-16",
-    "release_date": "2026-09-11",
-    "multimodal": true,
-    "license": "proprietary",
-    "is_open": false,
-    "input_modalities": [
-      "image",
-      "text"
-    ],
-    "output_modalities": [
-      "text"
-    ],
-    "input_price": 500000.0,
-    "output_price": null,
-    "rank": 186,
-    "conservative": 29.26,
-    "mu": 39.71,
-    "sigma": 3.48,
-    "ci_lower": 32.74,
-    "ci_upper": 46.67,
-    "games_played": 4,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -12
   },
   {
     "model_id": "o3-2025-04-16",
@@ -5350,6 +5350,35 @@
     "rank_delta_14d": -17
   },
   {
+    "model_id": "gpt-rosalind-research",
+    "name": "GPT-Rosalind",
+    "model_type": "llm",
+    "organization": "OpenAI",
+    "organization_id": "openai",
+    "announcement_date": "2026-04-16",
+    "release_date": "2026-09-11",
+    "multimodal": true,
+    "license": "proprietary",
+    "is_open": false,
+    "input_modalities": [
+      "image",
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "input_price": 500000.0,
+    "output_price": null,
+    "rank": 188,
+    "conservative": 29.23,
+    "mu": 39.68,
+    "sigma": 3.48,
+    "ci_lower": 32.72,
+    "ci_upper": 46.65,
+    "games_played": 4,
+    "rank_delta_14d": -17
+  },
+  {
     "model_id": "nova-2-pro",
     "name": "Nova 2 Pro",
     "model_type": "llm",
@@ -5364,14 +5393,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 188,
+    "rank": 189,
     "conservative": 29.08,
     "mu": 32.39,
     "sigma": 1.1,
     "ci_lower": 30.19,
     "ci_upper": 34.6,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "k2-horizon-mova-36b-a4b",
@@ -5388,14 +5417,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 189,
-    "conservative": 29.07,
-    "mu": 33.52,
+    "rank": 190,
+    "conservative": 29.06,
+    "mu": 33.51,
     "sigma": 1.48,
-    "ci_lower": 30.55,
-    "ci_upper": 36.49,
+    "ci_lower": 30.54,
+    "ci_upper": 36.48,
     "games_played": 9,
-    "rank_delta_14d": -11
+    "rank_delta_14d": -12
   },
   {
     "model_id": "gemini-3.1-flash-lite-preview",
@@ -5419,14 +5448,14 @@
     ],
     "input_price": 250000.0,
     "output_price": null,
-    "rank": 190,
+    "rank": 191,
     "conservative": 28.98,
     "mu": 32.51,
     "sigma": 1.18,
-    "ci_lower": 30.16,
+    "ci_lower": 30.15,
     "ci_upper": 34.86,
     "games_played": 14,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mimo-v2-flash",
@@ -5447,14 +5476,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 191,
+    "rank": 192,
     "conservative": 28.91,
     "mu": 32.34,
     "sigma": 1.14,
     "ci_lower": 30.05,
     "ci_upper": 34.63,
     "games_played": 15,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-3",
@@ -5476,14 +5505,14 @@
     ],
     "input_price": 3000000.0,
     "output_price": null,
-    "rank": 192,
+    "rank": 193,
     "conservative": 28.79,
     "mu": 34.42,
     "sigma": 1.88,
     "ci_lower": 30.67,
     "ci_upper": 38.18,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-35b-a3b",
@@ -5506,14 +5535,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 193,
+    "rank": 194,
     "conservative": 28.73,
     "mu": 30.79,
     "sigma": 0.69,
     "ci_lower": 29.42,
     "ci_upper": 32.16,
     "games_played": 81,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-opus-4-1-20250805",
@@ -5535,14 +5564,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 194,
+    "rank": 195,
     "conservative": 28.38,
     "mu": 33.09,
     "sigma": 1.57,
     "ci_lower": 29.95,
     "ci_upper": 36.23,
     "games_played": 8,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gemini-2.5-pro-preview-06-05",
@@ -5564,14 +5593,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 195,
+    "rank": 196,
     "conservative": 28.24,
     "mu": 32.02,
     "sigma": 1.26,
     "ci_lower": 29.5,
     "ci_upper": 34.53,
     "games_played": 13,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "glm-5v-turbo",
@@ -5594,14 +5623,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 196,
-    "conservative": 28.19,
-    "mu": 33.25,
+    "rank": 197,
+    "conservative": 28.2,
+    "mu": 33.27,
     "sigma": 1.69,
-    "ci_lower": 29.88,
-    "ci_upper": 36.63,
+    "ci_lower": 29.89,
+    "ci_upper": 36.64,
     "games_played": 9,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.1-codex",
@@ -5623,14 +5652,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 197,
+    "rank": 198,
     "conservative": 28.0,
     "mu": 36.34,
     "sigma": 2.78,
     "ci_lower": 30.78,
     "ci_upper": 41.9,
     "games_played": 3,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.4-mini",
@@ -5652,14 +5681,14 @@
     ],
     "input_price": 750000.0,
     "output_price": null,
-    "rank": 198,
+    "rank": 199,
     "conservative": 27.9,
     "mu": 31.08,
     "sigma": 1.06,
     "ci_lower": 28.96,
     "ci_upper": 33.2,
     "games_played": 18,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gemma-4-26b-a4b-it",
@@ -5681,14 +5710,14 @@
     ],
     "input_price": 70000.0,
     "output_price": null,
-    "rank": 199,
+    "rank": 200,
     "conservative": 27.86,
     "mu": 31.69,
     "sigma": 1.28,
     "ci_lower": 29.13,
     "ci_upper": 34.24,
     "games_played": 12,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5-medium-2025-08-07",
@@ -5710,14 +5739,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 200,
+    "rank": 201,
     "conservative": 27.8,
     "mu": 36.21,
     "sigma": 2.8,
     "ci_lower": 30.61,
     "ci_upper": 41.82,
     "games_played": 2,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.1-codex-high",
@@ -5739,14 +5768,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 201,
+    "rank": 202,
     "conservative": 27.74,
     "mu": 39.04,
     "sigma": 3.77,
     "ci_lower": 31.5,
     "ci_upper": 46.57,
     "games_played": 1,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-5.3-chat-latest",
@@ -5768,14 +5797,14 @@
     ],
     "input_price": 1750000.0,
     "output_price": null,
-    "rank": 202,
-    "conservative": 27.71,
-    "mu": 37.05,
-    "sigma": 3.12,
-    "ci_lower": 30.82,
-    "ci_upper": 43.28,
+    "rank": 203,
+    "conservative": 27.7,
+    "mu": 37.04,
+    "sigma": 3.11,
+    "ci_lower": 30.81,
+    "ci_upper": 43.27,
     "games_played": 2,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "nemotron-3.5-bolt-74b-a9b-24gb",
@@ -5792,14 +5821,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 203,
+    "rank": 204,
     "conservative": 27.53,
     "mu": 31.7,
     "sigma": 1.39,
     "ci_lower": 28.92,
     "ci_upper": 34.49,
     "games_played": 10,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "step-3.7-flash",
@@ -5822,14 +5851,14 @@
     ],
     "input_price": 40000.0,
     "output_price": null,
-    "rank": 204,
-    "conservative": 27.5,
+    "rank": 205,
+    "conservative": 27.49,
     "mu": 34.44,
     "sigma": 2.31,
     "ci_lower": 29.81,
     "ci_upper": 39.07,
     "games_played": 4,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gemini-3.5-flash-lite",
@@ -5853,14 +5882,14 @@
     ],
     "input_price": 300000.0,
     "output_price": null,
-    "rank": 205,
+    "rank": 206,
     "conservative": 27.45,
     "mu": 33.11,
     "sigma": 1.89,
     "ci_lower": 29.34,
     "ci_upper": 36.89,
     "games_played": 5,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "glm-4.6",
@@ -5883,14 +5912,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 206,
+    "rank": 207,
     "conservative": 27.32,
     "mu": 32.06,
     "sigma": 1.58,
     "ci_lower": 28.9,
     "ci_upper": 35.21,
     "games_played": 7,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "mai-code-1-flash",
@@ -5907,14 +5936,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 207,
+    "rank": 208,
     "conservative": 27.15,
     "mu": 31.19,
     "sigma": 1.34,
     "ci_lower": 28.5,
     "ci_upper": 33.88,
     "games_played": 11,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "nemotron-labs-dory-2.0-4b",
@@ -5931,7 +5960,7 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 208,
+    "rank": 209,
     "conservative": 27.11,
     "mu": 30.74,
     "sigma": 1.21,
@@ -5959,14 +5988,14 @@
     ],
     "input_price": 37000.0,
     "output_price": null,
-    "rank": 209,
-    "conservative": 27.04,
-    "mu": 31.88,
+    "rank": 210,
+    "conservative": 27.03,
+    "mu": 31.87,
     "sigma": 1.61,
     "ci_lower": 28.65,
-    "ci_upper": 35.11,
+    "ci_upper": 35.1,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "longcat-flash-thinking",
@@ -5987,14 +6016,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 210,
+    "rank": 211,
     "conservative": 27.01,
     "mu": 30.6,
     "sigma": 1.2,
     "ci_lower": 28.2,
     "ci_upper": 32.99,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "seed-2.0-mini",
@@ -6017,14 +6046,14 @@
     ],
     "input_price": 20000.0,
     "output_price": null,
-    "rank": 211,
+    "rank": 212,
     "conservative": 26.59,
     "mu": 29.03,
     "sigma": 0.81,
-    "ci_lower": 27.41,
+    "ci_lower": 27.4,
     "ci_upper": 30.65,
     "games_played": 79,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-v3.2-exp",
@@ -6045,14 +6074,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 212,
+    "rank": 213,
     "conservative": 26.54,
     "mu": 30.04,
     "sigma": 1.17,
     "ci_lower": 27.71,
     "ci_upper": 32.38,
     "games_played": 14,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "glm-4.5",
@@ -6073,14 +6102,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 213,
+    "rank": 214,
     "conservative": 26.33,
     "mu": 29.88,
     "sigma": 1.18,
     "ci_lower": 27.51,
     "ci_upper": 32.25,
     "games_played": 14,
-    "rank_delta_14d": -13
+    "rank_delta_14d": -14
   },
   {
     "model_id": "qwen3-235b-a22b-thinking-2507",
@@ -6101,14 +6130,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 214,
+    "rank": 215,
     "conservative": 26.27,
     "mu": 29.08,
     "sigma": 0.94,
     "ci_lower": 27.2,
     "ci_upper": 30.95,
     "games_played": 24,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "claude-opus-4-20250514",
@@ -6130,14 +6159,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 215,
+    "rank": 216,
     "conservative": 26.22,
     "mu": 30.64,
     "sigma": 1.48,
     "ci_lower": 27.69,
     "ci_upper": 33.59,
     "games_played": 9,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-2.5-pro",
@@ -6160,14 +6189,14 @@
     ],
     "input_price": 1250000.0,
     "output_price": null,
-    "rank": 216,
+    "rank": 217,
     "conservative": 26.18,
     "mu": 29.91,
     "sigma": 1.24,
     "ci_lower": 27.42,
     "ci_upper": 32.4,
     "games_played": 15,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-oss-20b-high",
@@ -6188,14 +6217,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 217,
+    "rank": 218,
     "conservative": 26.01,
     "mu": 34.44,
     "sigma": 2.81,
     "ci_lower": 28.82,
     "ci_upper": 40.07,
     "games_played": 2,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5-mini-2025-08-07",
@@ -6217,14 +6246,14 @@
     ],
     "input_price": 250000.0,
     "output_price": null,
-    "rank": 218,
-    "conservative": 25.78,
+    "rank": 219,
+    "conservative": 25.77,
     "mu": 31.45,
     "sigma": 1.89,
     "ci_lower": 27.67,
     "ci_upper": 35.24,
     "games_played": 5,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "o4-mini",
@@ -6246,14 +6275,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 219,
+    "rank": 220,
     "conservative": 25.73,
     "mu": 29.25,
     "sigma": 1.17,
     "ci_lower": 26.9,
     "ci_upper": 31.59,
     "games_played": 14,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mai-code-1.1-flash",
@@ -6275,14 +6304,14 @@
     ],
     "input_price": 20000.0,
     "output_price": null,
-    "rank": 220,
+    "rank": 221,
     "conservative": 25.56,
     "mu": 34.01,
     "sigma": 2.82,
     "ci_lower": 28.38,
     "ci_upper": 39.65,
     "games_played": 2,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "minimax-m2",
@@ -6303,14 +6332,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 221,
+    "rank": 222,
     "conservative": 25.53,
     "mu": 28.98,
     "sigma": 1.15,
     "ci_lower": 26.68,
     "ci_upper": 31.29,
     "games_played": 15,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gpt-5-codex-2025-09-15",
@@ -6327,14 +6356,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 222,
+    "rank": 223,
     "conservative": 25.37,
     "mu": 36.64,
     "sigma": 3.76,
     "ci_lower": 29.12,
     "ci_upper": 44.15,
     "games_played": 1,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mimo-v2-omni",
@@ -6358,14 +6387,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 223,
+    "rank": 224,
     "conservative": 25.25,
     "mu": 32.68,
     "sigma": 2.48,
     "ci_lower": 27.73,
     "ci_upper": 37.64,
     "games_played": 3,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nemotron-3-super-120b-a12b",
@@ -6386,14 +6415,14 @@
     ],
     "input_price": 85000.0,
     "output_price": null,
-    "rank": 224,
+    "rank": 225,
     "conservative": 24.96,
     "mu": 27.8,
     "sigma": 0.95,
     "ci_lower": 25.9,
     "ci_upper": 29.69,
     "games_played": 23,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-vl-235b-a22b-thinking",
@@ -6416,14 +6445,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 225,
+    "rank": 226,
     "conservative": 24.91,
     "mu": 27.08,
     "sigma": 0.72,
     "ci_lower": 25.63,
     "ci_upper": 28.53,
     "games_played": 58,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "k2-horizon-7b",
@@ -6440,14 +6469,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 226,
+    "rank": 227,
     "conservative": 24.64,
     "mu": 29.27,
     "sigma": 1.54,
     "ci_lower": 26.18,
     "ci_upper": 32.35,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-4.1-thinking-2025-11-17",
@@ -6469,14 +6498,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 227,
-    "conservative": 24.63,
-    "mu": 33.89,
+    "rank": 228,
+    "conservative": 24.62,
+    "mu": 33.88,
     "sigma": 3.08,
-    "ci_lower": 27.72,
-    "ci_upper": 40.06,
+    "ci_lower": 27.71,
+    "ci_upper": 40.05,
     "games_played": 4,
-    "rank_delta_14d": 65
+    "rank_delta_14d": 64
   },
   {
     "model_id": "mistral-medium-3-5",
@@ -6498,14 +6527,14 @@
     ],
     "input_price": 1500000.0,
     "output_price": null,
-    "rank": 228,
+    "rank": 229,
     "conservative": 24.51,
     "mu": 29.18,
     "sigma": 1.56,
     "ci_lower": 26.07,
     "ci_upper": 32.3,
     "games_played": 8,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "k-exaone-236b-a23b",
@@ -6526,14 +6555,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 229,
+    "rank": 230,
     "conservative": 24.48,
     "mu": 29.66,
     "sigma": 1.73,
     "ci_lower": 26.21,
     "ci_upper": 33.12,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "lfm3-1.7b",
@@ -6550,12 +6579,12 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 230,
+    "rank": 231,
     "conservative": 24.43,
     "mu": 27.66,
     "sigma": 1.08,
     "ci_lower": 25.51,
-    "ci_upper": 29.82,
+    "ci_upper": 29.81,
     "games_played": 19,
     "rank_delta_14d": -17
   },
@@ -6579,14 +6608,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 231,
-    "conservative": 24.43,
-    "mu": 32.87,
+    "rank": 232,
+    "conservative": 24.42,
+    "mu": 32.86,
     "sigma": 2.81,
-    "ci_lower": 27.24,
-    "ci_upper": 38.49,
+    "ci_lower": 27.23,
+    "ci_upper": 38.48,
     "games_played": 3,
-    "rank_delta_14d": 36
+    "rank_delta_14d": 34
   },
   {
     "model_id": "exaone-4.5-33b",
@@ -6603,14 +6632,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 232,
+    "rank": 233,
     "conservative": 24.21,
     "mu": 27.59,
     "sigma": 1.13,
     "ci_lower": 25.34,
     "ci_upper": 29.85,
     "games_played": 15,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "gpt-5.4-nano",
@@ -6632,14 +6661,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 233,
+    "rank": 234,
     "conservative": 24.06,
     "mu": 27.21,
     "sigma": 1.05,
     "ci_lower": 25.11,
-    "ci_upper": 29.32,
+    "ci_upper": 29.31,
     "games_played": 19,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "step3-vl-10b",
@@ -6656,14 +6685,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 234,
+    "rank": 235,
     "conservative": 24.0,
     "mu": 29.72,
     "sigma": 1.91,
     "ci_lower": 25.91,
     "ci_upper": 33.53,
     "games_played": 6,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "nova-2-omni",
@@ -6680,14 +6709,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 235,
+    "rank": 236,
     "conservative": 23.93,
     "mu": 27.59,
     "sigma": 1.22,
     "ci_lower": 25.15,
     "ci_upper": 30.04,
     "games_played": 16,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "sarvam-105b",
@@ -6704,14 +6733,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 236,
+    "rank": 237,
     "conservative": 23.78,
     "mu": 27.27,
     "sigma": 1.17,
     "ci_lower": 24.94,
     "ci_upper": 29.61,
     "games_played": 14,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "gpt-oss-120b-high",
@@ -6732,14 +6761,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 237,
+    "rank": 238,
     "conservative": 23.76,
     "mu": 28.56,
     "sigma": 1.6,
     "ci_lower": 25.36,
     "ci_upper": 31.77,
     "games_played": 7,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "chatgpt-4o-latest",
@@ -6761,14 +6790,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 238,
+    "rank": 239,
     "conservative": 23.72,
     "mu": 34.99,
     "sigma": 3.76,
     "ci_lower": 27.48,
     "ci_upper": 42.51,
     "games_played": 1,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mimo-v2.5-pro",
@@ -6790,14 +6819,14 @@
     ],
     "input_price": 4300.0,
     "output_price": null,
-    "rank": 239,
+    "rank": 240,
     "conservative": 23.71,
     "mu": 26.62,
     "sigma": 0.97,
     "ci_lower": 24.68,
     "ci_upper": 28.56,
     "games_played": 28,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "nova-2-lite",
@@ -6820,14 +6849,14 @@
     ],
     "input_price": 300000.0,
     "output_price": null,
-    "rank": 240,
+    "rank": 241,
     "conservative": 23.47,
     "mu": 26.73,
     "sigma": 1.09,
     "ci_lower": 24.56,
     "ci_upper": 28.9,
     "games_played": 18,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "claude-haiku-4-5-20251001",
@@ -6849,14 +6878,14 @@
     ],
     "input_price": 1000000.0,
     "output_price": null,
-    "rank": 241,
+    "rank": 242,
     "conservative": 23.41,
     "mu": 26.9,
     "sigma": 1.16,
     "ci_lower": 24.58,
     "ci_upper": 29.23,
     "games_played": 16,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-vl-235b-a22b-instruct",
@@ -6879,14 +6908,14 @@
     ],
     "input_price": 110000.0,
     "output_price": null,
-    "rank": 242,
+    "rank": 243,
     "conservative": 22.98,
     "mu": 25.19,
     "sigma": 0.74,
     "ci_lower": 23.71,
     "ci_upper": 26.66,
     "games_played": 50,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "glm-4.5-air",
@@ -6903,14 +6932,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 243,
+    "rank": 244,
     "conservative": 22.96,
     "mu": 26.48,
     "sigma": 1.17,
     "ci_lower": 24.14,
     "ci_upper": 28.83,
     "games_played": 14,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "laguna-xs-2.1",
@@ -6931,14 +6960,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 244,
+    "rank": 245,
     "conservative": 22.95,
     "mu": 29.22,
     "sigma": 2.09,
     "ci_lower": 25.04,
     "ci_upper": 33.4,
     "games_played": 4,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "qwen3.5-9b",
@@ -6961,14 +6990,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 245,
+    "rank": 246,
     "conservative": 22.77,
     "mu": 25.59,
     "sigma": 0.94,
     "ci_lower": 23.71,
     "ci_upper": 27.47,
     "games_played": 25,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "claude-sonnet-4-20250514",
@@ -6990,14 +7019,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 246,
+    "rank": 247,
     "conservative": 22.73,
     "mu": 27.23,
     "sigma": 1.5,
     "ci_lower": 24.23,
     "ci_upper": 30.23,
     "games_played": 8,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "deepseek-r1-0528",
@@ -7018,14 +7047,14 @@
     ],
     "input_price": 350000.0,
     "output_price": null,
-    "rank": 247,
+    "rank": 248,
     "conservative": 22.5,
     "mu": 25.86,
     "sigma": 1.12,
     "ci_lower": 23.62,
     "ci_upper": 28.09,
     "games_played": 16,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-235b-a22b-instruct-2507",
@@ -7046,14 +7075,14 @@
     ],
     "input_price": 90000.0,
     "output_price": null,
-    "rank": 248,
+    "rank": 249,
     "conservative": 22.49,
     "mu": 25.28,
     "sigma": 0.93,
     "ci_lower": 23.42,
-    "ci_upper": 27.15,
+    "ci_upper": 27.14,
     "games_played": 25,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "command-a-plus-05-2026",
@@ -7070,14 +7099,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 249,
+    "rank": 250,
     "conservative": 22.45,
     "mu": 26.55,
     "sigma": 1.37,
     "ci_lower": 23.82,
     "ci_upper": 29.29,
     "games_played": 10,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "claude-3-7-sonnet-20250219",
@@ -7099,14 +7128,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 250,
+    "rank": 251,
     "conservative": 22.35,
     "mu": 26.23,
     "sigma": 1.29,
     "ci_lower": 23.64,
     "ci_upper": 28.82,
     "games_played": 11,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-next-80b-a3b-thinking",
@@ -7127,14 +7156,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 251,
+    "rank": 252,
     "conservative": 22.14,
     "mu": 25.02,
     "sigma": 0.96,
     "ci_lower": 23.1,
     "ci_upper": 26.93,
     "games_played": 22,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mercury-2",
@@ -7155,14 +7184,14 @@
     ],
     "input_price": 250000.0,
     "output_price": null,
-    "rank": 252,
+    "rank": 253,
     "conservative": 22.1,
     "mu": 27.24,
     "sigma": 1.71,
     "ci_lower": 23.81,
     "ci_upper": 30.67,
     "games_played": 6,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "qwen3-vl-32b-thinking",
@@ -7179,14 +7208,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 253,
+    "rank": 254,
     "conservative": 21.99,
     "mu": 24.21,
     "sigma": 0.74,
     "ci_lower": 22.73,
     "ci_upper": 25.69,
     "games_played": 47,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "granite-4.2-30b",
@@ -7207,14 +7236,14 @@
     ],
     "input_price": 40000.0,
     "output_price": null,
-    "rank": 254,
+    "rank": 255,
     "conservative": 21.97,
     "mu": 25.22,
     "sigma": 1.08,
     "ci_lower": 23.05,
     "ci_upper": 27.38,
     "games_played": 18,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "grok-4.20-beta-0309-reasoning",
@@ -7236,14 +7265,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 255,
+    "rank": 256,
     "conservative": 21.82,
     "mu": 30.64,
     "sigma": 2.94,
     "ci_lower": 24.76,
     "ci_upper": 36.52,
     "games_played": 2,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "glm-4.7-flash",
@@ -7264,14 +7293,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 256,
+    "rank": 257,
     "conservative": 21.54,
     "mu": 26.74,
     "sigma": 1.73,
     "ci_lower": 23.27,
     "ci_upper": 30.2,
     "games_played": 6,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "nemotron-labs-dory-1.0-4b",
@@ -7288,14 +7317,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 257,
+    "rank": 258,
     "conservative": 20.88,
     "mu": 25.16,
     "sigma": 1.43,
     "ci_lower": 22.3,
     "ci_upper": 28.01,
     "games_played": 10,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "north-mini-code-1.0",
@@ -7312,14 +7341,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 258,
+    "rank": 259,
     "conservative": 20.5,
     "mu": 26.21,
     "sigma": 1.9,
     "ci_lower": 22.4,
     "ci_upper": 30.01,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-4.3",
@@ -7340,14 +7369,14 @@
     ],
     "input_price": 1250000.0,
     "output_price": null,
-    "rank": 259,
+    "rank": 260,
     "conservative": 20.48,
     "mu": 32.07,
     "sigma": 3.86,
     "ci_lower": 24.34,
     "ci_upper": 39.8,
     "games_played": 1,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "deepseek-v3.1",
@@ -7368,14 +7397,14 @@
     ],
     "input_price": 130000.0,
     "output_price": null,
-    "rank": 260,
+    "rank": 261,
     "conservative": 20.47,
     "mu": 23.75,
     "sigma": 1.09,
     "ci_lower": 21.56,
     "ci_upper": 25.94,
     "games_played": 16,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "kimi-k2-0905",
@@ -7396,14 +7425,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 261,
+    "rank": 262,
     "conservative": 20.46,
     "mu": 25.65,
     "sigma": 1.73,
     "ci_lower": 22.19,
     "ci_upper": 29.11,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "u2",
@@ -7425,14 +7454,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 262,
+    "rank": 263,
     "conservative": 20.38,
     "mu": 24.38,
     "sigma": 1.33,
     "ci_lower": 21.72,
     "ci_upper": 27.05,
     "games_played": 11,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "gemma-4-12b-it",
@@ -7449,14 +7478,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 263,
+    "rank": 264,
     "conservative": 20.23,
     "mu": 23.78,
     "sigma": 1.18,
     "ci_lower": 21.41,
     "ci_upper": 26.15,
     "games_played": 15,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kimi-k2-instruct",
@@ -7477,14 +7506,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 264,
+    "rank": 265,
     "conservative": 20.22,
     "mu": 22.83,
     "sigma": 0.87,
     "ci_lower": 21.09,
     "ci_upper": 24.57,
     "games_played": 30,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nemotron-3.5-lightning-30b-a3b",
@@ -7505,14 +7534,14 @@
     ],
     "input_price": 40000.0,
     "output_price": null,
-    "rank": 265,
+    "rank": 266,
     "conservative": 20.16,
     "mu": 23.86,
     "sigma": 1.24,
     "ci_lower": 21.39,
     "ci_upper": 26.34,
     "games_played": 13,
-    "rank_delta_14d": -20
+    "rank_delta_14d": -21
   },
   {
     "model_id": "gemini-2.5-flash",
@@ -7535,14 +7564,14 @@
     ],
     "input_price": 300000.0,
     "output_price": null,
-    "rank": 266,
+    "rank": 267,
     "conservative": 20.12,
     "mu": 23.66,
     "sigma": 1.18,
     "ci_lower": 21.3,
-    "ci_upper": 26.03,
+    "ci_upper": 26.02,
     "games_played": 15,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-max",
@@ -7563,14 +7592,14 @@
     ],
     "input_price": 240000.0,
     "output_price": null,
-    "rank": 267,
+    "rank": 268,
     "conservative": 20.07,
     "mu": 25.22,
     "sigma": 1.72,
     "ci_lower": 21.79,
     "ci_upper": 28.66,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "k2-horizon-3.7b",
@@ -7587,14 +7616,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 268,
+    "rank": 269,
     "conservative": 20.04,
     "mu": 24.67,
     "sigma": 1.54,
     "ci_lower": 21.59,
     "ci_upper": 27.76,
     "games_played": 8,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "kimi-k2-instruct-0905",
@@ -7611,14 +7640,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 269,
+    "rank": 270,
     "conservative": 19.94,
     "mu": 22.6,
     "sigma": 0.89,
     "ci_lower": 20.83,
     "ci_upper": 24.37,
     "games_played": 27,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "minimax-m1-80k",
@@ -7639,14 +7668,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 270,
+    "rank": 271,
     "conservative": 19.77,
     "mu": 23.11,
     "sigma": 1.11,
     "ci_lower": 20.88,
     "ci_upper": 25.33,
     "games_played": 16,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "o3-mini",
@@ -7667,14 +7696,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 271,
+    "rank": 272,
     "conservative": 19.71,
     "mu": 22.66,
     "sigma": 0.98,
     "ci_lower": 20.69,
     "ci_upper": 24.62,
     "games_played": 25,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-coder-480b-a35b-instruct",
@@ -7695,14 +7724,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 272,
+    "rank": 273,
     "conservative": 19.54,
     "mu": 24.09,
     "sigma": 1.52,
     "ci_lower": 21.06,
     "ci_upper": 27.13,
     "games_played": 9,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "grok-code-fast-1",
@@ -7723,14 +7752,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 273,
+    "rank": 275,
     "conservative": 19.41,
     "mu": 30.67,
     "sigma": 3.76,
     "ci_lower": 23.16,
     "ci_upper": 38.19,
     "games_played": 1,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "o1-2024-12-17",
@@ -7758,7 +7787,7 @@
     "ci_lower": 20.53,
     "ci_upper": 25.04,
     "games_played": 16,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "nemotron-3-nano-30b-a3b",
@@ -7779,14 +7808,14 @@
     ],
     "input_price": 25000.0,
     "output_price": null,
-    "rank": 275,
+    "rank": 276,
     "conservative": 19.28,
     "mu": 22.71,
     "sigma": 1.14,
     "ci_lower": 20.42,
     "ci_upper": 24.99,
     "games_played": 15,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "ministral-14b-latest",
@@ -7808,14 +7837,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 276,
+    "rank": 277,
     "conservative": 19.1,
     "mu": 25.28,
     "sigma": 2.06,
     "ci_lower": 21.16,
     "ci_upper": 29.41,
     "games_played": 4,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "minimax-m1-40k",
@@ -7832,14 +7861,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 277,
+    "rank": 278,
     "conservative": 18.87,
     "mu": 22.24,
     "sigma": 1.12,
     "ci_lower": 19.99,
     "ci_upper": 24.48,
     "games_played": 16,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-vl-32b-instruct",
@@ -7856,14 +7885,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 278,
+    "rank": 279,
     "conservative": 18.66,
     "mu": 20.89,
     "sigma": 0.74,
     "ci_lower": 19.41,
     "ci_upper": 22.38,
     "games_played": 45,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-next-80b-a3b-instruct",
@@ -7884,14 +7913,14 @@
     ],
     "input_price": 90000.0,
     "output_price": null,
-    "rank": 279,
+    "rank": 280,
     "conservative": 18.53,
     "mu": 21.34,
     "sigma": 0.94,
     "ci_lower": 19.47,
     "ci_upper": 23.21,
     "games_played": 24,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "o1-pro",
@@ -7908,14 +7937,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 280,
+    "rank": 281,
     "conservative": 18.47,
     "mu": 26.93,
     "sigma": 2.82,
     "ci_lower": 21.29,
     "ci_upper": 32.57,
     "games_played": 2,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "gpt-4.5",
@@ -7937,14 +7966,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 281,
+    "rank": 282,
     "conservative": 18.43,
     "mu": 21.22,
     "sigma": 0.93,
     "ci_lower": 19.36,
     "ci_upper": 23.08,
     "games_played": 26,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "granite-4.2-8b",
@@ -7965,14 +7994,14 @@
     ],
     "input_price": 15000.0,
     "output_price": null,
-    "rank": 282,
+    "rank": 283,
     "conservative": 18.37,
     "mu": 21.67,
     "sigma": 1.1,
     "ci_lower": 19.47,
     "ci_upper": 23.86,
     "games_played": 18,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "longcat-flash-chat",
@@ -7993,14 +8022,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 283,
+    "rank": 284,
     "conservative": 18.33,
     "mu": 21.6,
     "sigma": 1.09,
     "ci_lower": 19.42,
     "ci_upper": 23.78,
     "games_played": 16,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "sarvam-30b",
@@ -8017,14 +8046,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 284,
+    "rank": 285,
     "conservative": 17.81,
     "mu": 21.42,
     "sigma": 1.2,
     "ci_lower": 19.01,
     "ci_upper": 23.82,
     "games_played": 14,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3.5-4b",
@@ -8041,14 +8070,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 285,
+    "rank": 286,
     "conservative": 17.77,
     "mu": 20.71,
     "sigma": 0.98,
     "ci_lower": 18.75,
     "ci_upper": 22.68,
     "games_played": 25,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-5-nano-2025-08-07",
@@ -8070,14 +8099,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 286,
+    "rank": 287,
     "conservative": 17.7,
     "mu": 23.41,
     "sigma": 1.9,
     "ci_lower": 19.61,
     "ci_upper": 27.22,
     "games_played": 5,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "llama-3.1-nemotron-ultra-253b-v1",
@@ -8094,14 +8123,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 287,
+    "rank": 288,
     "conservative": 17.69,
     "mu": 22.99,
     "sigma": 1.77,
     "ci_lower": 19.46,
     "ci_upper": 26.52,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ernie-5.5-flash-base",
@@ -8118,14 +8147,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 288,
+    "rank": 289,
     "conservative": 17.63,
     "mu": 21.48,
     "sigma": 1.28,
     "ci_lower": 18.91,
     "ci_upper": 24.04,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "diffusiongemma-26b-a4b-it",
@@ -8142,14 +8171,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 289,
+    "rank": 290,
     "conservative": 17.62,
     "mu": 21.46,
     "sigma": 1.28,
     "ci_lower": 18.9,
     "ci_upper": 24.02,
     "games_played": 14,
-    "rank_delta_14d": -19
+    "rank_delta_14d": -20
   },
   {
     "model_id": "claude-3-5-sonnet-20241022",
@@ -8171,14 +8200,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 290,
+    "rank": 291,
     "conservative": 17.43,
     "mu": 20.69,
     "sigma": 1.09,
     "ci_lower": 18.52,
     "ci_upper": 22.87,
     "games_played": 17,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "mistral-small-latest",
@@ -8200,14 +8229,14 @@
     ],
     "input_price": 150000.0,
     "output_price": null,
-    "rank": 291,
+    "rank": 292,
     "conservative": 17.1,
     "mu": 21.44,
     "sigma": 1.45,
     "ci_lower": 18.55,
     "ci_upper": 24.34,
     "games_played": 9,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "longcat-flash-lite",
@@ -8228,14 +8257,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 292,
+    "rank": 293,
     "conservative": 17.09,
     "mu": 20.7,
     "sigma": 1.2,
     "ci_lower": 18.29,
     "ci_upper": 23.1,
     "games_played": 13,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "nvidia-nemotron-nano-9b-v2",
@@ -8252,14 +8281,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 293,
+    "rank": 294,
     "conservative": 16.95,
     "mu": 22.54,
     "sigma": 1.86,
     "ci_lower": 18.81,
     "ci_upper": 26.26,
     "games_played": 5,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-32b",
@@ -8280,14 +8309,14 @@
     ],
     "input_price": 80000.0,
     "output_price": null,
-    "rank": 294,
+    "rank": 295,
     "conservative": 16.94,
     "mu": 21.63,
     "sigma": 1.57,
     "ci_lower": 18.5,
     "ci_upper": 24.76,
     "games_played": 8,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-30b-a3b-thinking",
@@ -8310,14 +8339,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 295,
+    "rank": 296,
     "conservative": 16.74,
     "mu": 18.88,
     "sigma": 0.71,
     "ci_lower": 17.46,
     "ci_upper": 20.3,
     "games_played": 50,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "lfm-2.5-2.6b",
@@ -8334,14 +8363,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 296,
+    "rank": 297,
     "conservative": 16.57,
     "mu": 21.57,
     "sigma": 1.67,
     "ci_lower": 18.23,
     "ci_upper": 24.9,
     "games_played": 9,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-14b",
@@ -8362,14 +8391,14 @@
     ],
     "input_price": 120000.0,
     "output_price": null,
-    "rank": 297,
+    "rank": 298,
     "conservative": 16.51,
     "mu": 20.0,
     "sigma": 1.16,
     "ci_lower": 17.68,
     "ci_upper": 22.33,
     "games_played": 17,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gpt-4.1-2025-04-14",
@@ -8391,14 +8420,14 @@
     ],
     "input_price": 2000000.0,
     "output_price": null,
-    "rank": 298,
+    "rank": 299,
     "conservative": 16.25,
     "mu": 18.99,
     "sigma": 0.91,
     "ci_lower": 17.16,
     "ci_upper": 20.82,
     "games_played": 28,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-oss-20b",
@@ -8419,14 +8448,14 @@
     ],
     "input_price": 30000.0,
     "output_price": null,
-    "rank": 299,
+    "rank": 300,
     "conservative": 16.24,
     "mu": 21.31,
     "sigma": 1.69,
     "ci_lower": 17.93,
     "ci_upper": 24.69,
     "games_played": 7,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-30b-a3b",
@@ -8447,14 +8476,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 300,
+    "rank": 301,
     "conservative": 15.77,
     "mu": 20.3,
     "sigma": 1.51,
     "ci_lower": 17.28,
     "ci_upper": 23.32,
     "games_played": 8,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "kimi-k1.5",
@@ -8471,14 +8500,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 301,
+    "rank": 302,
     "conservative": 15.65,
     "mu": 20.42,
     "sigma": 1.59,
     "ci_lower": 17.24,
     "ci_upper": 23.59,
     "games_played": 8,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-2.0-flash-thinking",
@@ -8495,14 +8524,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 302,
+    "rank": 303,
     "conservative": 15.34,
     "mu": 22.41,
     "sigma": 2.36,
     "ci_lower": 17.69,
     "ci_upper": 27.12,
     "games_played": 3,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "ministral-8b-latest",
@@ -8524,14 +8553,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 303,
+    "rank": 304,
     "conservative": 15.15,
     "mu": 21.32,
     "sigma": 2.05,
     "ci_lower": 17.21,
     "ci_upper": 25.42,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-2.0-flash",
@@ -8553,14 +8582,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 304,
+    "rank": 305,
     "conservative": 15.05,
     "mu": 19.04,
     "sigma": 1.33,
     "ci_lower": 16.38,
     "ci_upper": 21.7,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "o1-preview",
@@ -8581,14 +8610,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 305,
+    "rank": 306,
     "conservative": 15.05,
     "mu": 19.65,
     "sigma": 1.53,
     "ci_lower": 16.58,
     "ci_upper": 22.71,
     "games_played": 8,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "qwen3-vl-30b-a3b-instruct",
@@ -8611,14 +8640,14 @@
     ],
     "input_price": 150000.0,
     "output_price": null,
-    "rank": 306,
+    "rank": 307,
     "conservative": 14.81,
     "mu": 16.96,
     "sigma": 0.72,
     "ci_lower": 15.52,
     "ci_upper": 18.39,
     "games_played": 50,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "deepseek-r1-zero",
@@ -8635,14 +8664,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 307,
+    "rank": 308,
     "conservative": 14.71,
     "mu": 20.91,
     "sigma": 2.07,
     "ci_lower": 16.78,
     "ci_upper": 25.04,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-8b-thinking",
@@ -8664,14 +8693,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 308,
+    "rank": 309,
     "conservative": 14.7,
     "mu": 16.84,
     "sigma": 0.71,
     "ci_lower": 15.41,
     "ci_upper": 18.27,
     "games_played": 50,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "claude-3-5-sonnet-20240620",
@@ -8693,14 +8722,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 309,
+    "rank": 310,
     "conservative": 14.49,
     "mu": 18.86,
     "sigma": 1.46,
     "ci_lower": 15.95,
     "ci_upper": 21.78,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "lfm3-vl-2b",
@@ -8717,14 +8746,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 310,
+    "rank": 311,
     "conservative": 14.43,
     "mu": 17.16,
     "sigma": 0.91,
     "ci_lower": 15.34,
     "ci_upper": 18.98,
     "games_played": 37,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-235b-a22b",
@@ -8745,14 +8774,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 311,
+    "rank": 312,
     "conservative": 14.07,
     "mu": 17.07,
     "sigma": 1.0,
     "ci_lower": 15.07,
     "ci_upper": 19.07,
     "games_played": 21,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-v3",
@@ -8773,14 +8802,14 @@
     ],
     "input_price": 320000.0,
     "output_price": null,
-    "rank": 312,
+    "rank": 313,
     "conservative": 13.89,
     "mu": 17.24,
     "sigma": 1.12,
-    "ci_lower": 15.01,
+    "ci_lower": 15.0,
     "ci_upper": 19.47,
     "games_played": 19,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-reasoning-plus",
@@ -8797,14 +8826,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 313,
+    "rank": 314,
     "conservative": 13.74,
     "mu": 18.21,
     "sigma": 1.49,
     "ci_lower": 15.23,
     "ci_upper": 21.19,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "granite-4.2-3b",
@@ -8825,14 +8854,14 @@
     ],
     "input_price": 7500.0,
     "output_price": null,
-    "rank": 314,
+    "rank": 315,
     "conservative": 13.58,
     "mu": 17.57,
     "sigma": 1.33,
     "ci_lower": 14.91,
     "ci_upper": 20.23,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-405b-instruct",
@@ -8853,14 +8882,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 315,
+    "rank": 316,
     "conservative": 13.32,
     "mu": 17.29,
     "sigma": 1.32,
     "ci_lower": 14.64,
     "ci_upper": 19.93,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-4-maverick",
@@ -8882,14 +8911,14 @@
     ],
     "input_price": 200000.0,
     "output_price": null,
-    "rank": 316,
+    "rank": 317,
     "conservative": 13.27,
     "mu": 17.04,
     "sigma": 1.26,
     "ci_lower": 14.53,
     "ci_upper": 19.55,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwq-32b",
@@ -8906,14 +8935,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 317,
+    "rank": 318,
     "conservative": 13.18,
     "mu": 18.0,
     "sigma": 1.61,
     "ci_lower": 14.79,
     "ci_upper": 21.22,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-r1-distill-llama-70b",
@@ -8934,14 +8963,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 318,
+    "rank": 319,
     "conservative": 13.14,
     "mu": 19.34,
     "sigma": 2.07,
     "ci_lower": 15.21,
     "ci_upper": 23.47,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "minicpm-sala",
@@ -8958,14 +8987,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 319,
+    "rank": 320,
     "conservative": 13.07,
     "mu": 17.12,
     "sigma": 1.35,
     "ci_lower": 14.42,
     "ci_upper": 19.82,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen2-vl-72b",
@@ -8982,14 +9011,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 320,
+    "rank": 321,
     "conservative": 12.72,
     "mu": 16.92,
     "sigma": 1.4,
     "ci_lower": 14.12,
     "ci_upper": 19.73,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.3-70b-instruct",
@@ -9010,14 +9039,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 321,
+    "rank": 322,
     "conservative": 12.4,
     "mu": 17.02,
     "sigma": 1.54,
     "ci_lower": 13.94,
     "ci_upper": 20.1,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4o-2024-08-06",
@@ -9039,14 +9068,14 @@
     ],
     "input_price": 2500000.0,
     "output_price": null,
-    "rank": 322,
+    "rank": 323,
     "conservative": 12.37,
     "mu": 14.83,
     "sigma": 0.82,
     "ci_lower": 13.19,
     "ci_upper": 16.47,
     "games_played": 37,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-vl-8b-instruct",
@@ -9069,14 +9098,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 323,
+    "rank": 324,
     "conservative": 12.31,
     "mu": 14.53,
     "sigma": 0.74,
     "ci_lower": 13.05,
     "ci_upper": 16.01,
     "games_played": 46,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4.1-mini-2025-04-14",
@@ -9098,14 +9127,14 @@
     ],
     "input_price": 400000.0,
     "output_price": null,
-    "rank": 324,
+    "rank": 325,
     "conservative": 12.24,
     "mu": 15.05,
     "sigma": 0.94,
     "ci_lower": 13.18,
     "ci_upper": 16.92,
     "games_played": 28,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-v3-0324",
@@ -9126,14 +9155,14 @@
     ],
     "input_price": 135000.0,
     "output_price": null,
-    "rank": 325,
+    "rank": 326,
     "conservative": 12.14,
     "mu": 17.72,
     "sigma": 1.86,
     "ci_lower": 14.0,
     "ci_upper": 21.43,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "devstral-medium-2507",
@@ -9154,14 +9183,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 326,
+    "rank": 327,
     "conservative": 11.94,
     "mu": 23.22,
     "sigma": 3.76,
     "ci_lower": 15.7,
     "ci_upper": 30.74,
     "games_played": 1,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "kimi-k2-base",
@@ -9178,14 +9207,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 327,
+    "rank": 328,
     "conservative": 11.88,
     "mu": 15.86,
     "sigma": 1.33,
     "ci_lower": 13.2,
     "ci_upper": 18.52,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.3-nemotron-super-49b-v1",
@@ -9202,14 +9231,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 328,
+    "rank": 329,
     "conservative": 11.79,
     "mu": 16.94,
     "sigma": 1.72,
     "ci_lower": 13.5,
     "ci_upper": 20.37,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-4-e4b-it",
@@ -9230,14 +9259,14 @@
     ],
     "input_price": 20000.0,
     "output_price": null,
-    "rank": 329,
+    "rank": 330,
     "conservative": 11.69,
     "mu": 15.89,
     "sigma": 1.4,
     "ci_lower": 13.09,
     "ci_upper": 18.7,
     "games_played": 11,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-r1-distill-qwen-32b",
@@ -9258,14 +9287,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 330,
+    "rank": 331,
     "conservative": 11.64,
     "mu": 17.83,
     "sigma": 2.06,
     "ci_lower": 13.71,
     "ci_upper": 21.96,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen2.5-vl-72b",
@@ -9282,14 +9311,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 331,
+    "rank": 332,
     "conservative": 11.49,
     "mu": 14.43,
     "sigma": 0.98,
     "ci_lower": 12.47,
     "ci_upper": 16.4,
     "games_played": 27,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "magistral-medium",
@@ -9306,14 +9335,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 332,
+    "rank": 333,
     "conservative": 11.47,
     "mu": 16.62,
     "sigma": 1.72,
     "ci_lower": 13.19,
     "ci_upper": 20.05,
     "games_played": 6,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3-vl-4b-thinking",
@@ -9335,14 +9364,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 333,
+    "rank": 334,
     "conservative": 11.4,
     "mu": 13.61,
     "sigma": 0.74,
     "ci_lower": 12.14,
     "ci_upper": 15.09,
     "games_played": 48,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-2.0-flash-lite",
@@ -9364,14 +9393,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 334,
+    "rank": 335,
     "conservative": 10.9,
     "mu": 15.06,
     "sigma": 1.39,
     "ci_lower": 12.29,
     "ci_upper": 17.84,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-pro",
@@ -9393,14 +9422,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 335,
+    "rank": 336,
     "conservative": 10.88,
     "mu": 13.98,
     "sigma": 1.03,
     "ci_lower": 11.91,
     "ci_upper": 16.04,
     "games_played": 24,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-reasoning",
@@ -9417,14 +9446,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 336,
+    "rank": 337,
     "conservative": 10.72,
     "mu": 15.19,
     "sigma": 1.49,
     "ci_lower": 12.21,
     "ci_upper": 18.18,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen-2.5-72b-instruct",
@@ -9445,14 +9474,14 @@
     ],
     "input_price": 360000.0,
     "output_price": null,
-    "rank": 337,
+    "rank": 338,
     "conservative": 10.69,
     "mu": 14.3,
     "sigma": 1.2,
     "ci_lower": 11.89,
     "ci_upper": 16.7,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-1.5-pro",
@@ -9474,14 +9503,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 338,
+    "rank": 339,
     "conservative": 10.67,
     "mu": 13.83,
     "sigma": 1.06,
     "ci_lower": 11.72,
     "ci_upper": 15.95,
     "games_played": 21,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "pixtral-large",
@@ -9503,14 +9532,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 339,
+    "rank": 340,
     "conservative": 10.3,
     "mu": 15.51,
     "sigma": 1.73,
     "ci_lower": 12.04,
     "ci_upper": 18.98,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4o-2024-05-13",
@@ -9532,14 +9561,14 @@
     ],
     "input_price": 2500000.0,
     "output_price": null,
-    "rank": 340,
+    "rank": 341,
     "conservative": 10.22,
     "mu": 14.71,
     "sigma": 1.5,
     "ci_lower": 11.72,
     "ci_upper": 17.71,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-2",
@@ -9561,14 +9590,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 341,
+    "rank": 342,
     "conservative": 10.07,
     "mu": 14.53,
     "sigma": 1.49,
     "ci_lower": 11.56,
     "ci_upper": 17.51,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "medgemma-2-26b-a4b-it",
@@ -9585,14 +9614,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 342,
+    "rank": 343,
     "conservative": 9.81,
     "mu": 23.54,
     "sigma": 4.58,
     "ci_lower": 14.39,
     "ci_upper": 32.7,
     "games_played": 4,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "ministral-3b-latest",
@@ -9614,14 +9643,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 343,
+    "rank": 344,
     "conservative": 9.74,
     "mu": 15.89,
     "sigma": 2.05,
     "ci_lower": 11.79,
     "ci_upper": 20.0,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "deepseek-r1-distill-qwen-14b",
@@ -9638,14 +9667,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 344,
+    "rank": 345,
     "conservative": 9.48,
     "mu": 15.67,
     "sigma": 2.06,
     "ci_lower": 11.54,
     "ci_upper": 19.8,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "magistral-small-2506",
@@ -9662,14 +9691,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 345,
+    "rank": 346,
     "conservative": 9.44,
     "mu": 15.6,
     "sigma": 2.05,
     "ci_lower": 11.49,
     "ci_upper": 19.71,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3-vl-4b-instruct",
@@ -9691,14 +9720,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 346,
+    "rank": 347,
     "conservative": 9.3,
     "mu": 11.58,
     "sigma": 0.76,
     "ci_lower": 10.06,
     "ci_upper": 13.1,
     "games_played": 45,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-3-2509",
@@ -9720,14 +9749,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 347,
+    "rank": 348,
     "conservative": 9.21,
     "mu": 14.07,
     "sigma": 1.62,
     "ci_lower": 10.83,
     "ci_upper": 17.32,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-14b-instruct-2512",
@@ -9744,14 +9773,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 348,
+    "rank": 349,
     "conservative": 9.07,
     "mu": 15.75,
     "sigma": 2.22,
     "ci_lower": 11.3,
     "ci_upper": 20.2,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-2.5-flash-lite",
@@ -9773,14 +9802,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 349,
+    "rank": 350,
     "conservative": 8.74,
     "mu": 12.84,
     "sigma": 1.36,
     "ci_lower": 10.11,
     "ci_upper": 15.57,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-opus-20240229",
@@ -9802,14 +9831,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 350,
+    "rank": 351,
     "conservative": 8.61,
     "mu": 12.58,
     "sigma": 1.32,
     "ci_lower": 9.93,
     "ci_upper": 15.22,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen2.5-vl-32b",
@@ -9826,14 +9855,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 351,
+    "rank": 352,
     "conservative": 8.57,
     "mu": 11.38,
     "sigma": 0.94,
     "ci_lower": 9.51,
     "ci_upper": 13.25,
     "games_played": 28,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "o1-mini",
@@ -9854,14 +9883,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 352,
+    "rank": 353,
     "conservative": 8.52,
     "mu": 14.71,
     "sigma": 2.06,
     "ci_lower": 10.59,
     "ci_upper": 18.84,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "medgemma-4b-it",
@@ -9878,14 +9907,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 353,
+    "rank": 354,
     "conservative": 8.41,
     "mu": 18.93,
     "sigma": 3.51,
     "ci_lower": 11.92,
     "ci_upper": 25.94,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4-turbo-2024-04-09",
@@ -9906,14 +9935,14 @@
     ],
     "input_price": 10000000.0,
     "output_price": null,
-    "rank": 354,
+    "rank": 355,
     "conservative": 7.89,
     "mu": 13.05,
     "sigma": 1.72,
     "ci_lower": 9.61,
     "ci_upper": 16.49,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwq-32b-preview",
@@ -9934,14 +9963,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 355,
+    "rank": 356,
     "conservative": 7.74,
     "mu": 13.95,
     "sigma": 2.07,
     "ci_lower": 9.81,
     "ci_upper": 18.09,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-latest",
@@ -9963,14 +9992,14 @@
     ],
     "input_price": 500000.0,
     "output_price": null,
-    "rank": 356,
+    "rank": 357,
     "conservative": 7.47,
     "mu": 13.19,
     "sigma": 1.91,
     "ci_lower": 9.38,
     "ci_upper": 17.0,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-2-sonic",
@@ -9993,14 +10022,14 @@
     ],
     "input_price": 330000.0,
     "output_price": null,
-    "rank": 357,
+    "rank": 358,
     "conservative": 7.39,
     "mu": 15.36,
     "sigma": 2.66,
     "ci_lower": 10.05,
     "ci_upper": 20.67,
     "games_played": 3,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "mistral-large-3-675b-instruct-2512-nvfp4",
@@ -10017,14 +10046,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 358,
+    "rank": 359,
     "conservative": 7.36,
     "mu": 13.08,
     "sigma": 1.91,
     "ci_lower": 9.27,
     "ci_upper": 16.89,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "devstral-small-2507",
@@ -10045,14 +10074,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 359,
+    "rank": 360,
     "conservative": 7.35,
     "mu": 18.65,
     "sigma": 3.77,
     "ci_lower": 11.12,
     "ci_upper": 26.18,
     "games_played": 1,
-    "rank_delta_14d": -18
+    "rank_delta_14d": -19
   },
   {
     "model_id": "mistral-large-3-675b-base-2512",
@@ -10069,14 +10098,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 360,
+    "rank": 361,
     "conservative": 7.26,
     "mu": 12.97,
     "sigma": 1.91,
     "ci_lower": 9.16,
     "ci_upper": 16.78,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-2-mini",
@@ -10093,14 +10122,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 361,
+    "rank": 362,
     "conservative": 7.25,
     "mu": 11.71,
     "sigma": 1.49,
     "ci_lower": 8.74,
     "ci_upper": 14.69,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-3-675B-instruct-2512-eagle",
@@ -10117,14 +10146,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 362,
+    "rank": 363,
     "conservative": 7.16,
     "mu": 12.87,
     "sigma": 1.91,
     "ci_lower": 9.06,
     "ci_upper": 16.69,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-3.2-24b-instruct-2506",
@@ -10146,14 +10175,14 @@
     ],
     "input_price": 75000.0,
     "output_price": null,
-    "rank": 363,
+    "rank": 364,
     "conservative": 7.05,
     "mu": 10.81,
     "sigma": 1.26,
     "ci_lower": 8.3,
     "ci_upper": 13.33,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-27b-it",
@@ -10175,14 +10204,14 @@
     ],
     "input_price": 80000.0,
     "output_price": null,
-    "rank": 364,
+    "rank": 365,
     "conservative": 6.91,
     "mu": 9.7,
     "sigma": 0.93,
     "ci_lower": 7.84,
     "ci_upper": 11.57,
     "games_played": 27,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-r1-distill-qwen-7b",
@@ -10199,14 +10228,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 365,
+    "rank": 366,
     "conservative": 6.88,
     "mu": 13.09,
     "sigma": 2.07,
     "ci_lower": 8.95,
     "ci_upper": 17.24,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "deepseek-v2.5",
@@ -10227,14 +10256,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 366,
+    "rank": 367,
     "conservative": 6.79,
     "mu": 10.99,
     "sigma": 1.4,
     "ci_lower": 8.19,
     "ci_upper": 13.8,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qvq-72b-preview",
@@ -10251,14 +10280,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 367,
+    "rank": 368,
     "conservative": 6.73,
     "mu": 14.06,
     "sigma": 2.44,
     "ci_lower": 9.17,
     "ci_upper": 18.95,
     "games_played": 3,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-8b-instruct-2512",
@@ -10275,14 +10304,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 368,
+    "rank": 369,
     "conservative": 6.62,
     "mu": 13.24,
     "sigma": 2.21,
     "ci_lower": 8.83,
     "ci_upper": 17.66,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-4-scout",
@@ -10304,14 +10333,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 369,
+    "rank": 370,
     "conservative": 6.41,
     "mu": 10.29,
     "sigma": 1.29,
     "ci_lower": 7.71,
     "ci_upper": 12.88,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-70b-instruct",
@@ -10332,14 +10361,14 @@
     ],
     "input_price": 400000.0,
     "output_price": null,
-    "rank": 370,
+    "rank": 371,
     "conservative": 6.22,
     "mu": 10.23,
     "sigma": 1.34,
     "ci_lower": 7.55,
     "ci_upper": 12.9,
     "games_played": 16,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-lite",
@@ -10361,14 +10390,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 371,
+    "rank": 372,
     "conservative": 6.16,
     "mu": 9.17,
     "sigma": 1.0,
     "ci_lower": 7.17,
     "ci_upper": 11.18,
     "games_played": 24,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-large-2-2407",
@@ -10389,14 +10418,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 372,
+    "rank": 373,
     "conservative": 6.15,
     "mu": 12.44,
     "sigma": 2.1,
     "ci_lower": 8.25,
     "ci_upper": 16.64,
     "games_played": 4,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen-2.5-32b-instruct",
@@ -10413,14 +10442,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 373,
+    "rank": 374,
     "conservative": 6.14,
     "mu": 9.43,
     "sigma": 1.1,
     "ci_lower": 7.24,
     "ci_upper": 11.62,
     "games_played": 17,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen2.5-vl-7b",
@@ -10437,14 +10466,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 374,
+    "rank": 375,
     "conservative": 5.74,
     "mu": 8.77,
     "sigma": 1.01,
     "ci_lower": 6.75,
     "ci_upper": 10.79,
     "games_played": 29,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-mini-reasoning",
@@ -10461,14 +10490,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 375,
+    "rank": 376,
     "conservative": 5.57,
     "mu": 14.07,
     "sigma": 2.83,
     "ci_lower": 8.4,
     "ci_upper": 19.73,
     "games_played": 2,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-r1-distill-llama-8b",
@@ -10485,14 +10514,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 376,
+    "rank": 377,
     "conservative": 5.45,
     "mu": 11.69,
     "sigma": 2.08,
     "ci_lower": 7.53,
     "ci_upper": 15.85,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-4-e2b-it",
@@ -10509,14 +10538,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 377,
+    "rank": 378,
     "conservative": 5.01,
     "mu": 9.36,
     "sigma": 1.45,
     "ci_lower": 6.46,
     "ci_upper": 12.26,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-1.5-flash",
@@ -10538,14 +10567,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 378,
+    "rank": 379,
     "conservative": 4.68,
     "mu": 7.9,
     "sigma": 1.07,
     "ci_lower": 5.75,
     "ci_upper": 10.05,
     "games_played": 20,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen2-72b-instruct",
@@ -10562,14 +10591,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 379,
+    "rank": 380,
     "conservative": 4.54,
     "mu": 7.88,
     "sigma": 1.11,
     "ci_lower": 5.65,
     "ci_upper": 10.1,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4",
@@ -10590,14 +10619,14 @@
     ],
     "input_price": 70000.0,
     "output_price": null,
-    "rank": 380,
+    "rank": 381,
     "conservative": 4.3,
     "mu": 8.13,
     "sigma": 1.28,
     "ci_lower": 5.58,
     "ci_upper": 10.68,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-12b-it",
@@ -10619,14 +10648,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 381,
+    "rank": 382,
     "conservative": 4.26,
     "mu": 7.07,
     "sigma": 0.94,
     "ci_lower": 5.2,
     "ci_upper": 8.95,
     "games_played": 26,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen2.5-omni-7b",
@@ -10643,14 +10672,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 382,
+    "rank": 383,
     "conservative": 3.95,
     "mu": 6.74,
     "sigma": 0.93,
     "ci_lower": 4.88,
     "ci_upper": 8.61,
     "games_played": 30,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.2-90b-instruct",
@@ -10672,14 +10701,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 383,
+    "rank": 384,
     "conservative": 3.9,
     "mu": 7.73,
     "sigma": 1.28,
     "ci_lower": 5.18,
     "ci_upper": 10.29,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-5-haiku-20241022",
@@ -10700,14 +10729,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 384,
+    "rank": 385,
     "conservative": 3.74,
     "mu": 8.21,
     "sigma": 1.49,
     "ci_lower": 5.23,
     "ci_upper": 11.2,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-nemotron-nano-8b-v1",
@@ -10724,14 +10753,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 385,
+    "rank": 386,
     "conservative": 3.28,
     "mu": 8.32,
     "sigma": 1.68,
     "ci_lower": 4.96,
     "ci_upper": 11.67,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "hermes-3-405b",
@@ -10752,14 +10781,14 @@
     ],
     "input_price": 1000000.0,
     "output_price": null,
-    "rank": 386,
+    "rank": 387,
     "conservative": 3.04,
     "mu": 7.03,
     "sigma": 1.33,
     "ci_lower": 4.37,
     "ci_upper": 9.69,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-3.1-24b-instruct-2503",
@@ -10776,14 +10805,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 387,
+    "rank": 388,
     "conservative": 2.87,
     "mu": 7.13,
     "sigma": 1.42,
     "ci_lower": 4.29,
     "ci_upper": 9.98,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "hermes-3-70b",
@@ -10804,14 +10833,14 @@
     ],
     "input_price": 700000.0,
     "output_price": null,
-    "rank": 388,
+    "rank": 389,
     "conservative": 2.83,
     "mu": 6.23,
     "sigma": 1.14,
     "ci_lower": 3.96,
     "ci_upper": 8.51,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-24b-instruct-2501",
@@ -10832,14 +10861,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 389,
+    "rank": 390,
     "conservative": 2.8,
     "mu": 7.39,
     "sigma": 1.53,
     "ci_lower": 4.33,
     "ci_upper": 10.45,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4o-mini-2024-07-18",
@@ -10861,14 +10890,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 390,
+    "rank": 391,
     "conservative": 2.42,
     "mu": 6.78,
     "sigma": 1.45,
     "ci_lower": 3.87,
     "ci_upper": 9.69,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-14b-base-2512",
@@ -10885,14 +10914,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 391,
+    "rank": 392,
     "conservative": 2.41,
     "mu": 8.17,
     "sigma": 1.92,
     "ci_lower": 4.33,
     "ci_upper": 12.02,
     "games_played": 6,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "qwen-2.5-14b-instruct",
@@ -10909,14 +10938,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 392,
+    "rank": 393,
     "conservative": 2.39,
     "mu": 5.91,
     "sigma": 1.17,
     "ci_lower": 3.56,
     "ci_upper": 8.25,
     "games_played": 15,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen3.5-2b",
@@ -10933,14 +10962,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 393,
+    "rank": 394,
     "conservative": 2.3,
     "mu": 5.95,
     "sigma": 1.22,
     "ci_lower": 3.52,
     "ci_upper": 8.38,
     "games_played": 20,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "lfm-2.5-vl-3b",
@@ -10957,14 +10986,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 394,
+    "rank": 395,
     "conservative": 1.83,
     "mu": 5.18,
     "sigma": 1.12,
     "ci_lower": 2.95,
     "ci_upper": 7.41,
     "games_played": 23,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4-0613",
@@ -10986,14 +11015,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 395,
+    "rank": 396,
     "conservative": 1.73,
     "mu": 6.34,
     "sigma": 1.54,
     "ci_lower": 3.27,
     "ci_upper": 9.41,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-vl2",
@@ -11015,14 +11044,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 396,
+    "rank": 397,
     "conservative": 1.45,
     "mu": 5.2,
     "sigma": 1.25,
     "ci_lower": 2.7,
     "ci_upper": 7.69,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-multimodal-instruct",
@@ -11044,14 +11073,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 397,
+    "rank": 398,
     "conservative": 1.42,
     "mu": 5.35,
     "sigma": 1.31,
     "ci_lower": 2.73,
     "ci_upper": 7.97,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "granite-3.3-8b-instruct",
@@ -11072,14 +11101,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 398,
+    "rank": 399,
     "conservative": 1.33,
     "mu": 5.02,
     "sigma": 1.23,
     "ci_lower": 2.56,
     "ci_upper": 7.48,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen-2.5-7b-instruct",
@@ -11100,14 +11129,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 399,
+    "rank": 400,
     "conservative": 1.15,
     "mu": 4.8,
     "sigma": 1.22,
     "ci_lower": 2.36,
     "ci_upper": 7.23,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-3b-instruct-2512",
@@ -11124,14 +11153,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 400,
+    "rank": 401,
     "conservative": 1.12,
     "mu": 7.88,
     "sigma": 2.25,
     "ci_lower": 3.38,
     "ci_upper": 12.38,
     "games_played": 4,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "nova-micro",
@@ -11152,14 +11181,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 401,
+    "rank": 402,
     "conservative": 1.07,
     "mu": 4.81,
     "sigma": 1.25,
     "ci_lower": 2.32,
     "ci_upper": 7.31,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen-2.5-coder-32b-instruct",
@@ -11180,14 +11209,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 402,
+    "rank": 403,
     "conservative": 0.78,
     "mu": 4.43,
     "sigma": 1.22,
     "ci_lower": 2.0,
     "ci_upper": 6.87,
     "games_played": 13,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-3.5-moe-instruct",
@@ -11204,14 +11233,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 403,
+    "rank": 404,
     "conservative": 0.73,
     "mu": 3.82,
     "sigma": 1.03,
     "ci_lower": 1.76,
     "ci_upper": 5.89,
     "games_played": 22,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-sonnet-20240229",
@@ -11233,14 +11262,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 404,
+    "rank": 405,
     "conservative": 0.49,
     "mu": 4.38,
     "sigma": 1.3,
     "ci_lower": 1.78,
     "ci_upper": 6.98,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-4.1-nano-2025-04-14",
@@ -11262,14 +11291,14 @@
     ],
     "input_price": 100000.0,
     "output_price": null,
-    "rank": 405,
+    "rank": 406,
     "conservative": 0.03,
     "mu": 3.79,
     "sigma": 1.25,
     "ci_lower": 1.28,
     "ci_upper": 6.3,
     "games_played": 24,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-vl2-small",
@@ -11286,14 +11315,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 406,
+    "rank": 407,
     "conservative": -0.21,
     "mu": 3.56,
     "sigma": 1.26,
     "ci_lower": 1.05,
     "ci_upper": 6.08,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "k2-horizon-0.9b",
@@ -11310,14 +11339,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 407,
+    "rank": 408,
     "conservative": -0.23,
     "mu": 5.23,
     "sigma": 1.82,
     "ci_lower": 1.59,
     "ci_upper": 8.87,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "jamba-1.5-large",
@@ -11338,14 +11367,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 408,
+    "rank": 409,
     "conservative": -0.34,
     "mu": 4.26,
     "sigma": 1.53,
     "ci_lower": 1.2,
     "ci_upper": 7.33,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-diffusion",
@@ -11362,14 +11391,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 409,
+    "rank": 410,
     "conservative": -0.77,
     "mu": 4.05,
     "sigma": 1.61,
     "ci_lower": 0.83,
     "ci_upper": 7.26,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-nemotron-70b-instruct",
@@ -11386,14 +11415,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 410,
+    "rank": 411,
     "conservative": -0.85,
     "mu": 4.08,
     "sigma": 1.64,
     "ci_lower": 0.8,
     "ci_upper": 7.36,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-3.1-24b-base-2503",
@@ -11415,14 +11444,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 411,
+    "rank": 412,
     "conservative": -0.99,
     "mu": 4.66,
     "sigma": 1.88,
     "ci_lower": 0.89,
     "ci_upper": 8.42,
     "games_played": 5,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "codestral-22b",
@@ -11439,14 +11468,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 412,
+    "rank": 413,
     "conservative": -1.18,
     "mu": 7.36,
     "sigma": 2.85,
     "ci_lower": 1.67,
     "ci_upper": 13.06,
     "games_played": 2,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-small-24b-base-2501",
@@ -11463,14 +11492,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 413,
+    "rank": 414,
     "conservative": -1.52,
     "mu": 2.81,
     "sigma": 1.44,
     "ci_lower": -0.08,
     "ci_upper": 5.7,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "granite-3.3-8b-base",
@@ -11487,14 +11516,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 414,
+    "rank": 415,
     "conservative": -1.68,
     "mu": 1.53,
     "sigma": 1.07,
     "ci_lower": -0.61,
     "ci_upper": 3.66,
     "games_played": 19,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "command-r-plus-04-2024",
@@ -11515,14 +11544,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 415,
+    "rank": 416,
     "conservative": -1.78,
     "mu": 3.45,
     "sigma": 1.74,
     "ci_lower": -0.04,
     "ci_upper": 6.94,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "medgemma-2-e4b-it",
@@ -11539,14 +11568,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 416,
+    "rank": 417,
     "conservative": -1.84,
     "mu": 10.74,
     "sigma": 4.2,
     "ci_lower": 2.35,
     "ci_upper": 19.13,
     "games_played": 4,
-    "rank_delta_14d": -14
+    "rank_delta_14d": -15
   },
   {
     "model_id": "gemma-2-27b-it",
@@ -11563,14 +11592,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 417,
+    "rank": 418,
     "conservative": -1.96,
     "mu": 1.57,
     "sigma": 1.18,
     "ci_lower": -0.79,
     "ci_upper": 3.92,
     "games_played": 16,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "gemini-1.5-flash-8b",
@@ -11592,14 +11621,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 418,
+    "rank": 419,
     "conservative": -2.08,
     "mu": 2.14,
     "sigma": 1.41,
     "ci_lower": -0.67,
     "ci_upper": 4.95,
     "games_played": 13,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "grok-1.5v",
@@ -11616,14 +11645,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 419,
+    "rank": 420,
     "conservative": -2.14,
     "mu": 2.81,
     "sigma": 1.65,
     "ci_lower": -0.49,
     "ci_upper": 6.11,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-8b-base-2512",
@@ -11640,14 +11669,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 420,
+    "rank": 421,
     "conservative": -2.27,
     "mu": 3.49,
     "sigma": 1.92,
     "ci_lower": -0.35,
     "ci_upper": 7.33,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.2-11b-instruct",
@@ -11669,14 +11698,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 421,
+    "rank": 422,
     "conservative": -2.57,
     "mu": 1.58,
     "sigma": 1.39,
     "ci_lower": -1.19,
     "ci_upper": 4.35,
     "games_played": 10,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "claude-3-haiku-20240307",
@@ -11698,14 +11727,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 422,
+    "rank": 423,
     "conservative": -2.67,
     "mu": 1.4,
     "sigma": 1.36,
     "ci_lower": -1.32,
     "ci_upper": 4.11,
     "games_played": 10,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "pixtral-12b-2409",
@@ -11727,14 +11756,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 423,
+    "rank": 424,
     "conservative": -3.03,
     "mu": 1.0,
     "sigma": 1.34,
     "ci_lower": -1.69,
     "ci_upper": 3.69,
     "games_played": 12,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-4b-it",
@@ -11756,14 +11785,14 @@
     ],
     "input_price": 50000.0,
     "output_price": null,
-    "rank": 424,
+    "rank": 425,
     "conservative": -3.22,
     "mu": -0.24,
     "sigma": 1.0,
     "ci_lower": -2.23,
     "ci_upper": 1.75,
     "games_played": 26,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "shieldstral-1.0-3b",
@@ -11780,14 +11809,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 425,
+    "rank": 426,
     "conservative": -3.25,
     "mu": 10.87,
     "sigma": 4.71,
     "ci_lower": 1.46,
     "ci_upper": 20.29,
     "games_played": 1,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-5.1-codex-mini",
@@ -11809,14 +11838,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 426,
+    "rank": 427,
     "conservative": -3.82,
     "mu": 7.89,
     "sigma": 3.9,
     "ci_lower": 0.08,
     "ci_upper": 15.69,
     "games_played": 1,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-1.5",
@@ -11833,14 +11862,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 427,
+    "rank": 428,
     "conservative": -3.91,
     "mu": 0.35,
     "sigma": 1.42,
     "ci_lower": -2.49,
     "ci_upper": 3.19,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.1-8b-instruct",
@@ -11861,14 +11890,14 @@
     ],
     "input_price": 20000.0,
     "output_price": null,
-    "rank": 428,
+    "rank": 429,
     "conservative": -3.92,
     "mu": 0.27,
     "sigma": 1.4,
     "ci_lower": -2.52,
     "ci_upper": 3.06,
     "games_played": 16,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "grok-4.20-beta-0309-non-reasoning",
@@ -11890,14 +11919,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 429,
+    "rank": 430,
     "conservative": -4.11,
     "mu": 11.85,
     "sigma": 5.32,
     "ci_lower": 1.21,
     "ci_upper": 22.49,
     "games_played": 1,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "deepseek-r1-distill-qwen-1.5b",
@@ -11914,14 +11943,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 430,
+    "rank": 431,
     "conservative": -4.3,
     "mu": 2.2,
     "sigma": 2.17,
     "ci_lower": -2.13,
     "ci_upper": 6.54,
     "games_played": 4,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "qwen-2.5-coder-7b-instruct",
@@ -11938,14 +11967,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 431,
+    "rank": 432,
     "conservative": -4.41,
     "mu": -0.79,
     "sigma": 1.21,
     "ci_lower": -3.21,
     "ci_upper": 1.62,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-3.5-vision-instruct",
@@ -11962,14 +11991,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 432,
+    "rank": 433,
     "conservative": -4.49,
     "mu": 0.8,
     "sigma": 1.76,
     "ci_lower": -2.73,
     "ci_upper": 4.32,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-3.5-mini-instruct",
@@ -11990,14 +12019,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 433,
+    "rank": 434,
     "conservative": -5.03,
     "mu": -1.97,
     "sigma": 1.02,
     "ci_lower": -4.01,
     "ci_upper": 0.08,
     "games_played": 22,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "phi-4-mini",
@@ -12014,14 +12043,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 434,
+    "rank": 435,
     "conservative": -5.34,
     "mu": -2.01,
     "sigma": 1.11,
     "ci_lower": -4.23,
     "ci_upper": 0.21,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen2-7b-instruct",
@@ -12038,14 +12067,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 435,
+    "rank": 436,
     "conservative": -5.82,
     "mu": -1.86,
     "sigma": 1.32,
     "ci_lower": -4.5,
     "ci_upper": 0.77,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-8b-instruct-2410",
@@ -12066,14 +12095,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 436,
+    "rank": 437,
     "conservative": -5.85,
     "mu": -1.42,
     "sigma": 1.48,
     "ci_lower": -4.38,
     "ci_upper": 1.54,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "mistral-nemo-instruct-2407",
@@ -12094,14 +12123,14 @@
     ],
     "input_price": 19000.0,
     "output_price": null,
-    "rank": 437,
+    "rank": 438,
     "conservative": -5.94,
     "mu": -0.82,
     "sigma": 1.71,
     "ci_lower": -4.23,
     "ci_upper": 2.6,
     "games_played": 7,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e4b-it",
@@ -12123,14 +12152,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 438,
+    "rank": 439,
     "conservative": -6.07,
     "mu": -2.61,
     "sigma": 1.15,
     "ci_lower": -4.92,
     "ci_upper": -0.3,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "deepseek-vl2-tiny",
@@ -12147,14 +12176,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 439,
+    "rank": 440,
     "conservative": -6.1,
     "mu": -1.99,
     "sigma": 1.37,
     "ci_lower": -4.73,
     "ci_upper": 0.75,
     "games_played": 14,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-2-9b-it",
@@ -12171,14 +12200,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 440,
+    "rank": 441,
     "conservative": -6.1,
     "mu": -2.61,
     "sigma": 1.16,
     "ci_lower": -4.94,
     "ci_upper": -0.29,
     "games_played": 16,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e4b-it-litert-preview",
@@ -12195,14 +12224,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 441,
+    "rank": 442,
     "conservative": -6.55,
     "mu": -3.81,
     "sigma": 0.91,
     "ci_lower": -5.63,
     "ci_upper": -1.99,
     "games_played": 28,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "north-micro-vision-instruct",
@@ -12219,14 +12248,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 442,
+    "rank": 444,
     "conservative": -6.68,
     "mu": -2.81,
     "sigma": 1.29,
     "ci_lower": -5.39,
     "ci_upper": -0.24,
     "games_played": 19,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemini-1.0-pro",
@@ -12254,7 +12283,7 @@
     "ci_lower": -5.02,
     "ci_upper": 1.65,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "granite-4.0-tiny-preview",
@@ -12271,14 +12300,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 444,
+    "rank": 446,
     "conservative": -6.84,
     "mu": -2.53,
     "sigma": 1.44,
     "ci_lower": -5.4,
     "ci_upper": 0.35,
     "games_played": 12,
-    "rank_delta_14d": -15
+    "rank_delta_14d": -16
   },
   {
     "model_id": "jamba-1.5-mini",
@@ -12306,7 +12335,7 @@
     "ci_lower": -5.27,
     "ci_upper": 1.01,
     "games_played": 8,
-    "rank_delta_14d": -17
+    "rank_delta_14d": -18
   },
   {
     "model_id": "aion-1.0-instruct",
@@ -12323,14 +12352,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 446,
+    "rank": 447,
     "conservative": -7.29,
     "mu": -2.56,
     "sigma": 1.58,
     "ci_lower": -5.71,
     "ci_upper": 0.59,
     "games_played": 9,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "llama-3.2-3b-instruct",
@@ -12351,14 +12380,14 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 447,
+    "rank": 448,
     "conservative": -7.31,
     "mu": -2.96,
     "sigma": 1.45,
     "ci_lower": -5.86,
     "ci_upper": -0.06,
     "games_played": 10,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e4b",
@@ -12375,14 +12404,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 448,
+    "rank": 449,
     "conservative": -7.39,
     "mu": -3.31,
     "sigma": 1.36,
     "ci_lower": -6.03,
     "ci_upper": -0.58,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ministral-3-3b-base-2512",
@@ -12399,14 +12428,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 449,
+    "rank": 450,
     "conservative": -7.55,
     "mu": -1.68,
     "sigma": 1.96,
     "ci_lower": -5.59,
     "ci_upper": 2.23,
     "games_played": 6,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "qwen3.5-0.8b",
@@ -12423,14 +12452,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 450,
+    "rank": 451,
     "conservative": -7.96,
     "mu": -3.62,
     "sigma": 1.45,
     "ci_lower": -6.51,
     "ci_upper": -0.72,
     "games_played": 20,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gpt-3.5-turbo-0125",
@@ -12451,14 +12480,14 @@
     ],
     "input_price": 500000.0,
     "output_price": null,
-    "rank": 451,
+    "rank": 452,
     "conservative": -10.58,
     "mu": -5.82,
     "sigma": 1.59,
     "ci_lower": -8.99,
     "ci_upper": -2.65,
     "games_played": 8,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e2b-it-litert-preview",
@@ -12475,14 +12504,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 452,
+    "rank": 453,
     "conservative": -10.94,
     "mu": -8.13,
     "sigma": 0.93,
     "ci_lower": -10.0,
     "ci_upper": -6.26,
     "games_played": 28,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e2b",
@@ -12499,14 +12528,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 453,
+    "rank": 454,
     "conservative": -11.49,
     "mu": -7.26,
     "sigma": 1.41,
     "ci_lower": -10.08,
     "ci_upper": -4.43,
     "games_played": 11,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3n-e2b-it",
@@ -12523,14 +12552,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 454,
+    "rank": 455,
     "conservative": -11.98,
     "mu": -8.47,
     "sigma": 1.17,
     "ci_lower": -10.81,
     "ci_upper": -6.12,
     "games_played": 17,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "gemma-3-1b-it",
@@ -12547,14 +12576,14 @@
     "output_modalities": [],
     "input_price": null,
     "output_price": null,
-    "rank": 455,
+    "rank": 456,
     "conservative": -12.05,
     "mu": -8.23,
     "sigma": 1.27,
     "ci_lower": -10.78,
     "ci_upper": -5.68,
     "games_played": 18,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   },
   {
     "model_id": "ernie-4.5",
@@ -12575,13 +12604,13 @@
     ],
     "input_price": null,
     "output_price": null,
-    "rank": 456,
+    "rank": 457,
     "conservative": -14.84,
     "mu": -10.66,
     "sigma": 1.39,
     "ci_lower": -13.45,
     "ci_upper": -7.87,
     "games_played": 20,
-    "rank_delta_14d": -16
+    "rank_delta_14d": -17
   }
 ]
